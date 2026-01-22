@@ -1,0 +1,5 @@
+.env/*
+.ipynb_checkpoints
+workspace
+A_Data_Master.csv
+"Data Files/*"

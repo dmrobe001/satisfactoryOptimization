@@ -1,0 +1,8879 @@
+{
+	"TempRecipe_WaterSource_C": [
+		{
+			"name": "Water (Source)",
+			"unlockedBy": "[[Tier 3]] - Coal Power",
+			"duration": 0.5,
+			"ingredients": [],
+			"products": [
+				{
+					"item": "Desc_Water_C",
+					"amount": 1
+				}
+			],
+			"powerUsage": 20,
+			"somersloopSlots": 0
+		}
+	],
+	"TempRecipe_NitrogenGasWell_C": [
+		{
+			"name": "Nitrogen Gas (Well)",
+			"unlockedBy": "[[Tier 8]] - Advanced Aluminum Production",
+			"duration": 3,
+			"ingredients": [
+				{
+					"item": "NitrogenWell",
+					"amount": 3
+				}
+			],
+			"products": [
+				{
+					"item": "Desc_NitrogenGas_C",
+					"amount": 80
+				}
+			],
+			"powerUsage": 150,
+			"somersloopSlots": 0
+		}
+	],
+	"TempRecipe_LiquidOilWell_C": [
+		{
+			"name": "Crude Oil (Well)",
+			"unlockedBy": "[[Tier 8]] - Advanced Aluminum Production",
+			"duration": 1,
+			"ingredients": [
+				{
+					"item": "OilWell",
+					"amount": 1
+				}
+			],
+			"products": [
+				{
+					"item": "Desc_LiquidOil_C",
+					"amount": 7
+				}
+			],
+			"powerUsage": 150,
+			"somersloopSlots": 0
+		}
+	],
+	"TempRecipe_LiquidOilImpure_C": [
+		{
+			"name": "Crude Oil (Impure)",
+			"unlockedBy": "[[Tier 5]] - Oil Processing",
+			"duration": 1,
+			"ingredients": [
+				{
+					"item": "OilImpure",
+					"amount": 1
+				}
+			],
+			"products": [
+				{
+					"item": "Desc_LiquidOil_C",
+					"amount": 1
+				}
+			],
+			"powerUsage": 40,
+			"somersloopSlots": 0
+		}
+	],
+	"TempRecipe_LiquidOilNormal_C": [
+		{
+			"name": "Crude Oil (Normal)",
+			"unlockedBy": "[[Tier 5]] - Oil Processing",
+			"duration": 0.5,
+			"ingredients": [
+				{
+					"item": "OilNormal",
+					"amount": 0.5
+				}
+			],
+			"products": [
+				{
+					"item": "Desc_LiquidOil_C",
+					"amount": 1
+				}
+			],
+			"powerUsage": 40,
+			"somersloopSlots": 0
+		}
+	],
+	"TempRecipe_LiquidOilPure_C": [
+		{
+			"name": "Crude Oil (Pure)",
+			"unlockedBy": "[[Tier 5]] - Oil Processing",
+			"duration": 0.25,
+			"ingredients": [
+				{
+					"item": "OilPure",
+					"amount": 0.25
+				}
+			],
+			"products": [
+				{
+					"item": "Desc_LiquidOil_C",
+					"amount": 1
+				}
+			],
+			"powerUsage": 40,
+			"somersloopSlots": 0
+		}
+	],
+	"TempRecipe_SAMImpureMk1_C": [
+		{
+			"name": "SAM (Impure Mk.1)",
+			"unlockedBy": "[[Tier 0]] - Hub Upgrade 5",
+			"duration": 2,
+			"ingredients": [
+				{
+					"item": "SAMImpure",
+					"amount": 2
+				}
+			],
+			"products": [
+				{
+					"item": "Desc_SAM_C",
+					"amount": 1
+				}
+			],
+			"powerUsage": 5,
+			"somersloopSlots": 0
+		}
+	],
+	"TempRecipe_SAMNormalMk1_C": [
+		{
+			"name": "SAM (Normal Mk.1)",
+			"unlockedBy": "[[Tier 0]] - Hub Upgrade 5",
+			"duration": 1,
+			"ingredients": [
+				{
+					"item": "SAMNormal",
+					"amount": 1
+				}
+			],
+			"products": [
+				{
+					"item": "Desc_SAM_C",
+					"amount": 1
+				}
+			],
+			"powerUsage": 5,
+			"somersloopSlots": 0
+		}
+	],
+	"TempRecipe_SAMPureMk1_C": [
+		{
+			"name": "SAM (Pure Mk.1)",
+			"unlockedBy": "[[Tier 0]] - Hub Upgrade 5",
+			"duration": 0.5,
+			"ingredients": [
+				{
+					"item": "SAMPure",
+					"amount": 0.5
+				}
+			],
+			"products": [
+				{
+					"item": "Desc_SAM_C",
+					"amount": 1
+				}
+			],
+			"powerUsage": 5,
+			"somersloopSlots": 0
+		}
+	],
+	"TempRecipe_SAMImpureMk2_C": [
+		{
+			"name": "SAM (Impure Mk.2)",
+			"unlockedBy": "[[Tier 4]] - Advanced Steel Production",
+			"duration": 1,
+			"ingredients": [
+				{
+					"item": "SAMImpure",
+					"amount": 1
+				}
+			],
+			"products": [
+				{
+					"item": "Desc_SAM_C",
+					"amount": 1
+				}
+			],
+			"powerUsage": 15,
+			"somersloopSlots": 0
+		}
+	],
+	"TempRecipe_SAMNormalMk2_C": [
+		{
+			"name": "SAM (Normal Mk.2)",
+			"unlockedBy": "[[Tier 4]] - Advanced Steel Production",
+			"duration": 0.5,
+			"ingredients": [
+				{
+					"item": "SAMNormal",
+					"amount": 0.5
+				}
+			],
+			"products": [
+				{
+					"item": "Desc_SAM_C",
+					"amount": 1
+				}
+			],
+			"powerUsage": 15,
+			"somersloopSlots": 0
+		}
+	],
+	"TempRecipe_SAMPureMk2_C": [
+		{
+			"name": "SAM (Pure Mk.2)",
+			"unlockedBy": "[[Tier 4]] - Advanced Steel Production",
+			"duration": 0.25,
+			"ingredients": [
+				{
+					"item": "SAMPure",
+					"amount": 0.25
+				}
+			],
+			"products": [
+				{
+					"item": "Desc_SAM_C",
+					"amount": 1
+				}
+			],
+			"powerUsage": 15,
+			"somersloopSlots": 0
+		}
+	],
+	"TempRecipe_SAMImpureMk3_C": [
+		{
+			"name": "SAM (Impure Mk.3)",
+			"unlockedBy": "[[Tier 8]] - Leading-edge Production",
+			"duration": 0.5,
+			"ingredients": [
+				{
+					"item": "SAMImpure",
+					"amount": 0.5
+				}
+			],
+			"products": [
+				{
+					"item": "Desc_SAM_C",
+					"amount": 1
+				}
+			],
+			"powerUsage": 45,
+			"somersloopSlots": 0
+		}
+	],
+	"TempRecipe_SAMNormalMk3_C": [
+		{
+			"name": "SAM (Normal Mk.3)",
+			"unlockedBy": "[[Tier 8]] - Leading-edge Production",
+			"duration": 0.25,
+			"ingredients": [
+				{
+					"item": "SAMNormal",
+					"amount": 0.25
+				}
+			],
+			"products": [
+				{
+					"item": "Desc_SAM_C",
+					"amount": 1
+				}
+			],
+			"powerUsage": 45,
+			"somersloopSlots": 0
+		}
+	],
+	"TempRecipe_SAMPureMk3_C": [
+		{
+			"name": "SAM (Pure Mk.3)",
+			"unlockedBy": "[[Tier 8]] - Leading-edge Production",
+			"duration": 0.125,
+			"ingredients": [
+				{
+					"item": "SAMPure",
+					"amount": 0.125
+				}
+			],
+			"products": [
+				{
+					"item": "Desc_SAM_C",
+					"amount": 1
+				}
+			],
+			"powerUsage": 45,
+			"somersloopSlots": 0
+		}
+	],
+	"TempRecipe_OreBauxiteImpureMk1_C": [
+		{
+			"name": "Bauxite Ore (Impure Mk.1)",
+			"unlockedBy": "[[Tier 0]] - Hub Upgrade 5",
+			"duration": 2,
+			"ingredients": [
+				{
+					"item": "BauxiteImpure",
+					"amount": 2
+				}
+			],
+			"products": [
+				{
+					"item": "Desc_OreBauxite_C",
+					"amount": 1
+				}
+			],
+			"powerUsage": 5,
+			"somersloopSlots": 0
+		}
+	],
+	"TempRecipe_OreBauxiteNormalMk1_C": [
+		{
+			"name": "Bauxite Ore (Normal Mk.1)",
+			"unlockedBy": "[[Tier 0]] - Hub Upgrade 5",
+			"duration": 1,
+			"ingredients": [
+				{
+					"item": "BauxiteNormal",
+					"amount": 1
+				}
+			],
+			"products": [
+				{
+					"item": "Desc_OreBauxite_C",
+					"amount": 1
+				}
+			],
+			"powerUsage": 5,
+			"somersloopSlots": 0
+		}
+	],
+	"TempRecipe_OreBauxitePureMk1_C": [
+		{
+			"name": "Bauxite Ore (Pure Mk.1)",
+			"unlockedBy": "[[Tier 0]] - Hub Upgrade 5",
+			"duration": 0.5,
+			"ingredients": [
+				{
+					"item": "BauxitePure",
+					"amount": 0.25
+				}
+			],
+			"products": [
+				{
+					"item": "Desc_OreBauxite_C",
+					"amount": 1
+				}
+			],
+			"powerUsage": 5,
+			"somersloopSlots": 0
+		}
+	],
+	"TempRecipe_OreBauxiteImpureMk2_C": [
+		{
+			"name": "Bauxite Ore (Impure Mk.2)",
+			"unlockedBy": "[[Tier 4]] - Advanced Steel Production",
+			"duration": 1,
+			"ingredients": [
+				{
+					"item": "BauxiteImpure",
+					"amount": 1
+				}
+			],
+			"products": [
+				{
+					"item": "Desc_OreBauxite_C",
+					"amount": 1
+				}
+			],
+			"powerUsage": 15,
+			"somersloopSlots": 0
+		}
+	],
+	"TempRecipe_OreBauxiteNormalMk2_C": [
+		{
+			"name": "Bauxite Ore (Normal Mk.2)",
+			"unlockedBy": "[[Tier 4]] - Advanced Steel Production",
+			"duration": 0.5,
+			"ingredients": [
+				{
+					"item": "BauxiteNormal",
+					"amount": 0.5
+				}
+			],
+			"products": [
+				{
+					"item": "Desc_OreBauxite_C",
+					"amount": 1
+				}
+			],
+			"powerUsage": 15,
+			"somersloopSlots": 0
+		}
+	],
+	"TempRecipe_OreBauxitePureMk2_C": [
+		{
+			"name": "Bauxite Ore (Pure Mk.2)",
+			"unlockedBy": "[[Tier 4]] - Advanced Steel Production",
+			"duration": 0.25,
+			"ingredients": [
+				{
+					"item": "BauxitePure",
+					"amount": 0.25
+				}
+			],
+			"products": [
+				{
+					"item": "Desc_OreBauxite_C",
+					"amount": 1
+				}
+			],
+			"powerUsage": 15,
+			"somersloopSlots": 0
+		}
+	],
+	"TempRecipe_OreBauxiteImpureMk3_C": [
+		{
+			"name": "Bauxite Ore (Impure Mk.3)",
+			"unlockedBy": "[[Tier 8]] - Leading-edge Production",
+			"duration": 0.5,
+			"ingredients": [
+				{
+					"item": "BauxiteImpure",
+					"amount": 0.5
+				}
+			],
+			"products": [
+				{
+					"item": "Desc_OreBauxite_C",
+					"amount": 1
+				}
+			],
+			"powerUsage": 45,
+			"somersloopSlots": 0
+		}
+	],
+	"TempRecipe_OreBauxiteNormalMk3_C": [
+		{
+			"name": "Bauxite Ore (Normal Mk.3)",
+			"unlockedBy": "[[Tier 8]] - Leading-edge Production",
+			"duration": 0.25,
+			"ingredients": [
+				{
+					"item": "BauxiteNormal",
+					"amount": 0.25
+				}
+			],
+			"products": [
+				{
+					"item": "Desc_OreBauxite_C",
+					"amount": 1
+				}
+			],
+			"powerUsage": 45,
+			"somersloopSlots": 0
+		}
+	],
+	"TempRecipe_OreBauxitePureMk3_C": [
+		{
+			"name": "Bauxite Ore (Pure Mk.3)",
+			"unlockedBy": "[[Tier 8]] - Leading-edge Production",
+			"duration": 0.125,
+			"ingredients": [
+				{
+					"item": "BauxitePure",
+					"amount": 0.125
+				}
+			],
+			"products": [
+				{
+					"item": "Desc_OreBauxite_C",
+					"amount": 1
+				}
+			],
+			"powerUsage": 45,
+			"somersloopSlots": 0
+		}
+	],
+	"TempRecipe_OreUraniumImpureMk1_C": [
+		{
+			"name": "Uranium Ore (Impure Mk.1)",
+			"unlockedBy": "[[Tier 0]] - Hub Upgrade 5",
+			"duration": 2,
+			"ingredients": [
+				{
+					"item": "UraniumImpure",
+					"amount": 2
+				}
+			],
+			"products": [
+				{
+					"item": "Desc_OreUranium_C",
+					"amount": 1
+				}
+			],
+			"powerUsage": 5,
+			"somersloopSlots": 0
+		}
+	],
+	"TempRecipe_OreUraniumNormalMk1_C": [
+		{
+			"name": "Uranium Ore (Normal Mk.1)",
+			"unlockedBy": "[[Tier 0]] - Hub Upgrade 5",
+			"duration": 1,
+			"ingredients": [
+				{
+					"item": "UraniumNormal",
+					"amount": 1
+				}
+			],
+			"products": [
+				{
+					"item": "Desc_OreUranium_C",
+					"amount": 1
+				}
+			],
+			"powerUsage": 5,
+			"somersloopSlots": 0
+		}
+	],
+	"TempRecipe_OreUraniumPureMk1_C": [
+		{
+			"name": "Uranium Ore (Pure Mk.1)",
+			"unlockedBy": "[[Tier 0]] - Hub Upgrade 5",
+			"duration": 0.5,
+			"ingredients": [
+				{
+					"item": "UraniumPure",
+					"amount": 0.5
+				}
+			],
+			"products": [
+				{
+					"item": "Desc_OreUranium_C",
+					"amount": 1
+				}
+			],
+			"powerUsage": 5,
+			"somersloopSlots": 0
+		}
+	],
+	"TempRecipe_OreUraniumImpureMk2_C": [
+		{
+			"name": "Uranium Ore (Impure Mk.2)",
+			"unlockedBy": "[[Tier 4]] - Advanced Steel Production",
+			"duration": 1,
+			"ingredients": [
+				{
+					"item": "UraniumImpure",
+					"amount": 1
+				}
+			],
+			"products": [
+				{
+					"item": "Desc_OreUranium_C",
+					"amount": 1
+				}
+			],
+			"powerUsage": 15,
+			"somersloopSlots": 0
+		}
+	],
+	"TempRecipe_OreUraniumNormalMk2_C": [
+		{
+			"name": "Uranium Ore (Normal Mk.2)",
+			"unlockedBy": "[[Tier 4]] - Advanced Steel Production",
+			"duration": 0.5,
+			"ingredients": [
+				{
+					"item": "UraniumNormal",
+					"amount": 0.5
+				}
+			],
+			"products": [
+				{
+					"item": "Desc_OreUranium_C",
+					"amount": 1
+				}
+			],
+			"powerUsage": 15,
+			"somersloopSlots": 0
+		}
+	],
+	"TempRecipe_OreUraniumPureMk2_C": [
+		{
+			"name": "Uranium Ore (Pure Mk.2)",
+			"unlockedBy": "[[Tier 4]] - Advanced Steel Production",
+			"duration": 0.25,
+			"ingredients": [
+				{
+					"item": "UraniumPure",
+					"amount": 0.25
+				}
+			],
+			"products": [
+				{
+					"item": "Desc_OreUranium_C",
+					"amount": 1
+				}
+			],
+			"powerUsage": 15,
+			"somersloopSlots": 0
+		}
+	],
+	"TempRecipe_OreUraniumImpureMk3_C": [
+		{
+			"name": "Uranium Ore (Impure Mk.3)",
+			"unlockedBy": "[[Tier 8]] - Leading-edge Production",
+			"duration": 0.5,
+			"ingredients": [
+				{
+					"item": "UraniumImpure",
+					"amount": 0.5
+				}
+			],
+			"products": [
+				{
+					"item": "Desc_OreUranium_C",
+					"amount": 1
+				}
+			],
+			"powerUsage": 45,
+			"somersloopSlots": 0
+		}
+	],
+	"TempRecipe_OreUraniumNormalMk3_C": [
+		{
+			"name": "Uranium Ore (Normal Mk.3)",
+			"unlockedBy": "[[Tier 8]] - Leading-edge Production",
+			"duration": 0.25,
+			"ingredients": [
+				{
+					"item": "UraniumNormal",
+					"amount": 0.25
+				}
+			],
+			"products": [
+				{
+					"item": "Desc_OreUranium_C",
+					"amount": 1
+				}
+			],
+			"powerUsage": 45,
+			"somersloopSlots": 0
+		}
+	],
+	"TempRecipe_OreUraniumPureMk3_C": [
+		{
+			"name": "Uranium Ore (Pure Mk.3)",
+			"unlockedBy": "[[Tier 8]] - Leading-edge Production",
+			"duration": 0.125,
+			"ingredients": [
+				{
+					"item": "UraniumPure",
+					"amount": 0.125
+				}
+			],
+			"products": [
+				{
+					"item": "Desc_OreUranium_C",
+					"amount": 1
+				}
+			],
+			"powerUsage": 45,
+			"somersloopSlots": 0
+		}
+	],
+	"TempRecipe_SulfurImpureMk1_C": [
+		{
+			"name": "Sulfur (Impure Mk.1)",
+			"unlockedBy": "[[Tier 0]] - Hub Upgrade 5",
+			"duration": 2,
+			"ingredients": [
+				{
+					"item": "SulfurImpure",
+					"amount": 2
+				}
+			],
+			"products": [
+				{
+					"item": "Desc_Sulfur_C",
+					"amount": 1
+				}
+			],
+			"powerUsage": 5,
+			"somersloopSlots": 0
+		}
+	],
+	"TempRecipe_SulfurNormalMk1_C": [
+		{
+			"name": "Sulfur (Normal Mk.1)",
+			"unlockedBy": "[[Tier 0]] - Hub Upgrade 5",
+			"duration": 1,
+			"ingredients": [
+				{
+					"item": "SulfurNormal",
+					"amount": 1
+				}
+			],
+			"products": [
+				{
+					"item": "Desc_Sulfur_C",
+					"amount": 1
+				}
+			],
+			"powerUsage": 5,
+			"somersloopSlots": 0
+		}
+	],
+	"TempRecipe_SulfurPureMk1_C": [
+		{
+			"name": "Sulfur (Pure Mk.1)",
+			"unlockedBy": "[[Tier 0]] - Hub Upgrade 5",
+			"duration": 0.5,
+			"ingredients": [
+				{
+					"item": "SulfurPure",
+					"amount": 0.5
+				}
+			],
+			"products": [
+				{
+					"item": "Desc_Sulfur_C",
+					"amount": 1
+				}
+			],
+			"powerUsage": 5,
+			"somersloopSlots": 0
+		}
+	],
+	"TempRecipe_SulfurImpureMk2_C": [
+		{
+			"name": "Sulfur (Impure Mk.2)",
+			"unlockedBy": "[[Tier 4]] - Advanced Steel Production",
+			"duration": 1,
+			"ingredients": [
+				{
+					"item": "SulfurImpure",
+					"amount": 1
+				}
+			],
+			"products": [
+				{
+					"item": "Desc_Sulfur_C",
+					"amount": 1
+				}
+			],
+			"powerUsage": 15,
+			"somersloopSlots": 0
+		}
+	],
+	"TempRecipe_SulfurNormalMk2_C": [
+		{
+			"name": "Sulfur (Normal Mk.2)",
+			"unlockedBy": "[[Tier 4]] - Advanced Steel Production",
+			"duration": 0.5,
+			"ingredients": [
+				{
+					"item": "SulfurNormal",
+					"amount": 0.5
+				}
+			],
+			"products": [
+				{
+					"item": "Desc_Sulfur_C",
+					"amount": 1
+				}
+			],
+			"powerUsage": 15,
+			"somersloopSlots": 0
+		}
+	],
+	"TempRecipe_SulfurPureMk2_C": [
+		{
+			"name": "Sulfur (Pure Mk.2)",
+			"unlockedBy": "[[Tier 4]] - Advanced Steel Production",
+			"duration": 0.25,
+			"ingredients": [
+				{
+					"item": "SulfurPure",
+					"amount": 0.25
+				}
+			],
+			"products": [
+				{
+					"item": "Desc_Sulfur_C",
+					"amount": 1
+				}
+			],
+			"powerUsage": 15,
+			"somersloopSlots": 0
+		}
+	],
+	"TempRecipe_SulfurImpureMk3_C": [
+		{
+			"name": "Sulfur (Impure Mk.3)",
+			"unlockedBy": "[[Tier 8]] - Leading-edge Production",
+			"duration": 0.5,
+			"ingredients": [
+				{
+					"item": "SulfurImpure",
+					"amount": 0.5
+				}
+			],
+			"products": [
+				{
+					"item": "Desc_Sulfur_C",
+					"amount": 1
+				}
+			],
+			"powerUsage": 45,
+			"somersloopSlots": 0
+		}
+	],
+	"TempRecipe_SulfurNormalMk3_C": [
+		{
+			"name": "Sulfur (Normal Mk.3)",
+			"unlockedBy": "[[Tier 8]] - Leading-edge Production",
+			"duration": 0.25,
+			"ingredients": [
+				{
+					"item": "SulfurNormal",
+					"amount": 0.25
+				}
+			],
+			"products": [
+				{
+					"item": "Desc_Sulfur_C",
+					"amount": 1
+				}
+			],
+			"powerUsage": 45,
+			"somersloopSlots": 0
+		}
+	],
+	"TempRecipe_SulfurPureMk3_C": [
+		{
+			"name": "Sulfur (Pure Mk.3)",
+			"unlockedBy": "[[Tier 8]] - Leading-edge Production",
+			"duration": 0.125,
+			"ingredients": [
+				{
+					"item": "SulfurPure",
+					"amount": 0.125
+				}
+			],
+			"products": [
+				{
+					"item": "Desc_Sulfur_C",
+					"amount": 1
+				}
+			],
+			"powerUsage": 45,
+			"somersloopSlots": 0
+		}
+	],
+	"TempRecipe_RawQuartzImpureMk1_C": [
+		{
+			"name": "Raw Quartz (Impure Mk.1)",
+			"unlockedBy": "[[Tier 0]] - Hub Upgrade 5",
+			"duration": 2,
+			"ingredients": [
+				{
+					"item": "RawQuartzImpure",
+					"amount": 2
+				}
+			],
+			"products": [
+				{
+					"item": "Desc_RawQuartz_C",
+					"amount": 1
+				}
+			],
+			"powerUsage": 5,
+			"somersloopSlots": 0
+		}
+	],
+	"TempRecipe_RawQuartzNormalMk1_C": [
+		{
+			"name": "Raw Quartz (Normal Mk.1)",
+			"unlockedBy": "[[Tier 0]] - Hub Upgrade 5",
+			"duration": 1,
+			"ingredients": [
+				{
+					"item": "RawQuartzNormal",
+					"amount": 1
+				}
+			],
+			"products": [
+				{
+					"item": "Desc_RawQuartz_C",
+					"amount": 1
+				}
+			],
+			"powerUsage": 5,
+			"somersloopSlots": 0
+		}
+	],
+	"TempRecipe_RawQuartzPureMk1_C": [
+		{
+			"name": "Raw Quartz (Pure Mk.1)",
+			"unlockedBy": "[[Tier 0]] - Hub Upgrade 5",
+			"duration": 0.5,
+			"ingredients": [
+				{
+					"item": "RawQuartzPure",
+					"amount": 0.5
+				}
+			],
+			"products": [
+				{
+					"item": "Desc_RawQuartz_C",
+					"amount": 1
+				}
+			],
+			"powerUsage": 5,
+			"somersloopSlots": 0
+		}
+	],
+	"TempRecipe_RawQuartzImpureMk2_C": [
+		{
+			"name": "Raw Quartz (Impure Mk.2)",
+			"unlockedBy": "[[Tier 4]] - Advanced Steel Production",
+			"duration": 1,
+			"ingredients": [
+				{
+					"item": "RawQuartzImpure",
+					"amount": 1
+				}
+			],
+			"products": [
+				{
+					"item": "Desc_RawQuartz_C",
+					"amount": 1
+				}
+			],
+			"powerUsage": 15,
+			"somersloopSlots": 0
+		}
+	],
+	"TempRecipe_RawQuartzNormalMk2_C": [
+		{
+			"name": "Raw Quartz (Normal Mk.2)",
+			"unlockedBy": "[[Tier 4]] - Advanced Steel Production",
+			"duration": 0.5,
+			"ingredients": [
+				{
+					"item": "RawQuartzNormal",
+					"amount": 0.5
+				}
+			],
+			"products": [
+				{
+					"item": "Desc_RawQuartz_C",
+					"amount": 1
+				}
+			],
+			"powerUsage": 15,
+			"somersloopSlots": 0
+		}
+	],
+	"TempRecipe_RawQuartzPureMk2_C": [
+		{
+			"name": "Raw Quartz (Pure Mk.2)",
+			"unlockedBy": "[[Tier 4]] - Advanced Steel Production",
+			"duration": 0.25,
+			"ingredients": [
+				{
+					"item": "RawQuartzPure",
+					"amount": 0.25
+				}
+			],
+			"products": [
+				{
+					"item": "Desc_RawQuartz_C",
+					"amount": 1
+				}
+			],
+			"powerUsage": 15,
+			"somersloopSlots": 0
+		}
+	],
+	"TempRecipe_RawQuartzImpureMk3_C": [
+		{
+			"name": "Raw Quartz (Impure Mk.3)",
+			"unlockedBy": "[[Tier 8]] - Leading-edge Production",
+			"duration": 0.5,
+			"ingredients": [
+				{
+					"item": "RawQuartzImpure",
+					"amount": 0.5
+				}
+			],
+			"products": [
+				{
+					"item": "Desc_RawQuartz_C",
+					"amount": 1
+				}
+			],
+			"powerUsage": 45,
+			"somersloopSlots": 0
+		}
+	],
+	"TempRecipe_RawQuartzNormalMk3_C": [
+		{
+			"name": "Raw Quartz (Normal Mk.3)",
+			"unlockedBy": "[[Tier 8]] - Leading-edge Production",
+			"duration": 0.25,
+			"ingredients": [
+				{
+					"item": "RawQuartzNormal",
+					"amount": 0.25
+				}
+			],
+			"products": [
+				{
+					"item": "Desc_RawQuartz_C",
+					"amount": 1
+				}
+			],
+			"powerUsage": 45,
+			"somersloopSlots": 0
+		}
+	],
+	"TempRecipe_RawQuartzPureMk3_C": [
+		{
+			"name": "Raw Quartz (Pure Mk.3)",
+			"unlockedBy": "[[Tier 8]] - Leading-edge Production",
+			"duration": 0.125,
+			"ingredients": [
+				{
+					"item": "RawQuartzPure",
+					"amount": 0.125
+				}
+			],
+			"products": [
+				{
+					"item": "Desc_RawQuartz_C",
+					"amount": 1
+				}
+			],
+			"powerUsage": 45,
+			"somersloopSlots": 0
+		}
+	],
+	"TempRecipe_CoalImpureMk1_C": [
+		{
+			"name": "Coal (Impure Mk.1)",
+			"unlockedBy": "[[Tier 0]] - Hub Upgrade 5",
+			"duration": 2,
+			"ingredients": [
+				{
+					"item": "CoalImpure",
+					"amount": 2
+				}
+			],
+			"products": [
+				{
+					"item": "Desc_Coal_C",
+					"amount": 1
+				}
+			],
+			"powerUsage": 5,
+			"somersloopSlots": 0
+		}
+	],
+	"TempRecipe_CoalNormalMk1_C": [
+		{
+			"name": "Coal (Normal Mk.1)",
+			"unlockedBy": "[[Tier 0]] - Hub Upgrade 5",
+			"duration": 1,
+			"ingredients": [
+				{
+					"item": "CoalNormal",
+					"amount": 1
+				}
+			],
+			"products": [
+				{
+					"item": "Desc_Coal_C",
+					"amount": 1
+				}
+			],
+			"powerUsage": 5,
+			"somersloopSlots": 0
+		}
+	],
+	"TempRecipe_CoalPureMk1_C": [
+		{
+			"name": "Coal (Pure Mk.1)",
+			"unlockedBy": "[[Tier 0]] - Hub Upgrade 5",
+			"duration": 0.5,
+			"ingredients": [
+				{
+					"item": "CoalPure",
+					"amount": 0.5
+				}
+			],
+			"products": [
+				{
+					"item": "Desc_Coal_C",
+					"amount": 1
+				}
+			],
+			"powerUsage": 5,
+			"somersloopSlots": 0
+		}
+	],
+	"TempRecipe_CoalImpureMk2_C": [
+		{
+			"name": "Coal (Impure Mk.2)",
+			"unlockedBy": "[[Tier 4]] - Advanced Steel Production",
+			"duration": 1,
+			"ingredients": [
+				{
+					"item": "CoalImpure",
+					"amount": 1
+				}
+			],
+			"products": [
+				{
+					"item": "Desc_Coal_C",
+					"amount": 1
+				}
+			],
+			"powerUsage": 15,
+			"somersloopSlots": 0
+		}
+	],
+	"TempRecipe_CoalNormalMk2_C": [
+		{
+			"name": "Coal (Normal Mk.2)",
+			"unlockedBy": "[[Tier 4]] - Advanced Steel Production",
+			"duration": 0.5,
+			"ingredients": [
+				{
+					"item": "CoalNormal",
+					"amount": 0.5
+				}
+			],
+			"products": [
+				{
+					"item": "Desc_Coal_C",
+					"amount": 1
+				}
+			],
+			"powerUsage": 15,
+			"somersloopSlots": 0
+		}
+	],
+	"TempRecipe_CoalPureMk2_C": [
+		{
+			"name": "Coal (Pure Mk.2)",
+			"unlockedBy": "[[Tier 4]] - Advanced Steel Production",
+			"duration": 0.25,
+			"ingredients": [
+				{
+					"item": "CoalPure",
+					"amount": 0.25
+				}
+			],
+			"products": [
+				{
+					"item": "Desc_Coal_C",
+					"amount": 1
+				}
+			],
+			"powerUsage": 15,
+			"somersloopSlots": 0
+		}
+	],
+	"TempRecipe_CoalImpureMk3_C": [
+		{
+			"name": "Coal (Impure Mk.3)",
+			"unlockedBy": "[[Tier 8]] - Leading-edge Production",
+			"duration": 0.5,
+			"ingredients": [
+				{
+					"item": "CoalImpure",
+					"amount": 0.5
+				}
+			],
+			"products": [
+				{
+					"item": "Desc_Coal_C",
+					"amount": 1
+				}
+			],
+			"powerUsage": 45,
+			"somersloopSlots": 0
+		}
+	],
+	"TempRecipe_CoalNormalMk3_C": [
+		{
+			"name": "Coal (Normal Mk.3)",
+			"unlockedBy": "[[Tier 8]] - Leading-edge Production",
+			"duration": 0.25,
+			"ingredients": [
+				{
+					"item": "CoalNormal",
+					"amount": 0.25
+				}
+			],
+			"products": [
+				{
+					"item": "Desc_Coal_C",
+					"amount": 1
+				}
+			],
+			"powerUsage": 45,
+			"somersloopSlots": 0
+		}
+	],
+	"TempRecipe_CoalPureMk3_C": [
+		{
+			"name": "Coal (Pure Mk.3)",
+			"unlockedBy": "[[Tier 8]] - Leading-edge Production",
+			"duration": 0.125,
+			"ingredients": [
+				{
+					"item": "CoalPure",
+					"amount": 0.125
+				}
+			],
+			"products": [
+				{
+					"item": "Desc_Coal_C",
+					"amount": 1
+				}
+			],
+			"powerUsage": 45,
+			"somersloopSlots": 0
+		}
+	],
+	"TempRecipe_OreGoldImpureMk1_C": [
+		{
+			"name": "Gold Ore (Impure Mk.1)",
+			"unlockedBy": "[[Tier 0]] - Hub Upgrade 5",
+			"duration": 2,
+			"ingredients": [
+				{
+					"item": "GoldImpure",
+					"amount": 2
+				}
+			],
+			"products": [
+				{
+					"item": "Desc_OreGold_C",
+					"amount": 1
+				}
+			],
+			"powerUsage": 5,
+			"somersloopSlots": 0
+		}
+	],
+	"TempRecipe_OreGoldNormalMk1_C": [
+		{
+			"name": "Gold Ore (Normal Mk.1)",
+			"unlockedBy": "[[Tier 0]] - Hub Upgrade 5",
+			"duration": 1,
+			"ingredients": [
+				{
+					"item": "GoldNormal",
+					"amount": 1
+				}
+			],
+			"products": [
+				{
+					"item": "Desc_OreGold_C",
+					"amount": 1
+				}
+			],
+			"powerUsage": 5,
+			"somersloopSlots": 0
+		}
+	],
+	"TempRecipe_OreGoldPureMk1_C": [
+		{
+			"name": "Gold Ore (Pure Mk.1)",
+			"unlockedBy": "[[Tier 0]] - Hub Upgrade 5",
+			"duration": 0.5,
+			"ingredients": [
+				{
+					"item": "GoldPure",
+					"amount": 0.5
+				}
+			],
+			"products": [
+				{
+					"item": "Desc_OreGold_C",
+					"amount": 1
+				}
+			],
+			"powerUsage": 5,
+			"somersloopSlots": 0
+		}
+	],
+	"TempRecipe_OreGoldImpureMk2_C": [
+		{
+			"name": "Gold Ore (Impure Mk.2)",
+			"unlockedBy": "[[Tier 4]] - Advanced Steel Production",
+			"duration": 1,
+			"ingredients": [
+				{
+					"item": "GoldImpure",
+					"amount": 1
+				}
+			],
+			"products": [
+				{
+					"item": "Desc_OreGold_C",
+					"amount": 1
+				}
+			],
+			"powerUsage": 15,
+			"somersloopSlots": 0
+		}
+	],
+	"TempRecipe_OreGoldNormalMk2_C": [
+		{
+			"name": "Gold Ore (Normal Mk.2)",
+			"unlockedBy": "[[Tier 4]] - Advanced Steel Production",
+			"duration": 0.5,
+			"ingredients": [
+				{
+					"item": "GoldNormal",
+					"amount": 0.5
+				}
+			],
+			"products": [
+				{
+					"item": "Desc_OreGold_C",
+					"amount": 1
+				}
+			],
+			"powerUsage": 15,
+			"somersloopSlots": 0
+		}
+	],
+	"TempRecipe_OreGoldPureMk2_C": [
+		{
+			"name": "Gold Ore (Pure Mk.2)",
+			"unlockedBy": "[[Tier 4]] - Advanced Steel Production",
+			"duration": 0.25,
+			"ingredients": [
+				{
+					"item": "GoldPure",
+					"amount": 0.25
+				}
+			],
+			"products": [
+				{
+					"item": "Desc_OreGold_C",
+					"amount": 1
+				}
+			],
+			"powerUsage": 15,
+			"somersloopSlots": 0
+		}
+	],
+	"TempRecipe_OreGoldImpureMk3_C": [
+		{
+			"name": "Gold Ore (Impure Mk.3)",
+			"unlockedBy": "[[Tier 8]] - Leading-edge Production",
+			"duration": 0.5,
+			"ingredients": [
+				{
+					"item": "GoldImpure",
+					"amount": 0.5
+				}
+			],
+			"products": [
+				{
+					"item": "Desc_OreGold_C",
+					"amount": 1
+				}
+			],
+			"powerUsage": 45,
+			"somersloopSlots": 0
+		}
+	],
+	"TempRecipe_OreGoldNormalMk3_C": [
+		{
+			"name": "Gold Ore (Normal Mk.3)",
+			"unlockedBy": "[[Tier 8]] - Leading-edge Production",
+			"duration": 0.25,
+			"ingredients": [
+				{
+					"item": "GoldNormal",
+					"amount": 0.25
+				}
+			],
+			"products": [
+				{
+					"item": "Desc_OreGold_C",
+					"amount": 1
+				}
+			],
+			"powerUsage": 45,
+			"somersloopSlots": 0
+		}
+	],
+	"TempRecipe_OreGoldPureMk3_C": [
+		{
+			"name": "Gold Ore (Pure Mk.3)",
+			"unlockedBy": "[[Tier 8]] - Leading-edge Production",
+			"duration": 0.125,
+			"ingredients": [
+				{
+					"item": "GoldPure",
+					"amount": 0.125
+				}
+			],
+			"products": [
+				{
+					"item": "Desc_OreGold_C",
+					"amount": 1
+				}
+			],
+			"powerUsage": 45,
+			"somersloopSlots": 0
+		}
+	],
+	"TempRecipe_StoneImpureMk1_C": [
+		{
+			"name": "Limestone (Impure Mk.1)",
+			"unlockedBy": "[[Tier 0]] - Hub Upgrade 5",
+			"duration": 2,
+			"ingredients": [
+				{
+					"item": "StoneImpure",
+					"amount": 2
+				}
+			],
+			"products": [
+				{
+					"item": "Desc_Stone_C",
+					"amount": 1
+				}
+			],
+			"powerUsage": 5,
+			"somersloopSlots": 0
+		}
+	],
+	"TempRecipe_StoneNormalMk1_C": [
+		{
+			"name": "Limestone (Normal Mk.1)",
+			"unlockedBy": "[[Tier 0]] - Hub Upgrade 5",
+			"duration": 1,
+			"ingredients": [
+				{
+					"item": "StoneNormal",
+					"amount": 1
+				}
+			],
+			"products": [
+				{
+					"item": "Desc_Stone_C",
+					"amount": 1
+				}
+			],
+			"powerUsage": 5,
+			"somersloopSlots": 0
+		}
+	],
+	"TempRecipe_StonePureMk1_C": [
+		{
+			"name": "Limestone (Pure Mk.1)",
+			"unlockedBy": "[[Tier 0]] - Hub Upgrade 5",
+			"duration": 0.5,
+			"ingredients": [
+				{
+					"item": "StonePure",
+					"amount": 0.5
+				}
+			],
+			"products": [
+				{
+					"item": "Desc_Stone_C",
+					"amount": 1
+				}
+			],
+			"powerUsage": 5,
+			"somersloopSlots": 0
+		}
+	],
+	"TempRecipe_StoneImpureMk2_C": [
+		{
+			"name": "Limestone (Impure Mk.2)",
+			"unlockedBy": "[[Tier 4]] - Advanced Steel Production",
+			"duration": 1,
+			"ingredients": [
+				{
+					"item": "StoneImpure",
+					"amount": 1
+				}
+			],
+			"products": [
+				{
+					"item": "Desc_Stone_C",
+					"amount": 1
+				}
+			],
+			"powerUsage": 15,
+			"somersloopSlots": 0
+		}
+	],
+	"TempRecipe_StoneNormalMk2_C": [
+		{
+			"name": "Limestone (Normal Mk.2)",
+			"unlockedBy": "[[Tier 4]] - Advanced Steel Production",
+			"duration": 0.5,
+			"ingredients": [
+				{
+					"item": "StoneNormal",
+					"amount": 0.5
+				}
+			],
+			"products": [
+				{
+					"item": "Desc_Stone_C",
+					"amount": 1
+				}
+			],
+			"powerUsage": 15,
+			"somersloopSlots": 0
+		}
+	],
+	"TempRecipe_StonePureMk2_C": [
+		{
+			"name": "Limestone (Pure Mk.2)",
+			"unlockedBy": "[[Tier 4]] - Advanced Steel Production",
+			"duration": 0.25,
+			"ingredients": [
+				{
+					"item": "StonePure",
+					"amount": 0.25
+				}
+			],
+			"products": [
+				{
+					"item": "Desc_Stone_C",
+					"amount": 1
+				}
+			],
+			"powerUsage": 15,
+			"somersloopSlots": 0
+		}
+	],
+	"TempRecipe_StoneImpureMk3_C": [
+		{
+			"name": "Limestone (Impure Mk.3)",
+			"unlockedBy": "[[Tier 8]] - Leading-edge Production",
+			"duration": 0.5,
+			"ingredients": [
+				{
+					"item": "StoneImpure",
+					"amount": 0.5
+				}
+			],
+			"products": [
+				{
+					"item": "Desc_Stone_C",
+					"amount": 1
+				}
+			],
+			"powerUsage": 45,
+			"somersloopSlots": 0
+		}
+	],
+	"TempRecipe_StoneNormalMk3_C": [
+		{
+			"name": "Limestone (Normal Mk.3)",
+			"unlockedBy": "[[Tier 8]] - Leading-edge Production",
+			"duration": 0.25,
+			"ingredients": [
+				{
+					"item": "StoneNormal",
+					"amount": 0.25
+				}
+			],
+			"products": [
+				{
+					"item": "Desc_Stone_C",
+					"amount": 1
+				}
+			],
+			"powerUsage": 45,
+			"somersloopSlots": 0
+		}
+	],
+	"TempRecipe_StonePureMk3_C": [
+		{
+			"name": "Limestone (Pure Mk.3)",
+			"unlockedBy": "[[Tier 8]] - Leading-edge Production",
+			"duration": 0.125,
+			"ingredients": [
+				{
+					"item": "StonePure",
+					"amount": 0.125
+				}
+			],
+			"products": [
+				{
+					"item": "Desc_Stone_C",
+					"amount": 1
+				}
+			],
+			"powerUsage": 45,
+			"somersloopSlots": 0
+		}
+	],
+	"TempRecipe_OreCopperImpureMk1_C": [
+		{
+			"name": "Copper Ore (Impure Mk.1)",
+			"unlockedBy": "[[Tier 0]] - Hub Upgrade 5",
+			"duration": 2,
+			"ingredients": [
+				{
+					"item": "CopperImpure",
+					"amount": 2
+				}
+			],
+			"products": [
+				{
+					"item": "Desc_OreCopper_C",
+					"amount": 1
+				}
+			],
+			"powerUsage": 5,
+			"somersloopSlots": 0
+		}
+	],
+	"TempRecipe_OreCopperNormalMk1_C": [
+		{
+			"name": "Copper Ore (Normal Mk.1)",
+			"unlockedBy": "[[Tier 0]] - Hub Upgrade 5",
+			"duration": 1,
+			"ingredients": [
+				{
+					"item": "CopperNormal",
+					"amount": 1
+				}
+			],
+			"products": [
+				{
+					"item": "Desc_OreCopper_C",
+					"amount": 1
+				}
+			],
+			"powerUsage": 5,
+			"somersloopSlots": 0
+		}
+	],
+	"TempRecipe_OreCopperPureMk1_C": [
+		{
+			"name": "Copper Ore (Pure Mk.1)",
+			"unlockedBy": "[[Tier 0]] - Hub Upgrade 5",
+			"duration": 0.5,
+			"ingredients": [
+				{
+					"item": "CopperPure",
+					"amount": 0.5
+				}
+			],
+			"products": [
+				{
+					"item": "Desc_OreCopper_C",
+					"amount": 1
+				}
+			],
+			"powerUsage": 5,
+			"somersloopSlots": 0
+		}
+	],
+	"TempRecipe_OreCopperImpureMk2_C": [
+		{
+			"name": "Copper Ore (Impure Mk.2)",
+			"unlockedBy": "[[Tier 4]] - Advanced Steel Production",
+			"duration": 1,
+			"ingredients": [
+				{
+					"item": "CopperImpure",
+					"amount": 1
+				}
+			],
+			"products": [
+				{
+					"item": "Desc_OreCopper_C",
+					"amount": 1
+				}
+			],
+			"powerUsage": 15,
+			"somersloopSlots": 0
+		}
+	],
+	"TempRecipe_OreCopperNormalMk2_C": [
+		{
+			"name": "Copper Ore (Normal Mk.2)",
+			"unlockedBy": "[[Tier 4]] - Advanced Steel Production",
+			"duration": 0.5,
+			"ingredients": [
+				{
+					"item": "CopperNormal",
+					"amount": 0.5
+				}
+			],
+			"products": [
+				{
+					"item": "Desc_OreCopper_C",
+					"amount": 1
+				}
+			],
+			"powerUsage": 15,
+			"somersloopSlots": 0
+		}
+	],
+	"TempRecipe_OreCopperPureMk2_C": [
+		{
+			"name": "Copper Ore (Pure Mk.2)",
+			"unlockedBy": "[[Tier 4]] - Advanced Steel Production",
+			"duration": 0.25,
+			"ingredients": [
+				{
+					"item": "CopperPure",
+					"amount": 0.25
+				}
+			],
+			"products": [
+				{
+					"item": "Desc_OreCopper_C",
+					"amount": 1
+				}
+			],
+			"powerUsage": 15,
+			"somersloopSlots": 0
+		}
+	],
+	"TempRecipe_OreCopperImpureMk3_C": [
+		{
+			"name": "Copper Ore (Impure Mk.3)",
+			"unlockedBy": "[[Tier 8]] - Leading-edge Production",
+			"duration": 0.5,
+			"ingredients": [
+				{
+					"item": "CopperImpure",
+					"amount": 0.5
+				}
+			],
+			"products": [
+				{
+					"item": "Desc_OreCopper_C",
+					"amount": 1
+				}
+			],
+			"powerUsage": 45,
+			"somersloopSlots": 0
+		}
+	],
+	"TempRecipe_OreCopperNormalMk3_C": [
+		{
+			"name": "Copper Ore (Normal Mk.3)",
+			"unlockedBy": "[[Tier 8]] - Leading-edge Production",
+			"duration": 0.25,
+			"ingredients": [
+				{
+					"item": "CopperNormal",
+					"amount": 0.25
+				}
+			],
+			"products": [
+				{
+					"item": "Desc_OreCopper_C",
+					"amount": 1
+				}
+			],
+			"powerUsage": 45,
+			"somersloopSlots": 0
+		}
+	],
+	"TempRecipe_OreCopperPureMk3_C": [
+		{
+			"name": "Copper Ore (Pure Mk.3)",
+			"unlockedBy": "[[Tier 8]] - Leading-edge Production",
+			"duration": 0.125,
+			"ingredients": [
+				{
+					"item": "CopperPure",
+					"amount": 0.125
+				}
+			],
+			"products": [
+				{
+					"item": "Desc_OreCopper_C",
+					"amount": 1
+				}
+			],
+			"powerUsage": 45,
+			"somersloopSlots": 0
+		}
+	],
+	"TempRecipe_OreIronImpureMk1_C": [
+		{
+			"name": "Iron Ore (Impure Mk.1)",
+			"unlockedBy": "[[Tier 0]] - Hub Upgrade 5",
+			"duration": 2,
+			"ingredients": [
+				{
+					"item": "IronImpure",
+					"amount": 2
+				}
+			],
+			"products": [
+				{
+					"item": "Desc_OreIron_C",
+					"amount": 1
+				}
+			],
+			"powerUsage": 5,
+			"somersloopSlots": 0
+		}
+	],
+	"TempRecipe_OreIronNormalMk1_C": [
+		{
+			"name": "Iron Ore (Normal Mk.1)",
+			"unlockedBy": "[[Tier 0]] - Hub Upgrade 5",
+			"duration": 1,
+			"ingredients": [
+				{
+					"item": "IronNormal",
+					"amount": 1
+				}
+			],
+			"products": [
+				{
+					"item": "Desc_OreIron_C",
+					"amount": 1
+				}
+			],
+			"powerUsage": 5,
+			"somersloopSlots": 0
+		}
+	],
+	"TempRecipe_OreIronPureMk1_C": [
+		{
+			"name": "Iron Ore (Pure Mk.1)",
+			"unlockedBy": "[[Tier 0]] - Hub Upgrade 5",
+			"duration": 0.5,
+			"ingredients": [
+				{
+					"item": "IronPure",
+					"amount": 0.5
+				}
+			],
+			"products": [
+				{
+					"item": "Desc_OreIron_C",
+					"amount": 1
+				}
+			],
+			"powerUsage": 5,
+			"somersloopSlots": 0
+		}
+	],
+	"TempRecipe_OreIronImpureMk2_C": [
+		{
+			"name": "Iron Ore (Impure Mk.2)",
+			"unlockedBy": "[[Tier 4]] - Advanced Steel Production",
+			"duration": 1,
+			"ingredients": [
+				{
+					"item": "IronImpure",
+					"amount": 1
+				}
+			],
+			"products": [
+				{
+					"item": "Desc_OreIron_C",
+					"amount": 1
+				}
+			],
+			"powerUsage": 15,
+			"somersloopSlots": 0
+		}
+	],
+	"TempRecipe_OreIronNormalMk2_C": [
+		{
+			"name": "Iron Ore (Normal Mk.2)",
+			"unlockedBy": "[[Tier 4]] - Advanced Steel Production",
+			"duration": 0.5,
+			"ingredients": [
+				{
+					"item": "IronNormal",
+					"amount": 0.5
+				}
+			],
+			"products": [
+				{
+					"item": "Desc_OreIron_C",
+					"amount": 1
+				}
+			],
+			"powerUsage": 15,
+			"somersloopSlots": 0
+		}
+	],
+	"TempRecipe_OreIronPureMk2_C": [
+		{
+			"name": "Iron Ore (Pure Mk.2)",
+			"unlockedBy": "[[Tier 4]] - Advanced Steel Production",
+			"duration": 0.25,
+			"ingredients": [
+				{
+					"item": "IronPure",
+					"amount": 0.25
+				}
+			],
+			"products": [
+				{
+					"item": "Desc_OreIron_C",
+					"amount": 1
+				}
+			],
+			"powerUsage": 15,
+			"somersloopSlots": 0
+		}
+	],
+	"TempRecipe_OreIronImpureMk3_C": [
+		{
+			"name": "Iron Ore (Impure Mk.3)",
+			"unlockedBy": "[[Tier 8]] - Leading-edge Production",
+			"duration": 0.5,
+			"ingredients": [
+				{
+					"item": "IronImpure",
+					"amount": 0.5
+				}
+			],
+			"products": [
+				{
+					"item": "Desc_OreIron_C",
+					"amount": 1
+				}
+			],
+			"powerUsage": 45,
+			"somersloopSlots": 0
+		}
+	],
+	"TempRecipe_OreIronNormalMk3_C": [
+		{
+			"name": "Iron Ore (Normal Mk.3)",
+			"unlockedBy": "[[Tier 8]] - Leading-edge Production",
+			"duration": 0.25,
+			"ingredients": [
+				{
+					"item": "IronNormal",
+					"amount": 0.25
+				}
+			],
+			"products": [
+				{
+					"item": "Desc_OreIron_C",
+					"amount": 1
+				}
+			],
+			"powerUsage": 45,
+			"somersloopSlots": 0
+		}
+	],
+	"TempRecipe_OreIronPureMk3_C": [
+		{
+			"name": "Iron Ore (Pure Mk.3)",
+			"unlockedBy": "[[Tier 8]] - Leading-edge Production",
+			"duration": 0.125,
+			"ingredients": [
+				{
+					"item": "IronPure",
+					"amount": 0.125
+				}
+			],
+			"products": [
+				{
+					"item": "Desc_OreIron_C",
+					"amount": 1
+				}
+			],
+			"powerUsage": 45,
+			"somersloopSlots": 0
+		}
+	],
+	"TempRecipe_NuclearWaste_C": [
+		{
+			"name": "Uranium Fuel Rod (burning)",
+			"unlockedBy": "[[Tier 8]] - Nuclear Power",
+			"duration": 300,
+			"ingredients": [
+				{
+					"item": "Desc_NuclearFuelRod_C",
+					"amount": 1
+				},
+				{
+					"item": "Desc_Water_C",
+					"amount": 1200
+				}
+			],
+			"products": [
+				{
+					"item": "Desc_NuclearWaste_C",
+					"amount": 50
+				}
+			],
+			"powerUsage": -2500,
+			"somersloopSlots": 0
+		}
+	],
+	"TempRecipe_PlutoniumWaste_C": [
+		{
+			"name": "Plutonium Fuel Rod (burning)",
+			"unlockedBy": "[[Tier 8]] - Particle Enrichment",
+			"duration": 600,
+			"ingredients": [
+				{
+					"item": "Desc_PlutoniumFuelRod_C",
+					"amount": 1
+				},
+				{
+					"item": "Desc_Water_C",
+					"amount": 2400
+				}
+			],
+			"products": [
+				{
+					"item": "Desc_PlutoniumWaste_C",
+					"amount": 10
+				}
+			],
+			"powerUsage": -2500,
+			"somersloopSlots": 0
+		}
+	],
+	"Recipe_IronPlate_C": [
+		{
+			"name": "Iron Plate",
+			"unlockedBy": "Onboarding",
+			"duration": 6,
+			"ingredients": [
+				{
+					"item": "Desc_IronIngot_C",
+					"amount": 3
+				}
+			],
+			"products": [
+				{
+					"item": "Desc_IronPlate_C",
+					"amount": 2
+				}
+			],
+			"powerUsage": 4,
+			"somersloopSlots": 1
+		}
+	],
+	"Recipe_IronRod_C": [
+		{
+			"name": "Iron Rod",
+			"unlockedBy": "Onboarding",
+			"duration": 4,
+			"ingredients": [
+				{
+					"item": "Desc_IronIngot_C",
+					"amount": 1
+				}
+			],
+			"products": [
+				{
+					"item": "Desc_IronRod_C",
+					"amount": 1
+				}
+			],
+			"powerUsage": 4,
+			"somersloopSlots": 1
+		}
+	],
+	"Recipe_IngotIron_C": [
+		{
+			"name": "Iron Ingot",
+			"unlockedBy": "Onboarding",
+			"duration": 2,
+			"ingredients": [
+				{
+					"item": "Desc_OreIron_C",
+					"amount": 1
+				}
+			],
+			"products": [
+				{
+					"item": "Desc_IronIngot_C",
+					"amount": 1
+				}
+			],
+			"powerUsage": 4,
+			"somersloopSlots": 1
+		}
+	],
+	"Recipe_Alternate_RocketFuel_Nitro_C": [
+		{
+			"name": "Nitro Rocket Fuel",
+			"unlockedBy": "[[Sulfur Research|MAM Sulfur Research]] - Rocket Fuel",
+			"duration": 2.4,
+			"ingredients": [
+				{
+					"item": "Desc_LiquidFuel_C",
+					"amount": 4
+				},
+				{
+					"item": "Desc_NitrogenGas_C",
+					"amount": 3
+				},
+				{
+					"item": "Desc_Sulfur_C",
+					"amount": 4
+				},
+				{
+					"item": "Desc_Coal_C",
+					"amount": 2
+				}
+			],
+			"products": [
+				{
+					"item": "Desc_RocketFuel_C",
+					"amount": 6
+				},
+				{
+					"item": "Desc_CompactedCoal_C",
+					"amount": 1
+				}
+			],
+			"powerUsage": 75,
+			"somersloopSlots": 4
+		}
+	],
+	"Recipe_RocketFuel_C": [
+		{
+			"name": "Rocket Fuel",
+			"unlockedBy": "[[Sulfur Research|MAM Sulfur Research]] - Rocket Fuel",
+			"duration": 6,
+			"ingredients": [
+				{
+					"item": "Desc_LiquidTurboFuel_C",
+					"amount": 6
+				},
+				{
+					"item": "Desc_NitricAcid_C",
+					"amount": 1
+				}
+			],
+			"products": [
+				{
+					"item": "Desc_RocketFuel_C",
+					"amount": 10
+				},
+				{
+					"item": "Desc_CompactedCoal_C",
+					"amount": 1
+				}
+			],
+			"powerUsage": 75,
+			"somersloopSlots": 4
+		}
+	],
+	"Recipe_PackagedRocketFuel_C": [
+		{
+			"name": "Packaged Rocket Fuel",
+			"unlockedBy": "[[Sulfur Research|MAM Sulfur Research]] - Rocket Fuel",
+			"duration": 1,
+			"ingredients": [
+				{
+					"item": "Desc_RocketFuel_C",
+					"amount": 2
+				},
+				{
+					"item": "Desc_GasTank_C",
+					"amount": 1
+				}
+			],
+			"products": [
+				{
+					"item": "Desc_PackagedRocketFuel_C",
+					"amount": 1
+				}
+			],
+			"powerUsage": 10,
+			"somersloopSlots": 0
+		}
+	],
+	"Recipe_UnpackageRocketFuel_C": [
+		{
+			"name": "Unpackage Rocket Fuel",
+			"unlockedBy": "[[Sulfur Research|MAM Sulfur Research]] - Rocket Fuel",
+			"duration": 1,
+			"ingredients": [
+				{
+					"item": "Desc_PackagedRocketFuel_C",
+					"amount": 1
+				}
+			],
+			"products": [
+				{
+					"item": "Desc_RocketFuel_C",
+					"amount": 2
+				},
+				{
+					"item": "Desc_GasTank_C",
+					"amount": 1
+				}
+			],
+			"powerUsage": 10,
+			"somersloopSlots": 0
+		}
+	],
+	"Recipe_Alternate_IonizedFuel_Dark_C": [
+		{
+			"name": "Dark-Ion Fuel",
+			"unlockedBy": "[[Tier 9]] - Quantum Encoding AND\u003Cbr\u003E[[Sulfur Research|MAM Sulfur Research]] - Ionized Fuel",
+			"duration": 3,
+			"ingredients": [
+				{
+					"item": "Desc_PackagedRocketFuel_C",
+					"amount": 12
+				},
+				{
+					"item": "Desc_DarkMatter_C",
+					"amount": 4
+				}
+			],
+			"products": [
+				{
+					"item": "Desc_IonizedFuel_C",
+					"amount": 10
+				},
+				{
+					"item": "Desc_CompactedCoal_C",
+					"amount": 2
+				}
+			],
+			"powerUsage": 250,
+			"somersloopSlots": 2
+		}
+	],
+	"Recipe_DarkEnergy_C": [
+		{
+			"name": "Dark Matter Residue",
+			"unlockedBy": "[[Tier 9]] - Quantum Encoding",
+			"duration": 6,
+			"ingredients": [
+				{
+					"item": "Desc_SAMIngot_C",
+					"amount": 5
+				}
+			],
+			"products": [
+				{
+					"item": "Desc_DarkEnergy_C",
+					"amount": 10
+				}
+			],
+			"powerUsage": 250,
+			"somersloopSlots": 2
+		}
+	],
+	"Recipe_QuantumEnergy_C": [
+		{
+			"name": "Excited Photonic Matter",
+			"unlockedBy": "[[Tier 9]] - Quantum Encoding",
+			"duration": 3,
+			"ingredients": [],
+			"products": [
+				{
+					"item": "Desc_QuantumEnergy_C",
+					"amount": 10
+				}
+			],
+			"powerUsage": 250,
+			"somersloopSlots": 2
+		}
+	],
+	"Recipe_DarkMatter_C": [
+		{
+			"name": "Dark Matter Crystal",
+			"unlockedBy": "[[Tier 9]] - Quantum Encoding",
+			"duration": 2,
+			"ingredients": [
+				{
+					"item": "Desc_Diamond_C",
+					"amount": 1
+				},
+				{
+					"item": "Desc_DarkEnergy_C",
+					"amount": 5
+				}
+			],
+			"products": [
+				{
+					"item": "Desc_DarkMatter_C",
+					"amount": 1
+				}
+			],
+			"powerUsage": 1000,
+			"somersloopSlots": 4
+		}
+	],
+	"Recipe_SuperpositionOscillator_C": [
+		{
+			"name": "Superposition Oscillator",
+			"unlockedBy": "[[Tier 9]] - Quantum Encoding",
+			"duration": 12,
+			"ingredients": [
+				{
+					"item": "Desc_DarkMatter_C",
+					"amount": 6
+				},
+				{
+					"item": "Desc_CrystalOscillator_C",
+					"amount": 1
+				},
+				{
+					"item": "Desc_AluminumPlate_C",
+					"amount": 9
+				},
+				{
+					"item": "Desc_QuantumEnergy_C",
+					"amount": 25
+				}
+			],
+			"products": [
+				{
+					"item": "Desc_QuantumOscillator_C",
+					"amount": 1
+				},
+				{
+					"item": "Desc_DarkEnergy_C",
+					"amount": 25
+				}
+			],
+			"powerUsage": 1000,
+			"somersloopSlots": 4
+		}
+	],
+	"Recipe_TemporalProcessor_C": [
+		{
+			"name": "Neural-Quantum Processor",
+			"unlockedBy": "[[Tier 9]] - Quantum Encoding",
+			"duration": 20,
+			"ingredients": [
+				{
+					"item": "Desc_TimeCrystal_C",
+					"amount": 5
+				},
+				{
+					"item": "Desc_ComputerSuper_C",
+					"amount": 1
+				},
+				{
+					"item": "Desc_FicsiteMesh_C",
+					"amount": 15
+				},
+				{
+					"item": "Desc_QuantumEnergy_C",
+					"amount": 25
+				}
+			],
+			"products": [
+				{
+					"item": "Desc_TemporalProcessor_C",
+					"amount": 1
+				},
+				{
+					"item": "Desc_DarkEnergy_C",
+					"amount": 25
+				}
+			],
+			"powerUsage": 1000,
+			"somersloopSlots": 4
+		}
+	],
+	"Recipe_SpaceElevatorPart_12_C": [
+		{
+			"name": "AI Expansion Server",
+			"unlockedBy": "[[Tier 9]] - Quantum Encoding",
+			"duration": 15,
+			"ingredients": [
+				{
+					"item": "Desc_SpaceElevatorPart_6_C",
+					"amount": 1
+				},
+				{
+					"item": "Desc_TemporalProcessor_C",
+					"amount": 1
+				},
+				{
+					"item": "Desc_QuantumOscillator_C",
+					"amount": 1
+				},
+				{
+					"item": "Desc_QuantumEnergy_C",
+					"amount": 25
+				}
+			],
+			"products": [
+				{
+					"item": "Desc_SpaceElevatorPart_12_C",
+					"amount": 1
+				},
+				{
+					"item": "Desc_DarkEnergy_C",
+					"amount": 25
+				}
+			],
+			"powerUsage": 1000,
+			"somersloopSlots": 4
+		}
+	],
+	"Recipe_IonizedFuel_C": [
+		{
+			"name": "Ionized Fuel",
+			"unlockedBy": "[[Sulfur Research|MAM Sulfur Research]] - Ionized Fuel",
+			"duration": 24,
+			"ingredients": [
+				{
+					"item": "Desc_RocketFuel_C",
+					"amount": 16
+				},
+				{
+					"item": "Desc_CrystalShard_C",
+					"amount": 1
+				}
+			],
+			"products": [
+				{
+					"item": "Desc_IonizedFuel_C",
+					"amount": 16
+				},
+				{
+					"item": "Desc_CompactedCoal_C",
+					"amount": 2
+				}
+			],
+			"powerUsage": 30,
+			"somersloopSlots": 2
+		}
+	],
+	"Recipe_PackagedIonizedFuel_C": [
+		{
+			"name": "Packaged Ionized Fuel",
+			"unlockedBy": "[[Sulfur Research|MAM Sulfur Research]] - Ionized Fuel",
+			"duration": 3,
+			"ingredients": [
+				{
+					"item": "Desc_IonizedFuel_C",
+					"amount": 4
+				},
+				{
+					"item": "Desc_GasTank_C",
+					"amount": 2
+				}
+			],
+			"products": [
+				{
+					"item": "Desc_PackagedIonizedFuel_C",
+					"amount": 2
+				}
+			],
+			"powerUsage": 10,
+			"somersloopSlots": 0
+		}
+	],
+	"Recipe_UnpackageIonizedFuel_C": [
+		{
+			"name": "Unpackage Ionized Fuel",
+			"unlockedBy": "[[Sulfur Research|MAM Sulfur Research]] - Ionized Fuel",
+			"duration": 3,
+			"ingredients": [
+				{
+					"item": "Desc_PackagedIonizedFuel_C",
+					"amount": 2
+				}
+			],
+			"products": [
+				{
+					"item": "Desc_IonizedFuel_C",
+					"amount": 4
+				},
+				{
+					"item": "Desc_GasTank_C",
+					"amount": 2
+				}
+			],
+			"powerUsage": 10,
+			"somersloopSlots": 0
+		}
+	],
+	"Recipe_Alternate_Diamond_Turbo_C": [
+		{
+			"name": "Turbo Diamonds",
+			"unlockedBy": "[[Tier 9]] - Matter Conversion AND\u003Cbr\u003E[[Sulfur Research|MAM Sulfur Research]] - Turbofuel",
+			"duration": 3,
+			"ingredients": [
+				{
+					"item": "Desc_Coal_C",
+					"amount": 30
+				},
+				{
+					"item": "Desc_TurboFuel_C",
+					"amount": 2
+				}
+			],
+			"products": [
+				{
+					"item": "Desc_Diamond_C",
+					"amount": 3
+				}
+			],
+			"powerUsage": 500,
+			"somersloopSlots": 4
+		}
+	],
+	"Recipe_SAMFluctuator_C": [
+		{
+			"name": "SAM Fluctuator",
+			"unlockedBy": "[[Alien Technology Research|MAM Alien Technology Research]] - SAM Fluctuator OR\u003Cbr\u003E[[Tier 9]] - Matter Conversion",
+			"duration": 6,
+			"ingredients": [
+				{
+					"item": "Desc_SAMIngot_C",
+					"amount": 6
+				},
+				{
+					"item": "Desc_Wire_C",
+					"amount": 5
+				},
+				{
+					"item": "Desc_SteelPipe_C",
+					"amount": 3
+				}
+			],
+			"products": [
+				{
+					"item": "Desc_SAMFluctuator_C",
+					"amount": 1
+				}
+			],
+			"powerUsage": 55,
+			"somersloopSlots": 4
+		}
+	],
+	"Recipe_FicsiteMesh_C": [
+		{
+			"name": "Ficsite Trigon",
+			"unlockedBy": "[[Tier 9]] - Matter Conversion",
+			"duration": 6,
+			"ingredients": [
+				{
+					"item": "Desc_FicsiteIngot_C",
+					"amount": 1
+				}
+			],
+			"products": [
+				{
+					"item": "Desc_FicsiteMesh_C",
+					"amount": 3
+				}
+			],
+			"powerUsage": 4,
+			"somersloopSlots": 1
+		}
+	],
+	"Recipe_FicsiteIngot_Iron_C": [
+		{
+			"name": "Ficsite Ingot (Iron)",
+			"unlockedBy": "[[Tier 9]] - Matter Conversion",
+			"duration": 6,
+			"ingredients": [
+				{
+					"item": "Desc_SAMIngot_C",
+					"amount": 4
+				},
+				{
+					"item": "Desc_IronIngot_C",
+					"amount": 24
+				}
+			],
+			"products": [
+				{
+					"item": "Desc_FicsiteIngot_C",
+					"amount": 1
+				}
+			],
+			"powerUsage": 250,
+			"somersloopSlots": 2
+		}
+	],
+	"Recipe_TimeCrystal_C": [
+		{
+			"name": "Time Crystal",
+			"unlockedBy": "[[Tier 9]] - Matter Conversion",
+			"duration": 10,
+			"ingredients": [
+				{
+					"item": "Desc_Diamond_C",
+					"amount": 2
+				}
+			],
+			"products": [
+				{
+					"item": "Desc_TimeCrystal_C",
+					"amount": 1
+				}
+			],
+			"powerUsage": 250,
+			"somersloopSlots": 2
+		}
+	],
+	"Recipe_Diamond_C": [
+		{
+			"name": "Diamonds",
+			"unlockedBy": "[[Tier 9]] - Matter Conversion",
+			"duration": 2,
+			"ingredients": [
+				{
+					"item": "Desc_Coal_C",
+					"amount": 20
+				}
+			],
+			"products": [
+				{
+					"item": "Desc_Diamond_C",
+					"amount": 1
+				}
+			],
+			"powerUsage": 500,
+			"somersloopSlots": 4
+		}
+	],
+	"Recipe_IngotSAM_C": [
+		{
+			"name": "Reanimated SAM",
+			"unlockedBy": "[[Alien Technology Research|MAM Alien Technology Research]] - SAM Reanimation OR\u003Cbr\u003E[[Tier 9]] - Matter Conversion",
+			"duration": 2,
+			"ingredients": [
+				{
+					"item": "Desc_SAM_C",
+					"amount": 4
+				}
+			],
+			"products": [
+				{
+					"item": "Desc_SAMIngot_C",
+					"amount": 1
+				}
+			],
+			"powerUsage": 4,
+			"somersloopSlots": 1
+		}
+	],
+	"Recipe_SpaceElevatorPart_10_C": [
+		{
+			"name": "Biochemical Sculptor",
+			"unlockedBy": "[[Tier 9]] - Matter Conversion",
+			"duration": 120,
+			"ingredients": [
+				{
+					"item": "Desc_SpaceElevatorPart_7_C",
+					"amount": 1
+				},
+				{
+					"item": "Desc_FicsiteMesh_C",
+					"amount": 80
+				},
+				{
+					"item": "Desc_Water_C",
+					"amount": 20
+				}
+			],
+			"products": [
+				{
+					"item": "Desc_SpaceElevatorPart_10_C",
+					"amount": 4
+				}
+			],
+			"powerUsage": 75,
+			"somersloopSlots": 4
+		}
+	],
+	"Recipe_FicsiteIngot_AL_C": [
+		{
+			"name": "Ficsite Ingot (Aluminum)",
+			"unlockedBy": "[[Tier 9]] - Matter Conversion",
+			"duration": 2,
+			"ingredients": [
+				{
+					"item": "Desc_SAMIngot_C",
+					"amount": 2
+				},
+				{
+					"item": "Desc_AluminumIngot_C",
+					"amount": 4
+				}
+			],
+			"products": [
+				{
+					"item": "Desc_FicsiteIngot_C",
+					"amount": 1
+				}
+			],
+			"powerUsage": 250,
+			"somersloopSlots": 2
+		}
+	],
+	"Recipe_FicsiteIngot_CAT_C": [
+		{
+			"name": "Ficsite Ingot (Caterium)",
+			"unlockedBy": "[[Tier 9]] - Matter Conversion",
+			"duration": 4,
+			"ingredients": [
+				{
+					"item": "Desc_SAMIngot_C",
+					"amount": 3
+				},
+				{
+					"item": "Desc_GoldIngot_C",
+					"amount": 4
+				}
+			],
+			"products": [
+				{
+					"item": "Desc_FicsiteIngot_C",
+					"amount": 1
+				}
+			],
+			"powerUsage": 250,
+			"somersloopSlots": 2
+		}
+	],
+	"Recipe_Bauxite_Caterium_C": [
+		{
+			"name": "Bauxite (Caterium)",
+			"unlockedBy": "[[Tier 9]] - Matter Conversion",
+			"duration": 6,
+			"ingredients": [
+				{
+					"item": "Desc_SAMIngot_C",
+					"amount": 1
+				},
+				{
+					"item": "Desc_OreGold_C",
+					"amount": 15
+				}
+			],
+			"products": [
+				{
+					"item": "Desc_OreBauxite_C",
+					"amount": 12
+				}
+			],
+			"powerUsage": 250,
+			"somersloopSlots": 2
+		}
+	],
+	"Recipe_Bauxite_Copper_C": [
+		{
+			"name": "Bauxite (Copper)",
+			"unlockedBy": "[[Tier 9]] - Matter Conversion",
+			"duration": 6,
+			"ingredients": [
+				{
+					"item": "Desc_SAMIngot_C",
+					"amount": 1
+				},
+				{
+					"item": "Desc_OreCopper_C",
+					"amount": 18
+				}
+			],
+			"products": [
+				{
+					"item": "Desc_OreBauxite_C",
+					"amount": 12
+				}
+			],
+			"powerUsage": 250,
+			"somersloopSlots": 2
+		}
+	],
+	"Recipe_Caterium_Copper_C": [
+		{
+			"name": "Caterium Ore (Copper)",
+			"unlockedBy": "[[Tier 9]] - Matter Conversion",
+			"duration": 6,
+			"ingredients": [
+				{
+					"item": "Desc_SAMIngot_C",
+					"amount": 1
+				},
+				{
+					"item": "Desc_OreCopper_C",
+					"amount": 15
+				}
+			],
+			"products": [
+				{
+					"item": "Desc_OreGold_C",
+					"amount": 12
+				}
+			],
+			"powerUsage": 250,
+			"somersloopSlots": 2
+		}
+	],
+	"Recipe_Caterium_Quartz_C": [
+		{
+			"name": "Caterium Ore (Quartz)",
+			"unlockedBy": "[[Tier 9]] - Matter Conversion",
+			"duration": 6,
+			"ingredients": [
+				{
+					"item": "Desc_SAMIngot_C",
+					"amount": 1
+				},
+				{
+					"item": "Desc_RawQuartz_C",
+					"amount": 12
+				}
+			],
+			"products": [
+				{
+					"item": "Desc_OreGold_C",
+					"amount": 12
+				}
+			],
+			"powerUsage": 250,
+			"somersloopSlots": 2
+		}
+	],
+	"Recipe_Coal_Iron_C": [
+		{
+			"name": "Coal (Iron)",
+			"unlockedBy": "[[Tier 9]] - Matter Conversion",
+			"duration": 6,
+			"ingredients": [
+				{
+					"item": "Desc_SAMIngot_C",
+					"amount": 1
+				},
+				{
+					"item": "Desc_OreIron_C",
+					"amount": 18
+				}
+			],
+			"products": [
+				{
+					"item": "Desc_Coal_C",
+					"amount": 12
+				}
+			],
+			"powerUsage": 250,
+			"somersloopSlots": 2
+		}
+	],
+	"Recipe_Coal_Limestone_C": [
+		{
+			"name": "Coal (Limestone)",
+			"unlockedBy": "[[Tier 9]] - Matter Conversion",
+			"duration": 6,
+			"ingredients": [
+				{
+					"item": "Desc_SAMIngot_C",
+					"amount": 1
+				},
+				{
+					"item": "Desc_Stone_C",
+					"amount": 36
+				}
+			],
+			"products": [
+				{
+					"item": "Desc_Coal_C",
+					"amount": 12
+				}
+			],
+			"powerUsage": 250,
+			"somersloopSlots": 2
+		}
+	],
+	"Recipe_Copper_Quartz_C": [
+		{
+			"name": "Copper Ore (Quartz)",
+			"unlockedBy": "[[Tier 9]] - Matter Conversion",
+			"duration": 6,
+			"ingredients": [
+				{
+					"item": "Desc_SAMIngot_C",
+					"amount": 1
+				},
+				{
+					"item": "Desc_RawQuartz_C",
+					"amount": 10
+				}
+			],
+			"products": [
+				{
+					"item": "Desc_OreCopper_C",
+					"amount": 12
+				}
+			],
+			"powerUsage": 250,
+			"somersloopSlots": 2
+		}
+	],
+	"Recipe_Copper_Sulfur_C": [
+		{
+			"name": "Copper Ore (Sulfur)",
+			"unlockedBy": "[[Tier 9]] - Matter Conversion",
+			"duration": 6,
+			"ingredients": [
+				{
+					"item": "Desc_SAMIngot_C",
+					"amount": 1
+				},
+				{
+					"item": "Desc_Sulfur_C",
+					"amount": 12
+				}
+			],
+			"products": [
+				{
+					"item": "Desc_OreCopper_C",
+					"amount": 12
+				}
+			],
+			"powerUsage": 250,
+			"somersloopSlots": 2
+		}
+	],
+	"Recipe_Iron_Limestone_C": [
+		{
+			"name": "Iron Ore (Limestone)",
+			"unlockedBy": "[[Tier 9]] - Matter Conversion",
+			"duration": 6,
+			"ingredients": [
+				{
+					"item": "Desc_SAMIngot_C",
+					"amount": 1
+				},
+				{
+					"item": "Desc_Stone_C",
+					"amount": 24
+				}
+			],
+			"products": [
+				{
+					"item": "Desc_OreIron_C",
+					"amount": 12
+				}
+			],
+			"powerUsage": 250,
+			"somersloopSlots": 2
+		}
+	],
+	"Recipe_Limestone_Sulfur_C": [
+		{
+			"name": "Limestone (Sulfur)",
+			"unlockedBy": "[[Tier 9]] - Matter Conversion",
+			"duration": 6,
+			"ingredients": [
+				{
+					"item": "Desc_SAMIngot_C",
+					"amount": 1
+				},
+				{
+					"item": "Desc_Sulfur_C",
+					"amount": 2
+				}
+			],
+			"products": [
+				{
+					"item": "Desc_Stone_C",
+					"amount": 12
+				}
+			],
+			"powerUsage": 250,
+			"somersloopSlots": 2
+		}
+	],
+	"Recipe_Nitrogen_Bauxite_C": [
+		{
+			"name": "Nitrogen Gas (Bauxite)",
+			"unlockedBy": "[[Tier 9]] - Matter Conversion",
+			"duration": 6,
+			"ingredients": [
+				{
+					"item": "Desc_SAMIngot_C",
+					"amount": 1
+				},
+				{
+					"item": "Desc_OreBauxite_C",
+					"amount": 10
+				}
+			],
+			"products": [
+				{
+					"item": "Desc_NitrogenGas_C",
+					"amount": 12
+				}
+			],
+			"powerUsage": 250,
+			"somersloopSlots": 2
+		}
+	],
+	"Recipe_Nitrogen_Caterium_C": [
+		{
+			"name": "Nitrogen Gas (Caterium)",
+			"unlockedBy": "[[Tier 9]] - Matter Conversion",
+			"duration": 6,
+			"ingredients": [
+				{
+					"item": "Desc_SAMIngot_C",
+					"amount": 1
+				},
+				{
+					"item": "Desc_OreGold_C",
+					"amount": 12
+				}
+			],
+			"products": [
+				{
+					"item": "Desc_NitrogenGas_C",
+					"amount": 12
+				}
+			],
+			"powerUsage": 250,
+			"somersloopSlots": 2
+		}
+	],
+	"Recipe_Quartz_Bauxite_C": [
+		{
+			"name": "Raw Quartz (Bauxite)",
+			"unlockedBy": "[[Tier 9]] - Matter Conversion",
+			"duration": 6,
+			"ingredients": [
+				{
+					"item": "Desc_SAMIngot_C",
+					"amount": 1
+				},
+				{
+					"item": "Desc_OreBauxite_C",
+					"amount": 10
+				}
+			],
+			"products": [
+				{
+					"item": "Desc_RawQuartz_C",
+					"amount": 12
+				}
+			],
+			"powerUsage": 250,
+			"somersloopSlots": 2
+		}
+	],
+	"Recipe_Quartz_Coal_C": [
+		{
+			"name": "Raw Quartz (Coal)",
+			"unlockedBy": "[[Tier 9]] - Matter Conversion",
+			"duration": 6,
+			"ingredients": [
+				{
+					"item": "Desc_SAMIngot_C",
+					"amount": 1
+				},
+				{
+					"item": "Desc_Coal_C",
+					"amount": 24
+				}
+			],
+			"products": [
+				{
+					"item": "Desc_RawQuartz_C",
+					"amount": 12
+				}
+			],
+			"powerUsage": 250,
+			"somersloopSlots": 2
+		}
+	],
+	"Recipe_Sulfur_Coal_C": [
+		{
+			"name": "Sulfur (Coal)",
+			"unlockedBy": "[[Tier 9]] - Matter Conversion",
+			"duration": 6,
+			"ingredients": [
+				{
+					"item": "Desc_SAMIngot_C",
+					"amount": 1
+				},
+				{
+					"item": "Desc_Coal_C",
+					"amount": 20
+				}
+			],
+			"products": [
+				{
+					"item": "Desc_Sulfur_C",
+					"amount": 12
+				}
+			],
+			"powerUsage": 250,
+			"somersloopSlots": 2
+		}
+	],
+	"Recipe_Sulfur_Iron_C": [
+		{
+			"name": "Sulfur (Iron)",
+			"unlockedBy": "[[Tier 9]] - Matter Conversion",
+			"duration": 6,
+			"ingredients": [
+				{
+					"item": "Desc_SAMIngot_C",
+					"amount": 1
+				},
+				{
+					"item": "Desc_OreIron_C",
+					"amount": 30
+				}
+			],
+			"products": [
+				{
+					"item": "Desc_Sulfur_C",
+					"amount": 12
+				}
+			],
+			"powerUsage": 250,
+			"somersloopSlots": 2
+		}
+	],
+	"Recipe_Uranium_Bauxite_C": [
+		{
+			"name": "Uranium Ore (Bauxite)",
+			"unlockedBy": "[[Tier 9]] - Matter Conversion",
+			"duration": 6,
+			"ingredients": [
+				{
+					"item": "Desc_SAMIngot_C",
+					"amount": 1
+				},
+				{
+					"item": "Desc_OreBauxite_C",
+					"amount": 48
+				}
+			],
+			"products": [
+				{
+					"item": "Desc_OreUranium_C",
+					"amount": 12
+				}
+			],
+			"powerUsage": 250,
+			"somersloopSlots": 2
+		}
+	],
+	"Recipe_Alternate_Turbofuel_C": [
+		{
+			"name": "Turbofuel",
+			"unlockedBy": "[[Sulfur Research|MAM Sulfur Research]] - Turbofuel",
+			"duration": 16,
+			"ingredients": [
+				{
+					"item": "Desc_LiquidFuel_C",
+					"amount": 6
+				},
+				{
+					"item": "Desc_CompactedCoal_C",
+					"amount": 4
+				}
+			],
+			"products": [
+				{
+					"item": "Desc_LiquidTurboFuel_C",
+					"amount": 5
+				}
+			],
+			"powerUsage": 30,
+			"somersloopSlots": 2
+		}
+	],
+	"Recipe_PackagedTurboFuel_C": [
+		{
+			"name": "Packaged Turbofuel",
+			"unlockedBy": "[[Sulfur Research|MAM Sulfur Research]] - Turbofuel",
+			"duration": 6,
+			"ingredients": [
+				{
+					"item": "Desc_LiquidTurboFuel_C",
+					"amount": 2
+				},
+				{
+					"item": "Desc_FluidCanister_C",
+					"amount": 2
+				}
+			],
+			"products": [
+				{
+					"item": "Desc_TurboFuel_C",
+					"amount": 2
+				}
+			],
+			"powerUsage": 10,
+			"somersloopSlots": 0
+		}
+	],
+	"Recipe_UnpackageTurboFuel_C": [
+		{
+			"name": "Unpackage Turbofuel",
+			"unlockedBy": "[[Tier 7]] - Control System Development OR\u003Cbr\u003E[[Sulfur Research|MAM Sulfur Research]] - Turbofuel OR\u003Cbr\u003E[[Tier 5]] - Oil Processing AND\u003Cbr\u003E[[Sulfur Research|MAM Sulfur Research]] - Compacted Coal",
+			"duration": 6,
+			"ingredients": [
+				{
+					"item": "Desc_TurboFuel_C",
+					"amount": 2
+				}
+			],
+			"products": [
+				{
+					"item": "Desc_LiquidTurboFuel_C",
+					"amount": 2
+				},
+				{
+					"item": "Desc_FluidCanister_C",
+					"amount": 2
+				}
+			],
+			"powerUsage": 10,
+			"somersloopSlots": 0
+		}
+	],
+	"Recipe_Alternate_EnrichedCoal_C": [
+		{
+			"name": "Compacted Coal",
+			"unlockedBy": "[[Sulfur Research|MAM Sulfur Research]] - Compacted Coal",
+			"duration": 12,
+			"ingredients": [
+				{
+					"item": "Desc_Coal_C",
+					"amount": 5
+				},
+				{
+					"item": "Desc_Sulfur_C",
+					"amount": 5
+				}
+			],
+			"products": [
+				{
+					"item": "Desc_CompactedCoal_C",
+					"amount": 5
+				}
+			],
+			"powerUsage": 15,
+			"somersloopSlots": 2
+		}
+	],
+	"Recipe_CircuitBoard_C": [
+		{
+			"name": "Circuit Board",
+			"unlockedBy": "[[Tier 5]] - Oil Processing",
+			"duration": 8,
+			"ingredients": [
+				{
+					"item": "Desc_CopperSheet_C",
+					"amount": 2
+				},
+				{
+					"item": "Desc_Plastic_C",
+					"amount": 4
+				}
+			],
+			"products": [
+				{
+					"item": "Desc_CircuitBoard_C",
+					"amount": 1
+				}
+			],
+			"powerUsage": 15,
+			"somersloopSlots": 2
+		}
+	],
+	"Recipe_LiquidFuel_C": [
+		{
+			"name": "Fuel",
+			"unlockedBy": "[[Tier 5]] - Oil Processing",
+			"duration": 6,
+			"ingredients": [
+				{
+					"item": "Desc_LiquidOil_C",
+					"amount": 6
+				}
+			],
+			"products": [
+				{
+					"item": "Desc_LiquidFuel_C",
+					"amount": 4
+				},
+				{
+					"item": "Desc_PolymerResin_C",
+					"amount": 3
+				}
+			],
+			"powerUsage": 30,
+			"somersloopSlots": 2
+		}
+	],
+	"Recipe_PetroleumCoke_C": [
+		{
+			"name": "Petroleum Coke",
+			"unlockedBy": "[[Tier 5]] - Oil Processing",
+			"duration": 6,
+			"ingredients": [
+				{
+					"item": "Desc_HeavyOilResidue_C",
+					"amount": 4
+				}
+			],
+			"products": [
+				{
+					"item": "Desc_PetroleumCoke_C",
+					"amount": 12
+				}
+			],
+			"powerUsage": 30,
+			"somersloopSlots": 2
+		}
+	],
+	"Recipe_Plastic_C": [
+		{
+			"name": "Plastic",
+			"unlockedBy": "[[Tier 5]] - Oil Processing",
+			"duration": 6,
+			"ingredients": [
+				{
+					"item": "Desc_LiquidOil_C",
+					"amount": 3
+				}
+			],
+			"products": [
+				{
+					"item": "Desc_Plastic_C",
+					"amount": 2
+				},
+				{
+					"item": "Desc_HeavyOilResidue_C",
+					"amount": 1
+				}
+			],
+			"powerUsage": 30,
+			"somersloopSlots": 2
+		}
+	],
+	"Recipe_Rubber_C": [
+		{
+			"name": "Rubber",
+			"unlockedBy": "[[Tier 5]] - Oil Processing",
+			"duration": 6,
+			"ingredients": [
+				{
+					"item": "Desc_LiquidOil_C",
+					"amount": 3
+				}
+			],
+			"products": [
+				{
+					"item": "Desc_Rubber_C",
+					"amount": 2
+				},
+				{
+					"item": "Desc_HeavyOilResidue_C",
+					"amount": 2
+				}
+			],
+			"powerUsage": 30,
+			"somersloopSlots": 2
+		}
+	],
+	"Recipe_ResidualFuel_C": [
+		{
+			"name": "Residual Fuel",
+			"unlockedBy": "[[Tier 5]] - Oil Processing",
+			"duration": 6,
+			"ingredients": [
+				{
+					"item": "Desc_HeavyOilResidue_C",
+					"amount": 6
+				}
+			],
+			"products": [
+				{
+					"item": "Desc_LiquidFuel_C",
+					"amount": 4
+				}
+			],
+			"powerUsage": 30,
+			"somersloopSlots": 2
+		}
+	],
+	"Recipe_ResidualPlastic_C": [
+		{
+			"name": "Residual Plastic",
+			"unlockedBy": "[[Tier 5]] - Oil Processing",
+			"duration": 6,
+			"ingredients": [
+				{
+					"item": "Desc_PolymerResin_C",
+					"amount": 6
+				},
+				{
+					"item": "Desc_Water_C",
+					"amount": 2
+				}
+			],
+			"products": [
+				{
+					"item": "Desc_Plastic_C",
+					"amount": 2
+				}
+			],
+			"powerUsage": 30,
+			"somersloopSlots": 2
+		}
+	],
+	"Recipe_ResidualRubber_C": [
+		{
+			"name": "Residual Rubber",
+			"unlockedBy": "[[Tier 5]] - Oil Processing",
+			"duration": 6,
+			"ingredients": [
+				{
+					"item": "Desc_PolymerResin_C",
+					"amount": 4
+				},
+				{
+					"item": "Desc_Water_C",
+					"amount": 4
+				}
+			],
+			"products": [
+				{
+					"item": "Desc_Rubber_C",
+					"amount": 2
+				}
+			],
+			"powerUsage": 30,
+			"somersloopSlots": 2
+		}
+	],
+	"Recipe_Alternate_Diamond_Pink_C": [
+		{
+			"name": "Pink Diamonds",
+			"unlockedBy": "[[Tier 9]] - Matter Conversion",
+			"duration": 4,
+			"ingredients": [
+				{
+					"item": "Desc_Coal_C",
+					"amount": 8
+				},
+				{
+					"item": "Desc_QuartzCrystal_C",
+					"amount": 3
+				}
+			],
+			"products": [
+				{
+					"item": "Desc_Diamond_C",
+					"amount": 1
+				}
+			],
+			"powerUsage": 250,
+			"somersloopSlots": 2
+		}
+	],
+	"Recipe_Alternate_Diamond_Petroleum_C": [
+		{
+			"name": "Petroleum Diamonds",
+			"unlockedBy": "[[Tier 9]] - Matter Conversion",
+			"duration": 2,
+			"ingredients": [
+				{
+					"item": "Desc_PetroleumCoke_C",
+					"amount": 24
+				}
+			],
+			"products": [
+				{
+					"item": "Desc_Diamond_C",
+					"amount": 1
+				}
+			],
+			"powerUsage": 500,
+			"somersloopSlots": 4
+		}
+	],
+	"Recipe_Alternate_Diamond_OilBased_C": [
+		{
+			"name": "Oil-Based Diamonds",
+			"unlockedBy": "[[Tier 9]] - Matter Conversion",
+			"duration": 3,
+			"ingredients": [
+				{
+					"item": "Desc_LiquidOil_C",
+					"amount": 10
+				}
+			],
+			"products": [
+				{
+					"item": "Desc_Diamond_C",
+					"amount": 2
+				}
+			],
+			"powerUsage": 500,
+			"somersloopSlots": 4
+		}
+	],
+	"Recipe_Alternate_Diamond_Cloudy_C": [
+		{
+			"name": "Cloudy Diamonds",
+			"unlockedBy": "[[Tier 9]] - Matter Conversion",
+			"duration": 3,
+			"ingredients": [
+				{
+					"item": "Desc_Coal_C",
+					"amount": 12
+				},
+				{
+					"item": "Desc_Stone_C",
+					"amount": 24
+				}
+			],
+			"products": [
+				{
+					"item": "Desc_Diamond_C",
+					"amount": 1
+				}
+			],
+			"powerUsage": 500,
+			"somersloopSlots": 4
+		}
+	],
+	"Recipe_Alternate_DarkMatter_Trap_C": [
+		{
+			"name": "Dark Matter Trap",
+			"unlockedBy": "[[Tier 9]] - Quantum Encoding",
+			"duration": 2,
+			"ingredients": [
+				{
+					"item": "Desc_TimeCrystal_C",
+					"amount": 1
+				},
+				{
+					"item": "Desc_DarkEnergy_C",
+					"amount": 5
+				}
+			],
+			"products": [
+				{
+					"item": "Desc_DarkMatter_C",
+					"amount": 2
+				}
+			],
+			"powerUsage": 1000,
+			"somersloopSlots": 4
+		}
+	],
+	"Recipe_Alternate_DarkMatter_Crystallization_C": [
+		{
+			"name": "Dark Matter Crystallization",
+			"unlockedBy": "[[Tier 9]] - Quantum Encoding",
+			"duration": 3,
+			"ingredients": [
+				{
+					"item": "Desc_DarkEnergy_C",
+					"amount": 10
+				}
+			],
+			"products": [
+				{
+					"item": "Desc_DarkMatter_C",
+					"amount": 1
+				}
+			],
+			"powerUsage": 1000,
+			"somersloopSlots": 4
+		}
+	],
+	"Recipe_Alternate_WetConcrete_C": [
+		{
+			"name": "Wet Concrete",
+			"unlockedBy": "[[Tier 3]] - Coal Power",
+			"duration": 3,
+			"ingredients": [
+				{
+					"item": "Desc_Stone_C",
+					"amount": 6
+				},
+				{
+					"item": "Desc_Water_C",
+					"amount": 5
+				}
+			],
+			"products": [
+				{
+					"item": "Desc_Cement_C",
+					"amount": 4
+				}
+			],
+			"powerUsage": 30,
+			"somersloopSlots": 2
+		}
+	],
+	"Recipe_Alternate_TurboHeavyFuel_C": [
+		{
+			"name": "Turbo Heavy Fuel",
+			"unlockedBy": "[[Tier 5]] - Oil Processing AND\u003Cbr\u003E[[Sulfur Research|MAM Sulfur Research]] - Compacted Coal",
+			"duration": 8,
+			"ingredients": [
+				{
+					"item": "Desc_HeavyOilResidue_C",
+					"amount": 5
+				},
+				{
+					"item": "Desc_CompactedCoal_C",
+					"amount": 4
+				}
+			],
+			"products": [
+				{
+					"item": "Desc_LiquidTurboFuel_C",
+					"amount": 4
+				}
+			],
+			"powerUsage": 30,
+			"somersloopSlots": 2
+		}
+	],
+	"Recipe_Alternate_SteelRod_C": [
+		{
+			"name": "Steel Rod",
+			"unlockedBy": "[[Tier 3]] - Basic Steel Production",
+			"duration": 5,
+			"ingredients": [
+				{
+					"item": "Desc_SteelIngot_C",
+					"amount": 1
+				}
+			],
+			"products": [
+				{
+					"item": "Desc_IronRod_C",
+					"amount": 4
+				}
+			],
+			"powerUsage": 4,
+			"somersloopSlots": 1
+		}
+	],
+	"Recipe_SteelBeam_C": [
+		{
+			"name": "Steel Beam",
+			"unlockedBy": "[[Tier 3]] - Basic Steel Production",
+			"duration": 4,
+			"ingredients": [
+				{
+					"item": "Desc_SteelIngot_C",
+					"amount": 4
+				}
+			],
+			"products": [
+				{
+					"item": "Desc_SteelPlate_C",
+					"amount": 1
+				}
+			],
+			"powerUsage": 4,
+			"somersloopSlots": 1
+		}
+	],
+	"Recipe_SteelPipe_C": [
+		{
+			"name": "Steel Pipe",
+			"unlockedBy": "[[Tier 3]] - Basic Steel Production",
+			"duration": 6,
+			"ingredients": [
+				{
+					"item": "Desc_SteelIngot_C",
+					"amount": 3
+				}
+			],
+			"products": [
+				{
+					"item": "Desc_SteelPipe_C",
+					"amount": 2
+				}
+			],
+			"powerUsage": 4,
+			"somersloopSlots": 1
+		}
+	],
+	"Recipe_IngotSteel_C": [
+		{
+			"name": "Steel Ingot",
+			"unlockedBy": "[[Tier 3]] - Basic Steel Production",
+			"duration": 4,
+			"ingredients": [
+				{
+					"item": "Desc_OreIron_C",
+					"amount": 3
+				},
+				{
+					"item": "Desc_Coal_C",
+					"amount": 3
+				}
+			],
+			"products": [
+				{
+					"item": "Desc_SteelIngot_C",
+					"amount": 3
+				}
+			],
+			"powerUsage": 16,
+			"somersloopSlots": 2
+		}
+	],
+	"Recipe_SpaceElevatorPart_2_C": [
+		{
+			"name": "Versatile Framework",
+			"unlockedBy": "[[Tier 3]] - Basic Steel Production",
+			"duration": 24,
+			"ingredients": [
+				{
+					"item": "Desc_ModularFrame_C",
+					"amount": 1
+				},
+				{
+					"item": "Desc_SteelPlate_C",
+					"amount": 12
+				}
+			],
+			"products": [
+				{
+					"item": "Desc_SpaceElevatorPart_2_C",
+					"amount": 2
+				}
+			],
+			"powerUsage": 15,
+			"somersloopSlots": 2
+		}
+	],
+	"Recipe_Alternate_SteelCanister_C": [
+		{
+			"name": "Steel Canister",
+			"unlockedBy": "[[Tier 5]] - Fluid Packaging",
+			"duration": 6,
+			"ingredients": [
+				{
+					"item": "Desc_SteelIngot_C",
+					"amount": 4
+				}
+			],
+			"products": [
+				{
+					"item": "Desc_FluidCanister_C",
+					"amount": 4
+				}
+			],
+			"powerUsage": 4,
+			"somersloopSlots": 1
+		}
+	],
+	"Recipe_FluidCanister_C": [
+		{
+			"name": "Empty Canister",
+			"unlockedBy": "[[Tier 5]] - Fluid Packaging",
+			"duration": 4,
+			"ingredients": [
+				{
+					"item": "Desc_Plastic_C",
+					"amount": 2
+				}
+			],
+			"products": [
+				{
+					"item": "Desc_FluidCanister_C",
+					"amount": 4
+				}
+			],
+			"powerUsage": 4,
+			"somersloopSlots": 1
+		}
+	],
+	"Recipe_Fuel_C": [
+		{
+			"name": "Packaged Fuel",
+			"unlockedBy": "[[Tier 5]] - Fluid Packaging",
+			"duration": 3,
+			"ingredients": [
+				{
+					"item": "Desc_LiquidFuel_C",
+					"amount": 2
+				},
+				{
+					"item": "Desc_FluidCanister_C",
+					"amount": 2
+				}
+			],
+			"products": [
+				{
+					"item": "Desc_Fuel_C",
+					"amount": 2
+				}
+			],
+			"powerUsage": 10,
+			"somersloopSlots": 0
+		}
+	],
+	"Recipe_PackagedCrudeOil_C": [
+		{
+			"name": "Packaged Oil",
+			"unlockedBy": "[[Tier 5]] - Fluid Packaging",
+			"duration": 4,
+			"ingredients": [
+				{
+					"item": "Desc_LiquidOil_C",
+					"amount": 2
+				},
+				{
+					"item": "Desc_FluidCanister_C",
+					"amount": 2
+				}
+			],
+			"products": [
+				{
+					"item": "Desc_PackagedOil_C",
+					"amount": 2
+				}
+			],
+			"powerUsage": 10,
+			"somersloopSlots": 0
+		}
+	],
+	"Recipe_PackagedOilResidue_C": [
+		{
+			"name": "Packaged Heavy Oil Residue",
+			"unlockedBy": "[[Tier 5]] - Fluid Packaging",
+			"duration": 4,
+			"ingredients": [
+				{
+					"item": "Desc_HeavyOilResidue_C",
+					"amount": 2
+				},
+				{
+					"item": "Desc_FluidCanister_C",
+					"amount": 2
+				}
+			],
+			"products": [
+				{
+					"item": "Desc_PackagedOilResidue_C",
+					"amount": 2
+				}
+			],
+			"powerUsage": 10,
+			"somersloopSlots": 0
+		}
+	],
+	"Recipe_PackagedWater_C": [
+		{
+			"name": "Packaged Water",
+			"unlockedBy": "[[Tier 5]] - Fluid Packaging",
+			"duration": 2,
+			"ingredients": [
+				{
+					"item": "Desc_Water_C",
+					"amount": 2
+				},
+				{
+					"item": "Desc_FluidCanister_C",
+					"amount": 2
+				}
+			],
+			"products": [
+				{
+					"item": "Desc_PackagedWater_C",
+					"amount": 2
+				}
+			],
+			"powerUsage": 10,
+			"somersloopSlots": 0
+		}
+	],
+	"Recipe_UnpackageFuel_C": [
+		{
+			"name": "Unpackage Fuel",
+			"unlockedBy": "[[Tier 5]] - Fluid Packaging",
+			"duration": 2,
+			"ingredients": [
+				{
+					"item": "Desc_Fuel_C",
+					"amount": 2
+				}
+			],
+			"products": [
+				{
+					"item": "Desc_LiquidFuel_C",
+					"amount": 2
+				},
+				{
+					"item": "Desc_FluidCanister_C",
+					"amount": 2
+				}
+			],
+			"powerUsage": 10,
+			"somersloopSlots": 0
+		}
+	],
+	"Recipe_UnpackageOil_C": [
+		{
+			"name": "Unpackage Oil",
+			"unlockedBy": "[[Tier 5]] - Fluid Packaging",
+			"duration": 2,
+			"ingredients": [
+				{
+					"item": "Desc_PackagedOil_C",
+					"amount": 2
+				}
+			],
+			"products": [
+				{
+					"item": "Desc_LiquidOil_C",
+					"amount": 2
+				},
+				{
+					"item": "Desc_FluidCanister_C",
+					"amount": 2
+				}
+			],
+			"powerUsage": 10,
+			"somersloopSlots": 0
+		}
+	],
+	"Recipe_UnpackageOilResidue_C": [
+		{
+			"name": "Unpackage Heavy Oil Residue",
+			"unlockedBy": "[[Tier 5]] - Fluid Packaging",
+			"duration": 6,
+			"ingredients": [
+				{
+					"item": "Desc_PackagedOilResidue_C",
+					"amount": 2
+				}
+			],
+			"products": [
+				{
+					"item": "Desc_HeavyOilResidue_C",
+					"amount": 2
+				},
+				{
+					"item": "Desc_FluidCanister_C",
+					"amount": 2
+				}
+			],
+			"powerUsage": 10,
+			"somersloopSlots": 0
+		}
+	],
+	"Recipe_UnpackageWater_C": [
+		{
+			"name": "Unpackage Water",
+			"unlockedBy": "[[Tier 5]] - Fluid Packaging",
+			"duration": 1,
+			"ingredients": [
+				{
+					"item": "Desc_PackagedWater_C",
+					"amount": 2
+				}
+			],
+			"products": [
+				{
+					"item": "Desc_Water_C",
+					"amount": 2
+				},
+				{
+					"item": "Desc_FluidCanister_C",
+					"amount": 2
+				}
+			],
+			"powerUsage": 10,
+			"somersloopSlots": 0
+		}
+	],
+	"Recipe_Alternate_SteamedCopperSheet_C": [
+		{
+			"name": "Steamed Copper Sheet",
+			"unlockedBy": "[[Tier 3]] - Coal Power",
+			"duration": 8,
+			"ingredients": [
+				{
+					"item": "Desc_CopperIngot_C",
+					"amount": 3
+				},
+				{
+					"item": "Desc_Water_C",
+					"amount": 3
+				}
+			],
+			"products": [
+				{
+					"item": "Desc_CopperSheet_C",
+					"amount": 3
+				}
+			],
+			"powerUsage": 30,
+			"somersloopSlots": 2
+		}
+	],
+	"Recipe_Alternate_RubberConcrete_C": [
+		{
+			"name": "Rubber Concrete",
+			"unlockedBy": "[[Tier 5]] - Oil Processing",
+			"duration": 6,
+			"ingredients": [
+				{
+					"item": "Desc_Stone_C",
+					"amount": 10
+				},
+				{
+					"item": "Desc_Rubber_C",
+					"amount": 2
+				}
+			],
+			"products": [
+				{
+					"item": "Desc_Cement_C",
+					"amount": 9
+				}
+			],
+			"powerUsage": 15,
+			"somersloopSlots": 2
+		}
+	],
+	"Recipe_Alternate_RecycledRubber_C": [
+		{
+			"name": "Recycled Rubber",
+			"unlockedBy": "[[Tier 5]] - Oil Processing",
+			"duration": 12,
+			"ingredients": [
+				{
+					"item": "Desc_Plastic_C",
+					"amount": 6
+				},
+				{
+					"item": "Desc_LiquidFuel_C",
+					"amount": 6
+				}
+			],
+			"products": [
+				{
+					"item": "Desc_Rubber_C",
+					"amount": 12
+				}
+			],
+			"powerUsage": 30,
+			"somersloopSlots": 2
+		}
+	],
+	"Recipe_Alternate_PureQuartzCrystal_C": [
+		{
+			"name": "Pure Quartz Crystal",
+			"unlockedBy": "[[Tier 5]] - Oil Processing AND\u003Cbr\u003E[[Quartz Research|MAM Quartz Research]] - Quartz Crystals",
+			"duration": 8,
+			"ingredients": [
+				{
+					"item": "Desc_RawQuartz_C",
+					"amount": 9
+				},
+				{
+					"item": "Desc_Water_C",
+					"amount": 5
+				}
+			],
+			"products": [
+				{
+					"item": "Desc_QuartzCrystal_C",
+					"amount": 7
+				}
+			],
+			"powerUsage": 30,
+			"somersloopSlots": 2
+		}
+	],
+	"Recipe_QuartzCrystal_C": [
+		{
+			"name": "Quartz Crystal",
+			"unlockedBy": "[[Quartz Research|MAM Quartz Research]] - Quartz Crystals OR\u003Cbr\u003E[[Tier 7]] - Bauxite Refinement",
+			"duration": 8,
+			"ingredients": [
+				{
+					"item": "Desc_RawQuartz_C",
+					"amount": 5
+				}
+			],
+			"products": [
+				{
+					"item": "Desc_QuartzCrystal_C",
+					"amount": 3
+				}
+			],
+			"powerUsage": 4,
+			"somersloopSlots": 1
+		}
+	],
+	"Recipe_Alternate_PureIronIngot_C": [
+		{
+			"name": "Pure Iron Ingot",
+			"unlockedBy": "[[Tier 5]] - Oil Processing",
+			"duration": 12,
+			"ingredients": [
+				{
+					"item": "Desc_OreIron_C",
+					"amount": 7
+				},
+				{
+					"item": "Desc_Water_C",
+					"amount": 4
+				}
+			],
+			"products": [
+				{
+					"item": "Desc_IronIngot_C",
+					"amount": 13
+				}
+			],
+			"powerUsage": 30,
+			"somersloopSlots": 2
+		}
+	],
+	"Recipe_Alternate_PureCopperIngot_C": [
+		{
+			"name": "Pure Copper Ingot",
+			"unlockedBy": "[[Tier 5]] - Oil Processing",
+			"duration": 24,
+			"ingredients": [
+				{
+					"item": "Desc_OreCopper_C",
+					"amount": 6
+				},
+				{
+					"item": "Desc_Water_C",
+					"amount": 4
+				}
+			],
+			"products": [
+				{
+					"item": "Desc_CopperIngot_C",
+					"amount": 15
+				}
+			],
+			"powerUsage": 30,
+			"somersloopSlots": 2
+		}
+	],
+	"Recipe_Alternate_PureCateriumIngot_C": [
+		{
+			"name": "Pure Caterium Ingot",
+			"unlockedBy": "[[Tier 5]] - Oil Processing AND\u003Cbr\u003E[[Caterium Research|MAM Caterium Research]] - Caterium",
+			"duration": 5,
+			"ingredients": [
+				{
+					"item": "Desc_OreGold_C",
+					"amount": 2
+				},
+				{
+					"item": "Desc_Water_C",
+					"amount": 2
+				}
+			],
+			"products": [
+				{
+					"item": "Desc_GoldIngot_C",
+					"amount": 1
+				}
+			],
+			"powerUsage": 30,
+			"somersloopSlots": 2
+		}
+	],
+	"Recipe_PureAluminumIngot_C": [
+		{
+			"name": "Pure Aluminum Ingot",
+			"unlockedBy": "[[Tier 7]] - Bauxite Refinement",
+			"duration": 2,
+			"ingredients": [
+				{
+					"item": "Desc_AluminumScrap_C",
+					"amount": 2
+				}
+			],
+			"products": [
+				{
+					"item": "Desc_AluminumIngot_C",
+					"amount": 1
+				}
+			],
+			"powerUsage": 4,
+			"somersloopSlots": 1
+		}
+	],
+	"Recipe_AluminumCasing_C": [
+		{
+			"name": "Aluminum Casing",
+			"unlockedBy": "[[Tier 7]] - Bauxite Refinement",
+			"duration": 2,
+			"ingredients": [
+				{
+					"item": "Desc_AluminumIngot_C",
+					"amount": 3
+				}
+			],
+			"products": [
+				{
+					"item": "Desc_AluminumCasing_C",
+					"amount": 2
+				}
+			],
+			"powerUsage": 4,
+			"somersloopSlots": 1
+		}
+	],
+	"Recipe_AluminumSheet_C": [
+		{
+			"name": "Alclad Aluminum Sheet",
+			"unlockedBy": "[[Tier 7]] - Bauxite Refinement",
+			"duration": 6,
+			"ingredients": [
+				{
+					"item": "Desc_AluminumIngot_C",
+					"amount": 3
+				},
+				{
+					"item": "Desc_CopperIngot_C",
+					"amount": 1
+				}
+			],
+			"products": [
+				{
+					"item": "Desc_AluminumPlate_C",
+					"amount": 3
+				}
+			],
+			"powerUsage": 15,
+			"somersloopSlots": 2
+		}
+	],
+	"Recipe_AluminaSolution_C": [
+		{
+			"name": "Alumina Solution",
+			"unlockedBy": "[[Tier 7]] - Bauxite Refinement",
+			"duration": 6,
+			"ingredients": [
+				{
+					"item": "Desc_OreBauxite_C",
+					"amount": 12
+				},
+				{
+					"item": "Desc_Water_C",
+					"amount": 18
+				}
+			],
+			"products": [
+				{
+					"item": "Desc_AluminaSolution_C",
+					"amount": 12
+				},
+				{
+					"item": "Desc_Silica_C",
+					"amount": 5
+				}
+			],
+			"powerUsage": 30,
+			"somersloopSlots": 2
+		}
+	],
+	"Recipe_AluminumScrap_C": [
+		{
+			"name": "Aluminum Scrap",
+			"unlockedBy": "[[Tier 7]] - Bauxite Refinement",
+			"duration": 1,
+			"ingredients": [
+				{
+					"item": "Desc_AluminaSolution_C",
+					"amount": 4
+				},
+				{
+					"item": "Desc_Coal_C",
+					"amount": 2
+				}
+			],
+			"products": [
+				{
+					"item": "Desc_AluminumScrap_C",
+					"amount": 6
+				},
+				{
+					"item": "Desc_Water_C",
+					"amount": 2
+				}
+			],
+			"powerUsage": 30,
+			"somersloopSlots": 2
+		}
+	],
+	"Recipe_PackagedAlumina_C": [
+		{
+			"name": "Packaged Alumina Solution",
+			"unlockedBy": "[[Tier 7]] - Bauxite Refinement",
+			"duration": 1,
+			"ingredients": [
+				{
+					"item": "Desc_AluminaSolution_C",
+					"amount": 2
+				},
+				{
+					"item": "Desc_FluidCanister_C",
+					"amount": 2
+				}
+			],
+			"products": [
+				{
+					"item": "Desc_PackagedAlumina_C",
+					"amount": 2
+				}
+			],
+			"powerUsage": 10,
+			"somersloopSlots": 0
+		}
+	],
+	"Recipe_IngotAluminum_C": [
+		{
+			"name": "Aluminum Ingot",
+			"unlockedBy": "[[Tier 7]] - Bauxite Refinement",
+			"duration": 4,
+			"ingredients": [
+				{
+					"item": "Desc_AluminumScrap_C",
+					"amount": 6
+				},
+				{
+					"item": "Desc_Silica_C",
+					"amount": 5
+				}
+			],
+			"products": [
+				{
+					"item": "Desc_AluminumIngot_C",
+					"amount": 4
+				}
+			],
+			"powerUsage": 16,
+			"somersloopSlots": 2
+		}
+	],
+	"Recipe_Silica_C": [
+		{
+			"name": "Silica",
+			"unlockedBy": "[[Quartz Research|MAM Quartz Research]] - Silica OR\u003Cbr\u003E[[Tier 7]] - Bauxite Refinement",
+			"duration": 8,
+			"ingredients": [
+				{
+					"item": "Desc_RawQuartz_C",
+					"amount": 3
+				}
+			],
+			"products": [
+				{
+					"item": "Desc_Silica_C",
+					"amount": 5
+				}
+			],
+			"powerUsage": 4,
+			"somersloopSlots": 1
+		}
+	],
+	"Recipe_CrystalOscillator_C": [
+		{
+			"name": "Crystal Oscillator",
+			"unlockedBy": "[[Quartz Research|MAM Quartz Research]] - Crystal Oscillator OR\u003Cbr\u003E[[Tier 7]] - Bauxite Refinement",
+			"duration": 120,
+			"ingredients": [
+				{
+					"item": "Desc_QuartzCrystal_C",
+					"amount": 36
+				},
+				{
+					"item": "Desc_Cable_C",
+					"amount": 28
+				},
+				{
+					"item": "Desc_IronPlateReinforced_C",
+					"amount": 5
+				}
+			],
+			"products": [
+				{
+					"item": "Desc_CrystalOscillator_C",
+					"amount": 2
+				}
+			],
+			"powerUsage": 55,
+			"somersloopSlots": 4
+		}
+	],
+	"Recipe_UnpackageAlumina_C": [
+		{
+			"name": "Unpackage Alumina Solution",
+			"unlockedBy": "[[Tier 7]] - Bauxite Refinement",
+			"duration": 1,
+			"ingredients": [
+				{
+					"item": "Desc_PackagedAlumina_C",
+					"amount": 2
+				}
+			],
+			"products": [
+				{
+					"item": "Desc_AluminaSolution_C",
+					"amount": 2
+				},
+				{
+					"item": "Desc_FluidCanister_C",
+					"amount": 2
+				}
+			],
+			"powerUsage": 10,
+			"somersloopSlots": 0
+		}
+	],
+	"Recipe_Alternate_PolymerResin_C": [
+		{
+			"name": "Polymer Resin",
+			"unlockedBy": "[[Tier 5]] - Oil Processing",
+			"duration": 6,
+			"ingredients": [
+				{
+					"item": "Desc_LiquidOil_C",
+					"amount": 6
+				}
+			],
+			"products": [
+				{
+					"item": "Desc_PolymerResin_C",
+					"amount": 13
+				},
+				{
+					"item": "Desc_HeavyOilResidue_C",
+					"amount": 2
+				}
+			],
+			"powerUsage": 30,
+			"somersloopSlots": 2
+		}
+	],
+	"Recipe_Alternate_PlasticSmartPlating_C": [
+		{
+			"name": "Plastic Smart Plating",
+			"unlockedBy": "[[Tier 5]] - Oil Processing",
+			"duration": 24,
+			"ingredients": [
+				{
+					"item": "Desc_IronPlateReinforced_C",
+					"amount": 1
+				},
+				{
+					"item": "Desc_Rotor_C",
+					"amount": 1
+				},
+				{
+					"item": "Desc_Plastic_C",
+					"amount": 3
+				}
+			],
+			"products": [
+				{
+					"item": "Desc_SpaceElevatorPart_1_C",
+					"amount": 2
+				}
+			],
+			"powerUsage": 55,
+			"somersloopSlots": 4
+		}
+	],
+	"Recipe_Alternate_HighSpeedWiring_C": [
+		{
+			"name": "Automated Speed Wiring",
+			"unlockedBy": "[[Tier 4]] - Advanced Steel Production AND\u003Cbr\u003E[[Caterium Research|MAM Caterium Research]] - AI Limiter",
+			"duration": 32,
+			"ingredients": [
+				{
+					"item": "Desc_Stator_C",
+					"amount": 2
+				},
+				{
+					"item": "Desc_Wire_C",
+					"amount": 40
+				},
+				{
+					"item": "Desc_HighSpeedConnector_C",
+					"amount": 1
+				}
+			],
+			"products": [
+				{
+					"item": "Desc_SpaceElevatorPart_3_C",
+					"amount": 4
+				}
+			],
+			"powerUsage": 55,
+			"somersloopSlots": 4
+		}
+	],
+	"Recipe_EncasedIndustrialBeam_C": [
+		{
+			"name": "Encased Industrial Beam",
+			"unlockedBy": "[[Tier 4]] - Advanced Steel Production",
+			"duration": 10,
+			"ingredients": [
+				{
+					"item": "Desc_SteelPlate_C",
+					"amount": 3
+				},
+				{
+					"item": "Desc_Cement_C",
+					"amount": 6
+				}
+			],
+			"products": [
+				{
+					"item": "Desc_SteelPlateReinforced_C",
+					"amount": 1
+				}
+			],
+			"powerUsage": 15,
+			"somersloopSlots": 2
+		}
+	],
+	"Recipe_Motor_C": [
+		{
+			"name": "Motor",
+			"unlockedBy": "[[Tier 4]] - Advanced Steel Production",
+			"duration": 12,
+			"ingredients": [
+				{
+					"item": "Desc_Rotor_C",
+					"amount": 2
+				},
+				{
+					"item": "Desc_Stator_C",
+					"amount": 2
+				}
+			],
+			"products": [
+				{
+					"item": "Desc_Motor_C",
+					"amount": 1
+				}
+			],
+			"powerUsage": 15,
+			"somersloopSlots": 2
+		}
+	],
+	"Recipe_Stator_C": [
+		{
+			"name": "Stator",
+			"unlockedBy": "[[Tier 4]] - Advanced Steel Production",
+			"duration": 12,
+			"ingredients": [
+				{
+					"item": "Desc_SteelPipe_C",
+					"amount": 3
+				},
+				{
+					"item": "Desc_Wire_C",
+					"amount": 8
+				}
+			],
+			"products": [
+				{
+					"item": "Desc_Stator_C",
+					"amount": 1
+				}
+			],
+			"powerUsage": 15,
+			"somersloopSlots": 2
+		}
+	],
+	"Recipe_SpaceElevatorPart_3_C": [
+		{
+			"name": "Automated Wiring",
+			"unlockedBy": "[[Tier 4]] - Advanced Steel Production",
+			"duration": 24,
+			"ingredients": [
+				{
+					"item": "Desc_Stator_C",
+					"amount": 1
+				},
+				{
+					"item": "Desc_Cable_C",
+					"amount": 20
+				}
+			],
+			"products": [
+				{
+					"item": "Desc_SpaceElevatorPart_3_C",
+					"amount": 1
+				}
+			],
+			"powerUsage": 15,
+			"somersloopSlots": 2
+		}
+	],
+	"Recipe_AILimiter_C": [
+		{
+			"name": "AI Limiter",
+			"unlockedBy": "[[Caterium Research|MAM Caterium Research]] - AI Limiter OR\u003Cbr\u003E[[Tier 7]] - Control System Development",
+			"duration": 12,
+			"ingredients": [
+				{
+					"item": "Desc_CopperSheet_C",
+					"amount": 5
+				},
+				{
+					"item": "Desc_HighSpeedWire_C",
+					"amount": 20
+				}
+			],
+			"products": [
+				{
+					"item": "Desc_CircuitBoardHighSpeed_C",
+					"amount": 1
+				}
+			],
+			"powerUsage": 15,
+			"somersloopSlots": 2
+		}
+	],
+	"Recipe_Alternate_HeavyOilResidue_C": [
+		{
+			"name": "Heavy Oil Residue",
+			"unlockedBy": "[[Tier 5]] - Oil Processing",
+			"duration": 6,
+			"ingredients": [
+				{
+					"item": "Desc_LiquidOil_C",
+					"amount": 3
+				}
+			],
+			"products": [
+				{
+					"item": "Desc_HeavyOilResidue_C",
+					"amount": 4
+				},
+				{
+					"item": "Desc_PolymerResin_C",
+					"amount": 2
+				}
+			],
+			"powerUsage": 30,
+			"somersloopSlots": 2
+		}
+	],
+	"Recipe_Alternate_HeavyFlexibleFrame_C": [
+		{
+			"name": "Heavy Flexible Frame",
+			"unlockedBy": "[[Tier 6]] - Industrial Manufacturing",
+			"duration": 16,
+			"ingredients": [
+				{
+					"item": "Desc_ModularFrame_C",
+					"amount": 5
+				},
+				{
+					"item": "Desc_SteelPlateReinforced_C",
+					"amount": 3
+				},
+				{
+					"item": "Desc_Rubber_C",
+					"amount": 20
+				},
+				{
+					"item": "Desc_IronScrew_C",
+					"amount": 104
+				}
+			],
+			"products": [
+				{
+					"item": "Desc_ModularFrameHeavy_C",
+					"amount": 1
+				}
+			],
+			"powerUsage": 55,
+			"somersloopSlots": 4
+		}
+	],
+	"Recipe_Computer_C": [
+		{
+			"name": "Computer",
+			"unlockedBy": "[[Tier 6]] - Industrial Manufacturing",
+			"duration": 24,
+			"ingredients": [
+				{
+					"item": "Desc_CircuitBoard_C",
+					"amount": 4
+				},
+				{
+					"item": "Desc_Cable_C",
+					"amount": 8
+				},
+				{
+					"item": "Desc_Plastic_C",
+					"amount": 16
+				}
+			],
+			"products": [
+				{
+					"item": "Desc_Computer_C",
+					"amount": 1
+				}
+			],
+			"powerUsage": 55,
+			"somersloopSlots": 4
+		}
+	],
+	"Recipe_ModularFrameHeavy_C": [
+		{
+			"name": "Heavy Modular Frame",
+			"unlockedBy": "[[Tier 6]] - Industrial Manufacturing",
+			"duration": 30,
+			"ingredients": [
+				{
+					"item": "Desc_ModularFrame_C",
+					"amount": 5
+				},
+				{
+					"item": "Desc_SteelPipe_C",
+					"amount": 20
+				},
+				{
+					"item": "Desc_SteelPlateReinforced_C",
+					"amount": 5
+				},
+				{
+					"item": "Desc_IronScrew_C",
+					"amount": 120
+				}
+			],
+			"products": [
+				{
+					"item": "Desc_ModularFrameHeavy_C",
+					"amount": 1
+				}
+			],
+			"powerUsage": 55,
+			"somersloopSlots": 4
+		}
+	],
+	"Recipe_SpaceElevatorPart_4_C": [
+		{
+			"name": "Modular Engine",
+			"unlockedBy": "[[Tier 6]] - Industrial Manufacturing",
+			"duration": 60,
+			"ingredients": [
+				{
+					"item": "Desc_Motor_C",
+					"amount": 2
+				},
+				{
+					"item": "Desc_Rubber_C",
+					"amount": 15
+				},
+				{
+					"item": "Desc_SpaceElevatorPart_1_C",
+					"amount": 2
+				}
+			],
+			"products": [
+				{
+					"item": "Desc_SpaceElevatorPart_4_C",
+					"amount": 1
+				}
+			],
+			"powerUsage": 55,
+			"somersloopSlots": 4
+		}
+	],
+	"Recipe_SpaceElevatorPart_5_C": [
+		{
+			"name": "Adaptive Control Unit",
+			"unlockedBy": "[[Tier 6]] - Industrial Manufacturing",
+			"duration": 60,
+			"ingredients": [
+				{
+					"item": "Desc_SpaceElevatorPart_3_C",
+					"amount": 5
+				},
+				{
+					"item": "Desc_CircuitBoard_C",
+					"amount": 5
+				},
+				{
+					"item": "Desc_ModularFrameHeavy_C",
+					"amount": 1
+				},
+				{
+					"item": "Desc_Computer_C",
+					"amount": 2
+				}
+			],
+			"products": [
+				{
+					"item": "Desc_SpaceElevatorPart_5_C",
+					"amount": 1
+				}
+			],
+			"powerUsage": 55,
+			"somersloopSlots": 4
+		}
+	],
+	"Recipe_Alternate_FusedWire_C": [
+		{
+			"name": "Fused Wire",
+			"unlockedBy": "[[Caterium Research|MAM Caterium Research]] - Caterium",
+			"duration": 20,
+			"ingredients": [
+				{
+					"item": "Desc_CopperIngot_C",
+					"amount": 4
+				},
+				{
+					"item": "Desc_GoldIngot_C",
+					"amount": 1
+				}
+			],
+			"products": [
+				{
+					"item": "Desc_Wire_C",
+					"amount": 30
+				}
+			],
+			"powerUsage": 15,
+			"somersloopSlots": 2
+		}
+	],
+	"Recipe_Alternate_FlexibleFramework_C": [
+		{
+			"name": "Flexible Framework",
+			"unlockedBy": "[[Tier 5]] - Oil Processing",
+			"duration": 16,
+			"ingredients": [
+				{
+					"item": "Desc_ModularFrame_C",
+					"amount": 1
+				},
+				{
+					"item": "Desc_SteelPlate_C",
+					"amount": 6
+				},
+				{
+					"item": "Desc_Rubber_C",
+					"amount": 8
+				}
+			],
+			"products": [
+				{
+					"item": "Desc_SpaceElevatorPart_2_C",
+					"amount": 2
+				}
+			],
+			"powerUsage": 55,
+			"somersloopSlots": 4
+		}
+	],
+	"Recipe_Alternate_ElectrodeCircuitBoard_C": [
+		{
+			"name": "Electrode Circuit Board",
+			"unlockedBy": "[[Tier 5]] - Oil Processing",
+			"duration": 12,
+			"ingredients": [
+				{
+					"item": "Desc_Rubber_C",
+					"amount": 4
+				},
+				{
+					"item": "Desc_PetroleumCoke_C",
+					"amount": 8
+				}
+			],
+			"products": [
+				{
+					"item": "Desc_CircuitBoard_C",
+					"amount": 1
+				}
+			],
+			"powerUsage": 15,
+			"somersloopSlots": 2
+		}
+	],
+	"Recipe_Alternate_ElectroAluminumScrap_C": [
+		{
+			"name": "Electrode Aluminum Scrap",
+			"unlockedBy": "[[Tier 7]] - Bauxite Refinement",
+			"duration": 4,
+			"ingredients": [
+				{
+					"item": "Desc_AluminaSolution_C",
+					"amount": 12
+				},
+				{
+					"item": "Desc_PetroleumCoke_C",
+					"amount": 4
+				}
+			],
+			"products": [
+				{
+					"item": "Desc_AluminumScrap_C",
+					"amount": 20
+				},
+				{
+					"item": "Desc_Water_C",
+					"amount": 7
+				}
+			],
+			"powerUsage": 30,
+			"somersloopSlots": 2
+		}
+	],
+	"Recipe_Alternate_DilutedPackagedFuel_C": [
+		{
+			"name": "Diluted Packaged Fuel",
+			"unlockedBy": "[[Tier 5]] - Oil Processing",
+			"duration": 2,
+			"ingredients": [
+				{
+					"item": "Desc_HeavyOilResidue_C",
+					"amount": 1
+				},
+				{
+					"item": "Desc_PackagedWater_C",
+					"amount": 2
+				}
+			],
+			"products": [
+				{
+					"item": "Desc_Fuel_C",
+					"amount": 2
+				}
+			],
+			"powerUsage": 30,
+			"somersloopSlots": 2
+		}
+	],
+	"Recipe_Alternate_CopperRotor_C": [
+		{
+			"name": "Copper Rotor",
+			"unlockedBy": "[[Tier 2]] - Part Assembly",
+			"duration": 16,
+			"ingredients": [
+				{
+					"item": "Desc_CopperSheet_C",
+					"amount": 6
+				},
+				{
+					"item": "Desc_IronScrew_C",
+					"amount": 52
+				}
+			],
+			"products": [
+				{
+					"item": "Desc_Rotor_C",
+					"amount": 3
+				}
+			],
+			"powerUsage": 15,
+			"somersloopSlots": 2
+		}
+	],
+	"Recipe_ModularFrame_C": [
+		{
+			"name": "Modular Frame",
+			"unlockedBy": "[[Tier 2]] - Part Assembly",
+			"duration": 60,
+			"ingredients": [
+				{
+					"item": "Desc_IronPlateReinforced_C",
+					"amount": 3
+				},
+				{
+					"item": "Desc_IronRod_C",
+					"amount": 12
+				}
+			],
+			"products": [
+				{
+					"item": "Desc_ModularFrame_C",
+					"amount": 2
+				}
+			],
+			"powerUsage": 15,
+			"somersloopSlots": 2
+		}
+	],
+	"Recipe_Rotor_C": [
+		{
+			"name": "Rotor",
+			"unlockedBy": "[[Tier 2]] - Part Assembly",
+			"duration": 15,
+			"ingredients": [
+				{
+					"item": "Desc_IronRod_C",
+					"amount": 5
+				},
+				{
+					"item": "Desc_IronScrew_C",
+					"amount": 25
+				}
+			],
+			"products": [
+				{
+					"item": "Desc_Rotor_C",
+					"amount": 1
+				}
+			],
+			"powerUsage": 15,
+			"somersloopSlots": 2
+		}
+	],
+	"Recipe_CopperSheet_C": [
+		{
+			"name": "Copper Sheet",
+			"unlockedBy": "[[Tier 2]] - Part Assembly",
+			"duration": 6,
+			"ingredients": [
+				{
+					"item": "Desc_CopperIngot_C",
+					"amount": 2
+				}
+			],
+			"products": [
+				{
+					"item": "Desc_CopperSheet_C",
+					"amount": 1
+				}
+			],
+			"powerUsage": 4,
+			"somersloopSlots": 1
+		}
+	],
+	"Recipe_SpaceElevatorPart_1_C": [
+		{
+			"name": "Smart Plating",
+			"unlockedBy": "[[Tier 2]] - Part Assembly",
+			"duration": 30,
+			"ingredients": [
+				{
+					"item": "Desc_IronPlateReinforced_C",
+					"amount": 1
+				},
+				{
+					"item": "Desc_Rotor_C",
+					"amount": 1
+				}
+			],
+			"products": [
+				{
+					"item": "Desc_SpaceElevatorPart_1_C",
+					"amount": 1
+				}
+			],
+			"powerUsage": 15,
+			"somersloopSlots": 2
+		}
+	],
+	"Recipe_Alternate_CopperAlloyIngot_C": [
+		{
+			"name": "Copper Alloy Ingot",
+			"unlockedBy": "[[Tier 3]] - Basic Steel Production",
+			"duration": 6,
+			"ingredients": [
+				{
+					"item": "Desc_OreCopper_C",
+					"amount": 5
+				},
+				{
+					"item": "Desc_OreIron_C",
+					"amount": 5
+				}
+			],
+			"products": [
+				{
+					"item": "Desc_CopperIngot_C",
+					"amount": 10
+				}
+			],
+			"powerUsage": 16,
+			"somersloopSlots": 2
+		}
+	],
+	"Recipe_Alternate_CokeSteelIngot_C": [
+		{
+			"name": "Coke Steel Ingot",
+			"unlockedBy": "[[Tier 5]] - Oil Processing",
+			"duration": 12,
+			"ingredients": [
+				{
+					"item": "Desc_OreIron_C",
+					"amount": 15
+				},
+				{
+					"item": "Desc_PetroleumCoke_C",
+					"amount": 15
+				}
+			],
+			"products": [
+				{
+					"item": "Desc_SteelIngot_C",
+					"amount": 20
+				}
+			],
+			"powerUsage": 16,
+			"somersloopSlots": 2
+		}
+	],
+	"Recipe_Alternate_CoatedIronPlate_C": [
+		{
+			"name": "Coated Iron Plate",
+			"unlockedBy": "[[Tier 5]] - Oil Processing",
+			"duration": 8,
+			"ingredients": [
+				{
+					"item": "Desc_IronIngot_C",
+					"amount": 5
+				},
+				{
+					"item": "Desc_Plastic_C",
+					"amount": 1
+				}
+			],
+			"products": [
+				{
+					"item": "Desc_IronPlate_C",
+					"amount": 10
+				}
+			],
+			"powerUsage": 15,
+			"somersloopSlots": 2
+		}
+	],
+	"Recipe_Alternate_CoatedIronCanister_C": [
+		{
+			"name": "Coated Iron Canister",
+			"unlockedBy": "[[Tier 5]] - Fluid Packaging",
+			"duration": 4,
+			"ingredients": [
+				{
+					"item": "Desc_IronPlate_C",
+					"amount": 2
+				},
+				{
+					"item": "Desc_CopperSheet_C",
+					"amount": 1
+				}
+			],
+			"products": [
+				{
+					"item": "Desc_FluidCanister_C",
+					"amount": 4
+				}
+			],
+			"powerUsage": 15,
+			"somersloopSlots": 2
+		}
+	],
+	"Recipe_Alternate_CoatedCable_C": [
+		{
+			"name": "Coated Cable",
+			"unlockedBy": "[[Tier 5]] - Oil Processing",
+			"duration": 8,
+			"ingredients": [
+				{
+					"item": "Desc_Wire_C",
+					"amount": 5
+				},
+				{
+					"item": "Desc_HeavyOilResidue_C",
+					"amount": 2
+				}
+			],
+			"products": [
+				{
+					"item": "Desc_Cable_C",
+					"amount": 9
+				}
+			],
+			"powerUsage": 30,
+			"somersloopSlots": 2
+		}
+	],
+	"Recipe_Alternate_BoltedFrame_C": [
+		{
+			"name": "Bolted Frame",
+			"unlockedBy": "[[Tier 2]] - Part Assembly",
+			"duration": 24,
+			"ingredients": [
+				{
+					"item": "Desc_IronPlateReinforced_C",
+					"amount": 3
+				},
+				{
+					"item": "Desc_IronScrew_C",
+					"amount": 56
+				}
+			],
+			"products": [
+				{
+					"item": "Desc_ModularFrame_C",
+					"amount": 2
+				}
+			],
+			"powerUsage": 15,
+			"somersloopSlots": 2
+		}
+	],
+	"Recipe_Alternate_AdheredIronPlate_C": [
+		{
+			"name": "Adhered Iron Plate",
+			"unlockedBy": "[[Tier 5]] - Oil Processing",
+			"duration": 16,
+			"ingredients": [
+				{
+					"item": "Desc_IronPlate_C",
+					"amount": 3
+				},
+				{
+					"item": "Desc_Rubber_C",
+					"amount": 1
+				}
+			],
+			"products": [
+				{
+					"item": "Desc_IronPlateReinforced_C",
+					"amount": 1
+				}
+			],
+			"powerUsage": 15,
+			"somersloopSlots": 2
+		}
+	],
+	"Recipe_Alternate_TurboPressureMotor_C": [
+		{
+			"name": "Turbo Pressure Motor",
+			"unlockedBy": "[[Tier 8]] - Particle Enrichment",
+			"duration": 32,
+			"ingredients": [
+				{
+					"item": "Desc_Motor_C",
+					"amount": 4
+				},
+				{
+					"item": "Desc_PressureConversionCube_C",
+					"amount": 1
+				},
+				{
+					"item": "Desc_PackagedNitrogenGas_C",
+					"amount": 24
+				},
+				{
+					"item": "Desc_Stator_C",
+					"amount": 8
+				}
+			],
+			"products": [
+				{
+					"item": "Desc_MotorLightweight_C",
+					"amount": 2
+				}
+			],
+			"powerUsage": 55,
+			"somersloopSlots": 4
+		}
+	],
+	"Recipe_PlutoniumCell_C": [
+		{
+			"name": "Encased Plutonium Cell",
+			"unlockedBy": "[[Tier 8]] - Particle Enrichment",
+			"duration": 12,
+			"ingredients": [
+				{
+					"item": "Desc_PlutoniumPellet_C",
+					"amount": 2
+				},
+				{
+					"item": "Desc_Cement_C",
+					"amount": 4
+				}
+			],
+			"products": [
+				{
+					"item": "Desc_PlutoniumCell_C",
+					"amount": 1
+				}
+			],
+			"powerUsage": 15,
+			"somersloopSlots": 2
+		}
+	],
+	"Recipe_PressureConversionCube_C": [
+		{
+			"name": "Pressure Conversion Cube",
+			"unlockedBy": "[[Tier 8]] - Particle Enrichment",
+			"duration": 60,
+			"ingredients": [
+				{
+					"item": "Desc_ModularFrameFused_C",
+					"amount": 1
+				},
+				{
+					"item": "Desc_ModularFrameLightweight_C",
+					"amount": 2
+				}
+			],
+			"products": [
+				{
+					"item": "Desc_PressureConversionCube_C",
+					"amount": 1
+				}
+			],
+			"powerUsage": 15,
+			"somersloopSlots": 2
+		}
+	],
+	"Recipe_NitricAcid_C": [
+		{
+			"name": "Nitric Acid",
+			"unlockedBy": "[[Tier 8]] - Particle Enrichment",
+			"duration": 6,
+			"ingredients": [
+				{
+					"item": "Desc_NitrogenGas_C",
+					"amount": 12
+				},
+				{
+					"item": "Desc_Water_C",
+					"amount": 3
+				},
+				{
+					"item": "Desc_IronPlate_C",
+					"amount": 1
+				}
+			],
+			"products": [
+				{
+					"item": "Desc_NitricAcid_C",
+					"amount": 3
+				}
+			],
+			"powerUsage": 75,
+			"somersloopSlots": 4
+		}
+	],
+	"Recipe_NonFissileUranium_C": [
+		{
+			"name": "Non-Fissile Uranium",
+			"unlockedBy": "[[Tier 8]] - Particle Enrichment",
+			"duration": 24,
+			"ingredients": [
+				{
+					"item": "Desc_NuclearWaste_C",
+					"amount": 15
+				},
+				{
+					"item": "Desc_Silica_C",
+					"amount": 10
+				},
+				{
+					"item": "Desc_NitricAcid_C",
+					"amount": 6
+				},
+				{
+					"item": "Desc_SulfuricAcid_C",
+					"amount": 6
+				}
+			],
+			"products": [
+				{
+					"item": "Desc_NonFissibleUranium_C",
+					"amount": 20
+				},
+				{
+					"item": "Desc_Water_C",
+					"amount": 6
+				}
+			],
+			"powerUsage": 75,
+			"somersloopSlots": 4
+		}
+	],
+	"Recipe_CopperDust_C": [
+		{
+			"name": "Copper Powder",
+			"unlockedBy": "[[Tier 8]] - Particle Enrichment",
+			"duration": 6,
+			"ingredients": [
+				{
+					"item": "Desc_CopperIngot_C",
+					"amount": 30
+				}
+			],
+			"products": [
+				{
+					"item": "Desc_CopperDust_C",
+					"amount": 5
+				}
+			],
+			"powerUsage": 4,
+			"somersloopSlots": 1
+		}
+	],
+	"Recipe_Plutonium_C": [
+		{
+			"name": "Plutonium Pellet",
+			"unlockedBy": "[[Tier 8]] - Particle Enrichment",
+			"duration": 60,
+			"ingredients": [
+				{
+					"item": "Desc_NonFissibleUranium_C",
+					"amount": 100
+				},
+				{
+					"item": "Desc_NuclearWaste_C",
+					"amount": 25
+				}
+			],
+			"products": [
+				{
+					"item": "Desc_PlutoniumPellet_C",
+					"amount": 30
+				}
+			],
+			"powerUsage": 500,
+			"somersloopSlots": 4
+		}
+	],
+	"Recipe_PlutoniumFuelRod_C": [
+		{
+			"name": "Plutonium Fuel Rod",
+			"unlockedBy": "[[Tier 8]] - Particle Enrichment",
+			"duration": 240,
+			"ingredients": [
+				{
+					"item": "Desc_PlutoniumCell_C",
+					"amount": 30
+				},
+				{
+					"item": "Desc_SteelPlate_C",
+					"amount": 18
+				},
+				{
+					"item": "Desc_ElectromagneticControlRod_C",
+					"amount": 6
+				},
+				{
+					"item": "Desc_AluminumPlateReinforced_C",
+					"amount": 10
+				}
+			],
+			"products": [
+				{
+					"item": "Desc_PlutoniumFuelRod_C",
+					"amount": 1
+				}
+			],
+			"powerUsage": 55,
+			"somersloopSlots": 4
+		}
+	],
+	"Recipe_PackagedNitricAcid_C": [
+		{
+			"name": "Packaged Nitric Acid",
+			"unlockedBy": "[[Tier 8]] - Particle Enrichment",
+			"duration": 2,
+			"ingredients": [
+				{
+					"item": "Desc_NitricAcid_C",
+					"amount": 1
+				},
+				{
+					"item": "Desc_GasTank_C",
+					"amount": 1
+				}
+			],
+			"products": [
+				{
+					"item": "Desc_PackagedNitricAcid_C",
+					"amount": 1
+				}
+			],
+			"powerUsage": 10,
+			"somersloopSlots": 0
+		}
+	],
+	"Recipe_SpaceElevatorPart_9_C": [
+		{
+			"name": "Nuclear Pasta",
+			"unlockedBy": "[[Tier 8]] - Particle Enrichment",
+			"duration": 120,
+			"ingredients": [
+				{
+					"item": "Desc_CopperDust_C",
+					"amount": 200
+				},
+				{
+					"item": "Desc_PressureConversionCube_C",
+					"amount": 1
+				}
+			],
+			"products": [
+				{
+					"item": "Desc_SpaceElevatorPart_9_C",
+					"amount": 1
+				}
+			],
+			"powerUsage": 1000,
+			"somersloopSlots": 4
+		}
+	],
+	"Recipe_UnpackageNitricAcid_C": [
+		{
+			"name": "Unpackage Nitric Acid",
+			"unlockedBy": "[[Tier 8]] - Particle Enrichment",
+			"duration": 3,
+			"ingredients": [
+				{
+					"item": "Desc_PackagedNitricAcid_C",
+					"amount": 1
+				}
+			],
+			"products": [
+				{
+					"item": "Desc_NitricAcid_C",
+					"amount": 1
+				},
+				{
+					"item": "Desc_GasTank_C",
+					"amount": 1
+				}
+			],
+			"powerUsage": 10,
+			"somersloopSlots": 0
+		}
+	],
+	"Recipe_Alternate_TurboBlendFuel_C": [
+		{
+			"name": "Turbo Blend Fuel",
+			"unlockedBy": "[[Tier 7]] - Control System Development",
+			"duration": 8,
+			"ingredients": [
+				{
+					"item": "Desc_LiquidFuel_C",
+					"amount": 2
+				},
+				{
+					"item": "Desc_HeavyOilResidue_C",
+					"amount": 4
+				},
+				{
+					"item": "Desc_Sulfur_C",
+					"amount": 3
+				},
+				{
+					"item": "Desc_PetroleumCoke_C",
+					"amount": 3
+				}
+			],
+			"products": [
+				{
+					"item": "Desc_LiquidTurboFuel_C",
+					"amount": 6
+				}
+			],
+			"powerUsage": 75,
+			"somersloopSlots": 4
+		}
+	],
+	"Recipe_UraniumCell_C": [
+		{
+			"name": "Encased Uranium Cell",
+			"unlockedBy": "[[Tier 8]] - Nuclear Power",
+			"duration": 12,
+			"ingredients": [
+				{
+					"item": "Desc_OreUranium_C",
+					"amount": 10
+				},
+				{
+					"item": "Desc_Cement_C",
+					"amount": 3
+				},
+				{
+					"item": "Desc_SulfuricAcid_C",
+					"amount": 8
+				}
+			],
+			"products": [
+				{
+					"item": "Desc_UraniumCell_C",
+					"amount": 5
+				},
+				{
+					"item": "Desc_SulfuricAcid_C",
+					"amount": 2
+				}
+			],
+			"powerUsage": 75,
+			"somersloopSlots": 4
+		}
+	],
+	"Recipe_CoolingSystem_C": [
+		{
+			"name": "Cooling System",
+			"unlockedBy": "[[Tier 8]] - Advanced Aluminum Production",
+			"duration": 10,
+			"ingredients": [
+				{
+					"item": "Desc_AluminumPlateReinforced_C",
+					"amount": 2
+				},
+				{
+					"item": "Desc_Rubber_C",
+					"amount": 2
+				},
+				{
+					"item": "Desc_Water_C",
+					"amount": 5
+				},
+				{
+					"item": "Desc_NitrogenGas_C",
+					"amount": 25
+				}
+			],
+			"products": [
+				{
+					"item": "Desc_CoolingSystem_C",
+					"amount": 1
+				}
+			],
+			"powerUsage": 75,
+			"somersloopSlots": 4
+		}
+	],
+	"Recipe_Battery_C": [
+		{
+			"name": "Battery",
+			"unlockedBy": "[[Tier 7]] - Control System Development",
+			"duration": 3,
+			"ingredients": [
+				{
+					"item": "Desc_SulfuricAcid_C",
+					"amount": 2.5
+				},
+				{
+					"item": "Desc_AluminaSolution_C",
+					"amount": 2
+				},
+				{
+					"item": "Desc_AluminumCasing_C",
+					"amount": 1
+				}
+			],
+			"products": [
+				{
+					"item": "Desc_Battery_C",
+					"amount": 1
+				},
+				{
+					"item": "Desc_Water_C",
+					"amount": 1.5
+				}
+			],
+			"powerUsage": 75,
+			"somersloopSlots": 4
+		}
+	],
+	"Recipe_ComputerSuper_C": [
+		{
+			"name": "Supercomputer",
+			"unlockedBy": "[[Tier 7]] - Control System Development",
+			"duration": 32,
+			"ingredients": [
+				{
+					"item": "Desc_Computer_C",
+					"amount": 4
+				},
+				{
+					"item": "Desc_CircuitBoardHighSpeed_C",
+					"amount": 2
+				},
+				{
+					"item": "Desc_HighSpeedConnector_C",
+					"amount": 3
+				},
+				{
+					"item": "Desc_Plastic_C",
+					"amount": 28
+				}
+			],
+			"products": [
+				{
+					"item": "Desc_ComputerSuper_C",
+					"amount": 1
+				}
+			],
+			"powerUsage": 55,
+			"somersloopSlots": 4
+		}
+	],
+	"Recipe_RadioControlUnit_C": [
+		{
+			"name": "Radio Control Unit",
+			"unlockedBy": "[[Tier 7]] - Control System Development",
+			"duration": 48,
+			"ingredients": [
+				{
+					"item": "Desc_AluminumCasing_C",
+					"amount": 32
+				},
+				{
+					"item": "Desc_CrystalOscillator_C",
+					"amount": 1
+				},
+				{
+					"item": "Desc_Computer_C",
+					"amount": 2
+				}
+			],
+			"products": [
+				{
+					"item": "Desc_ModularFrameLightweight_C",
+					"amount": 2
+				}
+			],
+			"powerUsage": 55,
+			"somersloopSlots": 4
+		}
+	],
+	"Recipe_SulfuricAcid_C": [
+		{
+			"name": "Sulfuric Acid",
+			"unlockedBy": "[[Tier 7]] - Control System Development",
+			"duration": 6,
+			"ingredients": [
+				{
+					"item": "Desc_Sulfur_C",
+					"amount": 5
+				},
+				{
+					"item": "Desc_Water_C",
+					"amount": 5
+				}
+			],
+			"products": [
+				{
+					"item": "Desc_SulfuricAcid_C",
+					"amount": 5
+				}
+			],
+			"powerUsage": 30,
+			"somersloopSlots": 2
+		}
+	],
+	"Recipe_PackagedSulfuricAcid_C": [
+		{
+			"name": "Packaged Sulfuric Acid",
+			"unlockedBy": "[[Tier 7]] - Control System Development",
+			"duration": 3,
+			"ingredients": [
+				{
+					"item": "Desc_SulfuricAcid_C",
+					"amount": 2
+				},
+				{
+					"item": "Desc_FluidCanister_C",
+					"amount": 2
+				}
+			],
+			"products": [
+				{
+					"item": "Desc_PackagedSulfuricAcid_C",
+					"amount": 2
+				}
+			],
+			"powerUsage": 10,
+			"somersloopSlots": 0
+		}
+	],
+	"Recipe_SpaceElevatorPart_7_C": [
+		{
+			"name": "Assembly Director System",
+			"unlockedBy": "[[Tier 7]] - Control System Development",
+			"duration": 80,
+			"ingredients": [
+				{
+					"item": "Desc_SpaceElevatorPart_5_C",
+					"amount": 2
+				},
+				{
+					"item": "Desc_ComputerSuper_C",
+					"amount": 1
+				}
+			],
+			"products": [
+				{
+					"item": "Desc_SpaceElevatorPart_7_C",
+					"amount": 1
+				}
+			],
+			"powerUsage": 15,
+			"somersloopSlots": 2
+		}
+	],
+	"Recipe_HighSpeedConnector_C": [
+		{
+			"name": "High-Speed Connector",
+			"unlockedBy": "[[Caterium Research|MAM Caterium Research]] - High-Speed Connector OR\u003Cbr\u003E[[Tier 7]] - Control System Development",
+			"duration": 16,
+			"ingredients": [
+				{
+					"item": "Desc_HighSpeedWire_C",
+					"amount": 56
+				},
+				{
+					"item": "Desc_Cable_C",
+					"amount": 10
+				},
+				{
+					"item": "Desc_CircuitBoard_C",
+					"amount": 1
+				}
+			],
+			"products": [
+				{
+					"item": "Desc_HighSpeedConnector_C",
+					"amount": 1
+				}
+			],
+			"powerUsage": 55,
+			"somersloopSlots": 4
+		}
+	],
+	"Recipe_UnpackageSulfuricAcid_C": [
+		{
+			"name": "Unpackage Sulfuric Acid",
+			"unlockedBy": "[[Tier 7]] - Control System Development",
+			"duration": 1,
+			"ingredients": [
+				{
+					"item": "Desc_PackagedSulfuricAcid_C",
+					"amount": 1
+				}
+			],
+			"products": [
+				{
+					"item": "Desc_SulfuricAcid_C",
+					"amount": 1
+				},
+				{
+					"item": "Desc_FluidCanister_C",
+					"amount": 1
+				}
+			],
+			"powerUsage": 10,
+			"somersloopSlots": 0
+		}
+	],
+	"Recipe_Alternate_SuperStateComputer_C": [
+		{
+			"name": "Super-State Computer",
+			"unlockedBy": "[[Tier 8]] - Nuclear Power OR\u003Cbr\u003E[[Tier 7]] - Control System Development",
+			"duration": 25,
+			"ingredients": [
+				{
+					"item": "Desc_Computer_C",
+					"amount": 3
+				},
+				{
+					"item": "Desc_ElectromagneticControlRod_C",
+					"amount": 1
+				},
+				{
+					"item": "Desc_Battery_C",
+					"amount": 10
+				},
+				{
+					"item": "Desc_Wire_C",
+					"amount": 25
+				}
+			],
+			"products": [
+				{
+					"item": "Desc_ComputerSuper_C",
+					"amount": 1
+				}
+			],
+			"powerUsage": 55,
+			"somersloopSlots": 4
+		}
+	],
+	"Recipe_ElectromagneticControlRod_C": [
+		{
+			"name": "Electromagnetic Control Rod",
+			"unlockedBy": "[[Tier 8]] - Nuclear Power",
+			"duration": 30,
+			"ingredients": [
+				{
+					"item": "Desc_Stator_C",
+					"amount": 3
+				},
+				{
+					"item": "Desc_CircuitBoardHighSpeed_C",
+					"amount": 2
+				}
+			],
+			"products": [
+				{
+					"item": "Desc_ElectromagneticControlRod_C",
+					"amount": 2
+				}
+			],
+			"powerUsage": 15,
+			"somersloopSlots": 2
+		}
+	],
+	"Recipe_NuclearFuelRod_C": [
+		{
+			"name": "Uranium Fuel Rod",
+			"unlockedBy": "[[Tier 8]] - Nuclear Power",
+			"duration": 150,
+			"ingredients": [
+				{
+					"item": "Desc_UraniumCell_C",
+					"amount": 50
+				},
+				{
+					"item": "Desc_SteelPlateReinforced_C",
+					"amount": 3
+				},
+				{
+					"item": "Desc_ElectromagneticControlRod_C",
+					"amount": 5
+				}
+			],
+			"products": [
+				{
+					"item": "Desc_NuclearFuelRod_C",
+					"amount": 1
+				}
+			],
+			"powerUsage": 55,
+			"somersloopSlots": 4
+		}
+	],
+	"Recipe_SpaceElevatorPart_6_C": [
+		{
+			"name": "Magnetic Field Generator",
+			"unlockedBy": "[[Tier 8]] - Nuclear Power",
+			"duration": 120,
+			"ingredients": [
+				{
+					"item": "Desc_SpaceElevatorPart_2_C",
+					"amount": 5
+				},
+				{
+					"item": "Desc_ElectromagneticControlRod_C",
+					"amount": 2
+				}
+			],
+			"products": [
+				{
+					"item": "Desc_SpaceElevatorPart_6_C",
+					"amount": 2
+				}
+			],
+			"powerUsage": 15,
+			"somersloopSlots": 2
+		}
+	],
+	"Recipe_Alternate_SloppyAlumina_C": [
+		{
+			"name": "Sloppy Alumina",
+			"unlockedBy": "[[Tier 7]] - Bauxite Refinement",
+			"duration": 3,
+			"ingredients": [
+				{
+					"item": "Desc_OreBauxite_C",
+					"amount": 10
+				},
+				{
+					"item": "Desc_Water_C",
+					"amount": 10
+				}
+			],
+			"products": [
+				{
+					"item": "Desc_AluminaSolution_C",
+					"amount": 12
+				}
+			],
+			"powerUsage": 30,
+			"somersloopSlots": 2
+		}
+	],
+	"Recipe_Alternate_RadioControlSystem_C": [
+		{
+			"name": "Radio Control System",
+			"unlockedBy": "[[Tier 7]] - Control System Development",
+			"duration": 40,
+			"ingredients": [
+				{
+					"item": "Desc_CrystalOscillator_C",
+					"amount": 1
+				},
+				{
+					"item": "Desc_CircuitBoard_C",
+					"amount": 10
+				},
+				{
+					"item": "Desc_AluminumCasing_C",
+					"amount": 60
+				},
+				{
+					"item": "Desc_Rubber_C",
+					"amount": 30
+				}
+			],
+			"products": [
+				{
+					"item": "Desc_ModularFrameLightweight_C",
+					"amount": 3
+				}
+			],
+			"powerUsage": 55,
+			"somersloopSlots": 4
+		}
+	],
+	"Recipe_Alternate_PlutoniumFuelUnit_C": [
+		{
+			"name": "Plutonium Fuel Unit",
+			"unlockedBy": "[[Tier 8]] - Particle Enrichment",
+			"duration": 120,
+			"ingredients": [
+				{
+					"item": "Desc_PlutoniumCell_C",
+					"amount": 20
+				},
+				{
+					"item": "Desc_PressureConversionCube_C",
+					"amount": 1
+				}
+			],
+			"products": [
+				{
+					"item": "Desc_PlutoniumFuelRod_C",
+					"amount": 1
+				}
+			],
+			"powerUsage": 15,
+			"somersloopSlots": 2
+		}
+	],
+	"Recipe_Alternate_OCSupercomputer_C": [
+		{
+			"name": "OC Supercomputer",
+			"unlockedBy": "[[Tier 7]] - Control System Development OR\u003Cbr\u003E[[Tier 8]] - Advanced Aluminum Production",
+			"duration": 20,
+			"ingredients": [
+				{
+					"item": "Desc_ModularFrameLightweight_C",
+					"amount": 2
+				},
+				{
+					"item": "Desc_CoolingSystem_C",
+					"amount": 2
+				}
+			],
+			"products": [
+				{
+					"item": "Desc_ComputerSuper_C",
+					"amount": 1
+				}
+			],
+			"powerUsage": 15,
+			"somersloopSlots": 2
+		}
+	],
+	"Recipe_HeatSink_C": [
+		{
+			"name": "Heat Sink",
+			"unlockedBy": "[[Tier 8]] - Advanced Aluminum Production",
+			"duration": 8,
+			"ingredients": [
+				{
+					"item": "Desc_AluminumPlate_C",
+					"amount": 5
+				},
+				{
+					"item": "Desc_CopperSheet_C",
+					"amount": 3
+				}
+			],
+			"products": [
+				{
+					"item": "Desc_AluminumPlateReinforced_C",
+					"amount": 1
+				}
+			],
+			"powerUsage": 15,
+			"somersloopSlots": 2
+		}
+	],
+	"Recipe_FusedModularFrame_C": [
+		{
+			"name": "Fused Modular Frame",
+			"unlockedBy": "[[Tier 8]] - Advanced Aluminum Production",
+			"duration": 40,
+			"ingredients": [
+				{
+					"item": "Desc_ModularFrameHeavy_C",
+					"amount": 1
+				},
+				{
+					"item": "Desc_AluminumCasing_C",
+					"amount": 50
+				},
+				{
+					"item": "Desc_NitrogenGas_C",
+					"amount": 25
+				}
+			],
+			"products": [
+				{
+					"item": "Desc_ModularFrameFused_C",
+					"amount": 1
+				}
+			],
+			"powerUsage": 75,
+			"somersloopSlots": 4
+		}
+	],
+	"Recipe_GasTank_C": [
+		{
+			"name": "Empty Fluid Tank",
+			"unlockedBy": "[[Tier 8]] - Advanced Aluminum Production",
+			"duration": 1,
+			"ingredients": [
+				{
+					"item": "Desc_AluminumIngot_C",
+					"amount": 1
+				}
+			],
+			"products": [
+				{
+					"item": "Desc_GasTank_C",
+					"amount": 1
+				}
+			],
+			"powerUsage": 4,
+			"somersloopSlots": 1
+		}
+	],
+	"Recipe_PackagedNitrogen_C": [
+		{
+			"name": "Packaged Nitrogen Gas",
+			"unlockedBy": "[[Tier 8]] - Advanced Aluminum Production",
+			"duration": 1,
+			"ingredients": [
+				{
+					"item": "Desc_NitrogenGas_C",
+					"amount": 4
+				},
+				{
+					"item": "Desc_GasTank_C",
+					"amount": 1
+				}
+			],
+			"products": [
+				{
+					"item": "Desc_PackagedNitrogenGas_C",
+					"amount": 1
+				}
+			],
+			"powerUsage": 10,
+			"somersloopSlots": 0
+		}
+	],
+	"Recipe_UnpackageNitrogen_C": [
+		{
+			"name": "Unpackage Nitrogen Gas",
+			"unlockedBy": "[[Tier 8]] - Advanced Aluminum Production",
+			"duration": 1,
+			"ingredients": [
+				{
+					"item": "Desc_PackagedNitrogenGas_C",
+					"amount": 1
+				}
+			],
+			"products": [
+				{
+					"item": "Desc_NitrogenGas_C",
+					"amount": 4
+				},
+				{
+					"item": "Desc_GasTank_C",
+					"amount": 1
+				}
+			],
+			"powerUsage": 10,
+			"somersloopSlots": 0
+		}
+	],
+	"Recipe_Alternate_InstantScrap_C": [
+		{
+			"name": "Instant Scrap",
+			"unlockedBy": "[[Tier 7]] - Bauxite Refinement OR\u003Cbr\u003E[[Tier 7]] - Control System Development",
+			"duration": 6,
+			"ingredients": [
+				{
+					"item": "Desc_OreBauxite_C",
+					"amount": 15
+				},
+				{
+					"item": "Desc_Coal_C",
+					"amount": 10
+				},
+				{
+					"item": "Desc_SulfuricAcid_C",
+					"amount": 5
+				},
+				{
+					"item": "Desc_Water_C",
+					"amount": 6
+				}
+			],
+			"products": [
+				{
+					"item": "Desc_AluminumScrap_C",
+					"amount": 30
+				},
+				{
+					"item": "Desc_Water_C",
+					"amount": 5
+				}
+			],
+			"powerUsage": 75,
+			"somersloopSlots": 4
+		}
+	],
+	"Recipe_Alternate_InstantPlutoniumCell_C": [
+		{
+			"name": "Instant Plutonium Cell",
+			"unlockedBy": "[[Tier 8]] - Particle Enrichment",
+			"duration": 120,
+			"ingredients": [
+				{
+					"item": "Desc_NonFissibleUranium_C",
+					"amount": 150
+				},
+				{
+					"item": "Desc_AluminumCasing_C",
+					"amount": 20
+				}
+			],
+			"products": [
+				{
+					"item": "Desc_PlutoniumCell_C",
+					"amount": 20
+				}
+			],
+			"powerUsage": 500,
+			"somersloopSlots": 4
+		}
+	],
+	"Recipe_Alternate_HeatFusedFrame_C": [
+		{
+			"name": "Heat-Fused Frame",
+			"unlockedBy": "[[Tier 8]] - Particle Enrichment",
+			"duration": 20,
+			"ingredients": [
+				{
+					"item": "Desc_ModularFrameHeavy_C",
+					"amount": 1
+				},
+				{
+					"item": "Desc_AluminumIngot_C",
+					"amount": 50
+				},
+				{
+					"item": "Desc_NitricAcid_C",
+					"amount": 8
+				},
+				{
+					"item": "Desc_LiquidFuel_C",
+					"amount": 10
+				}
+			],
+			"products": [
+				{
+					"item": "Desc_ModularFrameFused_C",
+					"amount": 1
+				}
+			],
+			"powerUsage": 75,
+			"somersloopSlots": 4
+		}
+	],
+	"Recipe_Alternate_FertileUranium_C": [
+		{
+			"name": "Fertile Uranium",
+			"unlockedBy": "[[Tier 8]] - Particle Enrichment",
+			"duration": 12,
+			"ingredients": [
+				{
+					"item": "Desc_OreUranium_C",
+					"amount": 5
+				},
+				{
+					"item": "Desc_NuclearWaste_C",
+					"amount": 5
+				},
+				{
+					"item": "Desc_NitricAcid_C",
+					"amount": 3
+				},
+				{
+					"item": "Desc_SulfuricAcid_C",
+					"amount": 5
+				}
+			],
+			"products": [
+				{
+					"item": "Desc_NonFissibleUranium_C",
+					"amount": 20
+				},
+				{
+					"item": "Desc_Water_C",
+					"amount": 8
+				}
+			],
+			"powerUsage": 75,
+			"somersloopSlots": 4
+		}
+	],
+	"Recipe_Alternate_ElectricMotor_C": [
+		{
+			"name": "Electric Motor",
+			"unlockedBy": "[[Tier 8]] - Nuclear Power",
+			"duration": 16,
+			"ingredients": [
+				{
+					"item": "Desc_ElectromagneticControlRod_C",
+					"amount": 1
+				},
+				{
+					"item": "Desc_Rotor_C",
+					"amount": 2
+				}
+			],
+			"products": [
+				{
+					"item": "Desc_Motor_C",
+					"amount": 2
+				}
+			],
+			"powerUsage": 15,
+			"somersloopSlots": 2
+		}
+	],
+	"Recipe_Alternate_DilutedFuel_C": [
+		{
+			"name": "Diluted Fuel",
+			"unlockedBy": "[[Tier 7]] - Control System Development",
+			"duration": 6,
+			"ingredients": [
+				{
+					"item": "Desc_HeavyOilResidue_C",
+					"amount": 5
+				},
+				{
+					"item": "Desc_Water_C",
+					"amount": 10
+				}
+			],
+			"products": [
+				{
+					"item": "Desc_LiquidFuel_C",
+					"amount": 10
+				}
+			],
+			"powerUsage": 75,
+			"somersloopSlots": 4
+		}
+	],
+	"Recipe_Alternate_CoolingDevice_C": [
+		{
+			"name": "Cooling Device",
+			"unlockedBy": "[[Tier 8]] - Advanced Aluminum Production",
+			"duration": 24,
+			"ingredients": [
+				{
+					"item": "Desc_AluminumPlateReinforced_C",
+					"amount": 4
+				},
+				{
+					"item": "Desc_Motor_C",
+					"amount": 1
+				},
+				{
+					"item": "Desc_NitrogenGas_C",
+					"amount": 24
+				}
+			],
+			"products": [
+				{
+					"item": "Desc_CoolingSystem_C",
+					"amount": 2
+				}
+			],
+			"powerUsage": 75,
+			"somersloopSlots": 4
+		}
+	],
+	"Recipe_Alternate_ClassicBattery_C": [
+		{
+			"name": "Classic Battery",
+			"unlockedBy": "[[Tier 7]] - Control System Development",
+			"duration": 8,
+			"ingredients": [
+				{
+					"item": "Desc_Sulfur_C",
+					"amount": 6
+				},
+				{
+					"item": "Desc_AluminumPlate_C",
+					"amount": 7
+				},
+				{
+					"item": "Desc_Plastic_C",
+					"amount": 8
+				},
+				{
+					"item": "Desc_Wire_C",
+					"amount": 12
+				}
+			],
+			"products": [
+				{
+					"item": "Desc_Battery_C",
+					"amount": 4
+				}
+			],
+			"powerUsage": 55,
+			"somersloopSlots": 4
+		}
+	],
+	"Recipe_Alternate_AutomatedMiner_C": [
+		{
+			"name": "Automated Miner",
+			"unlockedBy": "[[Tier 3]] - Basic Steel Production",
+			"duration": 60,
+			"ingredients": [
+				{
+					"item": "Desc_SteelPipe_C",
+					"amount": 4
+				},
+				{
+					"item": "Desc_IronPlate_C",
+					"amount": 4
+				}
+			],
+			"products": [
+				{
+					"item": "BP_ItemDescriptorPortableMiner_C",
+					"amount": 1
+				}
+			],
+			"powerUsage": 15,
+			"somersloopSlots": 2
+		}
+	],
+	"Recipe_Alternate_AlcladCasing_C": [
+		{
+			"name": "Alclad Casing",
+			"unlockedBy": "[[Tier 7]] - Bauxite Refinement",
+			"duration": 8,
+			"ingredients": [
+				{
+					"item": "Desc_AluminumIngot_C",
+					"amount": 20
+				},
+				{
+					"item": "Desc_CopperIngot_C",
+					"amount": 10
+				}
+			],
+			"products": [
+				{
+					"item": "Desc_AluminumCasing_C",
+					"amount": 15
+				}
+			],
+			"powerUsage": 15,
+			"somersloopSlots": 2
+		}
+	],
+	"Recipe_Alternate_SteelPipe_Molded_C": [
+		{
+			"name": "Molded Steel Pipe",
+			"unlockedBy": "[[Tier 3]] - Basic Steel Production",
+			"duration": 6,
+			"ingredients": [
+				{
+					"item": "Desc_SteelIngot_C",
+					"amount": 5
+				},
+				{
+					"item": "Desc_Cement_C",
+					"amount": 3
+				}
+			],
+			"products": [
+				{
+					"item": "Desc_SteelPipe_C",
+					"amount": 5
+				}
+			],
+			"powerUsage": 16,
+			"somersloopSlots": 2
+		}
+	],
+	"Recipe_Alternate_SteelPipe_Iron_C": [
+		{
+			"name": "Iron Pipe",
+			"unlockedBy": "[[Tier 3]] - Basic Steel Production",
+			"duration": 12,
+			"ingredients": [
+				{
+					"item": "Desc_IronIngot_C",
+					"amount": 20
+				}
+			],
+			"products": [
+				{
+					"item": "Desc_SteelPipe_C",
+					"amount": 5
+				}
+			],
+			"powerUsage": 4,
+			"somersloopSlots": 1
+		}
+	],
+	"Recipe_Alternate_SteelCastedPlate_C": [
+		{
+			"name": "Steel Cast Plate",
+			"unlockedBy": "[[Tier 3]] - Basic Steel Production",
+			"duration": 4,
+			"ingredients": [
+				{
+					"item": "Desc_IronIngot_C",
+					"amount": 1
+				},
+				{
+					"item": "Desc_SteelIngot_C",
+					"amount": 1
+				}
+			],
+			"products": [
+				{
+					"item": "Desc_IronPlate_C",
+					"amount": 3
+				}
+			],
+			"powerUsage": 16,
+			"somersloopSlots": 2
+		}
+	],
+	"Recipe_Alternate_SteelBeam_Molded_C": [
+		{
+			"name": "Molded Beam",
+			"unlockedBy": "[[Tier 3]] - Basic Steel Production",
+			"duration": 12,
+			"ingredients": [
+				{
+					"item": "Desc_SteelIngot_C",
+					"amount": 24
+				},
+				{
+					"item": "Desc_Cement_C",
+					"amount": 16
+				}
+			],
+			"products": [
+				{
+					"item": "Desc_SteelPlate_C",
+					"amount": 9
+				}
+			],
+			"powerUsage": 16,
+			"somersloopSlots": 2
+		}
+	],
+	"Recipe_Alternate_SteelBeam_Aluminum_C": [
+		{
+			"name": "Aluminum Beam",
+			"unlockedBy": "[[Tier 7]] - Bauxite Refinement",
+			"duration": 8,
+			"ingredients": [
+				{
+					"item": "Desc_AluminumIngot_C",
+					"amount": 3
+				}
+			],
+			"products": [
+				{
+					"item": "Desc_SteelPlate_C",
+					"amount": 3
+				}
+			],
+			"powerUsage": 4,
+			"somersloopSlots": 1
+		}
+	],
+	"Recipe_Alternate_AluminumRod_C": [
+		{
+			"name": "Aluminum Rod",
+			"unlockedBy": "[[Tier 7]] - Bauxite Refinement",
+			"duration": 8,
+			"ingredients": [
+				{
+					"item": "Desc_AluminumIngot_C",
+					"amount": 1
+				}
+			],
+			"products": [
+				{
+					"item": "Desc_IronRod_C",
+					"amount": 7
+				}
+			],
+			"powerUsage": 4,
+			"somersloopSlots": 1
+		}
+	],
+	"Recipe_Alternate_AILimiter_Plastic_C": [
+		{
+			"name": "Plastic AI Limiter",
+			"unlockedBy": "[[Tier 5]] - Oil Processing AND\u003Cbr\u003E[[Caterium Research|MAM Caterium Research]] - AI Limiter",
+			"duration": 15,
+			"ingredients": [
+				{
+					"item": "Desc_HighSpeedWire_C",
+					"amount": 30
+				},
+				{
+					"item": "Desc_Plastic_C",
+					"amount": 7
+				}
+			],
+			"products": [
+				{
+					"item": "Desc_CircuitBoardHighSpeed_C",
+					"amount": 2
+				}
+			],
+			"powerUsage": 15,
+			"somersloopSlots": 2
+		}
+	],
+	"Recipe_Alternate_Silica_Distilled_C": [
+		{
+			"name": "Distilled Silica",
+			"unlockedBy": "[[Tier 7]] - Control System Development",
+			"duration": 6,
+			"ingredients": [
+				{
+					"item": "Desc_DissolvedSilica_C",
+					"amount": 12
+				},
+				{
+					"item": "Desc_Stone_C",
+					"amount": 5
+				},
+				{
+					"item": "Desc_Water_C",
+					"amount": 10
+				}
+			],
+			"products": [
+				{
+					"item": "Desc_Silica_C",
+					"amount": 27
+				},
+				{
+					"item": "Desc_Water_C",
+					"amount": 8
+				}
+			],
+			"powerUsage": 75,
+			"somersloopSlots": 4
+		}
+	],
+	"Recipe_Alternate_Quartz_Purified_C": [
+		{
+			"name": "Quartz Purification",
+			"unlockedBy": "[[Tier 7]] - Control System Development",
+			"duration": 12,
+			"ingredients": [
+				{
+					"item": "Desc_RawQuartz_C",
+					"amount": 24
+				},
+				{
+					"item": "Desc_NitricAcid_C",
+					"amount": 2
+				}
+			],
+			"products": [
+				{
+					"item": "Desc_QuartzCrystal_C",
+					"amount": 15
+				},
+				{
+					"item": "Desc_DissolvedSilica_C",
+					"amount": 12
+				}
+			],
+			"powerUsage": 30,
+			"somersloopSlots": 2
+		}
+	],
+	"Recipe_Alternate_Quartz_Fused_C": [
+		{
+			"name": "Fused Quartz Crystal",
+			"unlockedBy": "[[Tier 3]] - Basic Steel Production AND\u003Cbr\u003E[[Quartz Research|MAM Quartz Research]] - Quartz Crystals",
+			"duration": 20,
+			"ingredients": [
+				{
+					"item": "Desc_RawQuartz_C",
+					"amount": 25
+				},
+				{
+					"item": "Desc_Coal_C",
+					"amount": 12
+				}
+			],
+			"products": [
+				{
+					"item": "Desc_QuartzCrystal_C",
+					"amount": 18
+				}
+			],
+			"powerUsage": 16,
+			"somersloopSlots": 2
+		}
+	],
+	"Recipe_Alternate_IronIngot_Leached_C": [
+		{
+			"name": "Leached Iron Ingot",
+			"unlockedBy": "[[Tier 7]] - Control System Development",
+			"duration": 6,
+			"ingredients": [
+				{
+					"item": "Desc_OreIron_C",
+					"amount": 5
+				},
+				{
+					"item": "Desc_SulfuricAcid_C",
+					"amount": 1
+				}
+			],
+			"products": [
+				{
+					"item": "Desc_IronIngot_C",
+					"amount": 10
+				}
+			],
+			"powerUsage": 30,
+			"somersloopSlots": 2
+		}
+	],
+	"Recipe_Alternate_IronIngot_Basic_C": [
+		{
+			"name": "Basic Iron Ingot",
+			"unlockedBy": "[[Tier 3]] - Basic Steel Production",
+			"duration": 12,
+			"ingredients": [
+				{
+					"item": "Desc_OreIron_C",
+					"amount": 5
+				},
+				{
+					"item": "Desc_Stone_C",
+					"amount": 8
+				}
+			],
+			"products": [
+				{
+					"item": "Desc_IronIngot_C",
+					"amount": 10
+				}
+			],
+			"powerUsage": 16,
+			"somersloopSlots": 2
+		}
+	],
+	"Recipe_Alternate_CopperIngot_Tempered_C": [
+		{
+			"name": "Tempered Copper Ingot",
+			"unlockedBy": "[[Tier 5]] - Oil Processing",
+			"duration": 12,
+			"ingredients": [
+				{
+					"item": "Desc_OreCopper_C",
+					"amount": 5
+				},
+				{
+					"item": "Desc_PetroleumCoke_C",
+					"amount": 8
+				}
+			],
+			"products": [
+				{
+					"item": "Desc_CopperIngot_C",
+					"amount": 12
+				}
+			],
+			"powerUsage": 16,
+			"somersloopSlots": 2
+		}
+	],
+	"Recipe_Alternate_CopperIngot_Leached_C": [
+		{
+			"name": "Leached Copper Ingot",
+			"unlockedBy": "[[Tier 7]] - Control System Development",
+			"duration": 12,
+			"ingredients": [
+				{
+					"item": "Desc_OreCopper_C",
+					"amount": 9
+				},
+				{
+					"item": "Desc_SulfuricAcid_C",
+					"amount": 5
+				}
+			],
+			"products": [
+				{
+					"item": "Desc_CopperIngot_C",
+					"amount": 22
+				}
+			],
+			"powerUsage": 30,
+			"somersloopSlots": 2
+		}
+	],
+	"Recipe_Alternate_CateriumIngot_Tempered_C": [
+		{
+			"name": "Tempered Caterium Ingot",
+			"unlockedBy": "[[Tier 5]] - Oil Processing",
+			"duration": 8,
+			"ingredients": [
+				{
+					"item": "Desc_OreGold_C",
+					"amount": 6
+				},
+				{
+					"item": "Desc_PetroleumCoke_C",
+					"amount": 2
+				}
+			],
+			"products": [
+				{
+					"item": "Desc_GoldIngot_C",
+					"amount": 3
+				}
+			],
+			"powerUsage": 16,
+			"somersloopSlots": 2
+		}
+	],
+	"Recipe_Alternate_CateriumIngot_Leached_C": [
+		{
+			"name": "Leached Caterium Ingot",
+			"unlockedBy": "[[Tier 7]] - Control System Development",
+			"duration": 10,
+			"ingredients": [
+				{
+					"item": "Desc_OreGold_C",
+					"amount": 9
+				},
+				{
+					"item": "Desc_SulfuricAcid_C",
+					"amount": 5
+				}
+			],
+			"products": [
+				{
+					"item": "Desc_GoldIngot_C",
+					"amount": 6
+				}
+			],
+			"powerUsage": 30,
+			"somersloopSlots": 2
+		}
+	],
+	"Recipe_Alternate_Wire_2_C": [
+		{
+			"name": "Caterium Wire",
+			"unlockedBy": "[[Caterium Research|MAM Caterium Research]] - Caterium",
+			"duration": 4,
+			"ingredients": [
+				{
+					"item": "Desc_GoldIngot_C",
+					"amount": 1
+				}
+			],
+			"products": [
+				{
+					"item": "Desc_Wire_C",
+					"amount": 8
+				}
+			],
+			"powerUsage": 4,
+			"somersloopSlots": 1
+		}
+	],
+	"Recipe_Alternate_Wire_1_C": [
+		{
+			"name": "Iron Wire",
+			"unlockedBy": "",
+			"duration": 24,
+			"ingredients": [
+				{
+					"item": "Desc_IronIngot_C",
+					"amount": 5
+				}
+			],
+			"products": [
+				{
+					"item": "Desc_Wire_C",
+					"amount": 9
+				}
+			],
+			"powerUsage": 4,
+			"somersloopSlots": 1
+		}
+	],
+	"Recipe_Alternate_UraniumCell_1_C": [
+		{
+			"name": "Infused Uranium Cell",
+			"unlockedBy": "[[Tier 8]] - Nuclear Power AND\u003Cbr\u003E[[Caterium Research|MAM Caterium Research]] - Caterium Ingots OR\u003Cbr\u003E[[Quartz Research|MAM Quartz Research]] - Quartz OR\u003Cbr\u003E[[Sulfur Research|MAM Sulfur Research]] - Sulfur",
+			"duration": 12,
+			"ingredients": [
+				{
+					"item": "Desc_OreUranium_C",
+					"amount": 5
+				},
+				{
+					"item": "Desc_Silica_C",
+					"amount": 3
+				},
+				{
+					"item": "Desc_Sulfur_C",
+					"amount": 5
+				},
+				{
+					"item": "Desc_HighSpeedWire_C",
+					"amount": 15
+				}
+			],
+			"products": [
+				{
+					"item": "Desc_UraniumCell_C",
+					"amount": 4
+				}
+			],
+			"powerUsage": 55,
+			"somersloopSlots": 4
+		}
+	],
+	"Recipe_IngotCaterium_C": [
+		{
+			"name": "Caterium Ingot",
+			"unlockedBy": "[[Caterium Research|MAM Caterium Research]] - Caterium Ingots OR\u003Cbr\u003E[[Tier 5]] - Petroleum Power",
+			"duration": 4,
+			"ingredients": [
+				{
+					"item": "Desc_OreGold_C",
+					"amount": 3
+				}
+			],
+			"products": [
+				{
+					"item": "Desc_GoldIngot_C",
+					"amount": 1
+				}
+			],
+			"powerUsage": 4,
+			"somersloopSlots": 1
+		}
+	],
+	"Recipe_Alternate_TurboMotor_1_C": [
+		{
+			"name": "Turbo Electric Motor",
+			"unlockedBy": "[[Tier 8]] - Leading-Edge Production OR\u003Cbr\u003E[[Tier 8]] - Nuclear Power",
+			"duration": 64,
+			"ingredients": [
+				{
+					"item": "Desc_Motor_C",
+					"amount": 7
+				},
+				{
+					"item": "Desc_ModularFrameLightweight_C",
+					"amount": 9
+				},
+				{
+					"item": "Desc_ElectromagneticControlRod_C",
+					"amount": 5
+				},
+				{
+					"item": "Desc_Rotor_C",
+					"amount": 7
+				}
+			],
+			"products": [
+				{
+					"item": "Desc_MotorLightweight_C",
+					"amount": 3
+				}
+			],
+			"powerUsage": 55,
+			"somersloopSlots": 4
+		}
+	],
+	"Recipe_MotorTurbo_C": [
+		{
+			"name": "Turbo Motor",
+			"unlockedBy": "[[Tier 8]] - Leading-Edge Production",
+			"duration": 32,
+			"ingredients": [
+				{
+					"item": "Desc_CoolingSystem_C",
+					"amount": 4
+				},
+				{
+					"item": "Desc_ModularFrameLightweight_C",
+					"amount": 2
+				},
+				{
+					"item": "Desc_Motor_C",
+					"amount": 4
+				},
+				{
+					"item": "Desc_Rubber_C",
+					"amount": 24
+				}
+			],
+			"products": [
+				{
+					"item": "Desc_MotorLightweight_C",
+					"amount": 1
+				}
+			],
+			"powerUsage": 55,
+			"somersloopSlots": 4
+		}
+	],
+	"Recipe_SpaceElevatorPart_8_C": [
+		{
+			"name": "Thermal Propulsion Rocket",
+			"unlockedBy": "[[Tier 8]] - Leading-Edge Production",
+			"duration": 120,
+			"ingredients": [
+				{
+					"item": "Desc_SpaceElevatorPart_4_C",
+					"amount": 5
+				},
+				{
+					"item": "Desc_MotorLightweight_C",
+					"amount": 2
+				},
+				{
+					"item": "Desc_CoolingSystem_C",
+					"amount": 6
+				},
+				{
+					"item": "Desc_ModularFrameFused_C",
+					"amount": 2
+				}
+			],
+			"products": [
+				{
+					"item": "Desc_SpaceElevatorPart_8_C",
+					"amount": 2
+				}
+			],
+			"powerUsage": 55,
+			"somersloopSlots": 4
+		}
+	],
+	"Recipe_Alternate_Stator_C": [
+		{
+			"name": "Quickwire Stator",
+			"unlockedBy": "[[Tier 4]] - Advanced Steel Production AND\u003Cbr\u003E[[Caterium Research|MAM Caterium Research]] - Caterium Ingots",
+			"duration": 15,
+			"ingredients": [
+				{
+					"item": "Desc_SteelPipe_C",
+					"amount": 4
+				},
+				{
+					"item": "Desc_HighSpeedWire_C",
+					"amount": 15
+				}
+			],
+			"products": [
+				{
+					"item": "Desc_Stator_C",
+					"amount": 2
+				}
+			],
+			"powerUsage": 15,
+			"somersloopSlots": 2
+		}
+	],
+	"Recipe_Alternate_Silica_C": [
+		{
+			"name": "Cheap Silica",
+			"unlockedBy": "[[Quartz Research|MAM Quartz Research]] - Silica",
+			"duration": 8,
+			"ingredients": [
+				{
+					"item": "Desc_RawQuartz_C",
+					"amount": 3
+				},
+				{
+					"item": "Desc_Stone_C",
+					"amount": 5
+				}
+			],
+			"products": [
+				{
+					"item": "Desc_Silica_C",
+					"amount": 7
+				}
+			],
+			"powerUsage": 15,
+			"somersloopSlots": 2
+		}
+	],
+	"Recipe_Alternate_Screw_2_C": [
+		{
+			"name": "Steel Screws",
+			"unlockedBy": "[[Tier 3]] - Basic Steel Production",
+			"duration": 12,
+			"ingredients": [
+				{
+					"item": "Desc_SteelPlate_C",
+					"amount": 1
+				}
+			],
+			"products": [
+				{
+					"item": "Desc_IronScrew_C",
+					"amount": 52
+				}
+			],
+			"powerUsage": 4,
+			"somersloopSlots": 1
+		}
+	],
+	"Recipe_Alternate_Screw_C": [
+		{
+			"name": "Cast Screws",
+			"unlockedBy": "",
+			"duration": 24,
+			"ingredients": [
+				{
+					"item": "Desc_IronIngot_C",
+					"amount": 5
+				}
+			],
+			"products": [
+				{
+					"item": "Desc_IronScrew_C",
+					"amount": 20
+				}
+			],
+			"powerUsage": 4,
+			"somersloopSlots": 1
+		}
+	],
+	"Recipe_Alternate_Rotor_C": [
+		{
+			"name": "Steel Rotor",
+			"unlockedBy": "[[Tier 3]] - Basic Steel Production",
+			"duration": 12,
+			"ingredients": [
+				{
+					"item": "Desc_SteelPipe_C",
+					"amount": 2
+				},
+				{
+					"item": "Desc_Wire_C",
+					"amount": 6
+				}
+			],
+			"products": [
+				{
+					"item": "Desc_Rotor_C",
+					"amount": 1
+				}
+			],
+			"powerUsage": 15,
+			"somersloopSlots": 2
+		}
+	],
+	"Recipe_Alternate_EncasedIndustrialBeam_C": [
+		{
+			"name": "Encased Industrial Pipe",
+			"unlockedBy": "[[Tier 4]] - Advanced Steel Production",
+			"duration": 15,
+			"ingredients": [
+				{
+					"item": "Desc_SteelPipe_C",
+					"amount": 6
+				},
+				{
+					"item": "Desc_Cement_C",
+					"amount": 5
+				}
+			],
+			"products": [
+				{
+					"item": "Desc_SteelPlateReinforced_C",
+					"amount": 1
+				}
+			],
+			"powerUsage": 15,
+			"somersloopSlots": 2
+		}
+	],
+	"Recipe_Alternate_ReinforcedIronPlate_2_C": [
+		{
+			"name": "Stitched Iron Plate",
+			"unlockedBy": "[[Tier 2]] - Part Assembly",
+			"duration": 32,
+			"ingredients": [
+				{
+					"item": "Desc_IronPlate_C",
+					"amount": 10
+				},
+				{
+					"item": "Desc_Wire_C",
+					"amount": 20
+				}
+			],
+			"products": [
+				{
+					"item": "Desc_IronPlateReinforced_C",
+					"amount": 3
+				}
+			],
+			"powerUsage": 15,
+			"somersloopSlots": 2
+		}
+	],
+	"Recipe_Alternate_ReinforcedIronPlate_1_C": [
+		{
+			"name": "Bolted Iron Plate",
+			"unlockedBy": "[[Tier 2]] - Part Assembly",
+			"duration": 12,
+			"ingredients": [
+				{
+					"item": "Desc_IronPlate_C",
+					"amount": 18
+				},
+				{
+					"item": "Desc_IronScrew_C",
+					"amount": 50
+				}
+			],
+			"products": [
+				{
+					"item": "Desc_IronPlateReinforced_C",
+					"amount": 3
+				}
+			],
+			"powerUsage": 15,
+			"somersloopSlots": 2
+		}
+	],
+	"Recipe_Alternate_RadioControlUnit_1_C": [
+		{
+			"name": "Radio Connection Unit",
+			"unlockedBy": "[[Tier 8]] - Advanced Aluminum Production AND\u003Cbr\u003E[[Caterium Research|MAM Caterium Research]] - AI Limiter",
+			"duration": 16,
+			"ingredients": [
+				{
+					"item": "Desc_AluminumPlateReinforced_C",
+					"amount": 4
+				},
+				{
+					"item": "Desc_HighSpeedConnector_C",
+					"amount": 2
+				},
+				{
+					"item": "Desc_QuartzCrystal_C",
+					"amount": 12
+				}
+			],
+			"products": [
+				{
+					"item": "Desc_ModularFrameLightweight_C",
+					"amount": 1
+				}
+			],
+			"powerUsage": 55,
+			"somersloopSlots": 4
+		}
+	],
+	"Recipe_Alternate_Quickwire_C": [
+		{
+			"name": "Fused Quickwire",
+			"unlockedBy": "[[Caterium Research|MAM Caterium Research]] - Caterium Ingots",
+			"duration": 8,
+			"ingredients": [
+				{
+					"item": "Desc_GoldIngot_C",
+					"amount": 1
+				},
+				{
+					"item": "Desc_CopperIngot_C",
+					"amount": 5
+				}
+			],
+			"products": [
+				{
+					"item": "Desc_HighSpeedWire_C",
+					"amount": 12
+				}
+			],
+			"powerUsage": 15,
+			"somersloopSlots": 2
+		}
+	],
+	"Recipe_Alternate_Plastic_1_C": [
+		{
+			"name": "Recycled Plastic",
+			"unlockedBy": "[[Tier 5]] - Oil Processing",
+			"duration": 12,
+			"ingredients": [
+				{
+					"item": "Desc_Rubber_C",
+					"amount": 6
+				},
+				{
+					"item": "Desc_LiquidFuel_C",
+					"amount": 6
+				}
+			],
+			"products": [
+				{
+					"item": "Desc_Plastic_C",
+					"amount": 12
+				}
+			],
+			"powerUsage": 30,
+			"somersloopSlots": 2
+		}
+	],
+	"Recipe_Alternate_NuclearFuelRod_1_C": [
+		{
+			"name": "Uranium Fuel Unit",
+			"unlockedBy": "[[Tier 8]] - Nuclear Power AND\u003Cbr\u003E[[Quartz Research|MAM Quartz Research]] - Quartz Crystals",
+			"duration": 300,
+			"ingredients": [
+				{
+					"item": "Desc_UraniumCell_C",
+					"amount": 100
+				},
+				{
+					"item": "Desc_ElectromagneticControlRod_C",
+					"amount": 10
+				},
+				{
+					"item": "Desc_CrystalOscillator_C",
+					"amount": 3
+				},
+				{
+					"item": "Desc_Rotor_C",
+					"amount": 10
+				}
+			],
+			"products": [
+				{
+					"item": "Desc_NuclearFuelRod_C",
+					"amount": 3
+				}
+			],
+			"powerUsage": 55,
+			"somersloopSlots": 4
+		}
+	],
+	"Recipe_Alternate_Motor_1_C": [
+		{
+			"name": "Rigor Motor",
+			"unlockedBy": "[[Tier 4]] - Advanced Steel Production AND\u003Cbr\u003E[[Quartz Research|MAM Quartz Research]] - Quartz Crystals",
+			"duration": 48,
+			"ingredients": [
+				{
+					"item": "Desc_Rotor_C",
+					"amount": 3
+				},
+				{
+					"item": "Desc_Stator_C",
+					"amount": 3
+				},
+				{
+					"item": "Desc_CrystalOscillator_C",
+					"amount": 1
+				}
+			],
+			"products": [
+				{
+					"item": "Desc_Motor_C",
+					"amount": 6
+				}
+			],
+			"powerUsage": 55,
+			"somersloopSlots": 4
+		}
+	],
+	"Recipe_Alternate_ModularFrame_C": [
+		{
+			"name": "Steeled Frame",
+			"unlockedBy": "[[Tier 3]] - Basic Steel Production",
+			"duration": 60,
+			"ingredients": [
+				{
+					"item": "Desc_IronPlateReinforced_C",
+					"amount": 2
+				},
+				{
+					"item": "Desc_SteelPipe_C",
+					"amount": 10
+				}
+			],
+			"products": [
+				{
+					"item": "Desc_ModularFrame_C",
+					"amount": 3
+				}
+			],
+			"powerUsage": 15,
+			"somersloopSlots": 2
+		}
+	],
+	"Recipe_Alternate_IngotSteel_2_C": [
+		{
+			"name": "Compacted Steel Ingot",
+			"unlockedBy": "[[Tier 3]] - Basic Steel Production AND\u003Cbr\u003E[[Sulfur Research|MAM Sulfur Research]] - Compacted Coal",
+			"duration": 24,
+			"ingredients": [
+				{
+					"item": "Desc_OreIron_C",
+					"amount": 2
+				},
+				{
+					"item": "Desc_CompactedCoal_C",
+					"amount": 1
+				}
+			],
+			"products": [
+				{
+					"item": "Desc_SteelIngot_C",
+					"amount": 4
+				}
+			],
+			"powerUsage": 16,
+			"somersloopSlots": 2
+		}
+	],
+	"Recipe_Alternate_IngotSteel_1_C": [
+		{
+			"name": "Solid Steel Ingot",
+			"unlockedBy": "[[Tier 3]] - Basic Steel Production",
+			"duration": 3,
+			"ingredients": [
+				{
+					"item": "Desc_IronIngot_C",
+					"amount": 2
+				},
+				{
+					"item": "Desc_Coal_C",
+					"amount": 2
+				}
+			],
+			"products": [
+				{
+					"item": "Desc_SteelIngot_C",
+					"amount": 3
+				}
+			],
+			"powerUsage": 16,
+			"somersloopSlots": 2
+		}
+	],
+	"Recipe_Alternate_IngotIron_C": [
+		{
+			"name": "Iron Alloy Ingot",
+			"unlockedBy": "[[Tier 3]] - Basic Steel Production",
+			"duration": 12,
+			"ingredients": [
+				{
+					"item": "Desc_OreIron_C",
+					"amount": 8
+				},
+				{
+					"item": "Desc_OreCopper_C",
+					"amount": 2
+				}
+			],
+			"products": [
+				{
+					"item": "Desc_IronIngot_C",
+					"amount": 15
+				}
+			],
+			"powerUsage": 16,
+			"somersloopSlots": 2
+		}
+	],
+	"Recipe_Alternate_HighSpeedConnector_C": [
+		{
+			"name": "Silicon High-Speed Connector",
+			"unlockedBy": "[[Tier 5]] - Oil Processing AND\u003Cbr\u003E[[Caterium Research|MAM Caterium Research]] - High-Speed Connector OR\u003Cbr\u003E[[Quartz Research|MAM Quartz Research]] - Quartz",
+			"duration": 40,
+			"ingredients": [
+				{
+					"item": "Desc_HighSpeedWire_C",
+					"amount": 60
+				},
+				{
+					"item": "Desc_Silica_C",
+					"amount": 25
+				},
+				{
+					"item": "Desc_CircuitBoard_C",
+					"amount": 2
+				}
+			],
+			"products": [
+				{
+					"item": "Desc_HighSpeedConnector_C",
+					"amount": 2
+				}
+			],
+			"powerUsage": 55,
+			"somersloopSlots": 4
+		}
+	],
+	"Recipe_Alternate_ModularFrameHeavy_C": [
+		{
+			"name": "Heavy Encased Frame",
+			"unlockedBy": "[[Tier 6]] - Industrial Manufacturing",
+			"duration": 64,
+			"ingredients": [
+				{
+					"item": "Desc_ModularFrame_C",
+					"amount": 8
+				},
+				{
+					"item": "Desc_SteelPlateReinforced_C",
+					"amount": 10
+				},
+				{
+					"item": "Desc_SteelPipe_C",
+					"amount": 36
+				},
+				{
+					"item": "Desc_Cement_C",
+					"amount": 22
+				}
+			],
+			"products": [
+				{
+					"item": "Desc_ModularFrameHeavy_C",
+					"amount": 3
+				}
+			],
+			"powerUsage": 55,
+			"somersloopSlots": 4
+		}
+	],
+	"Recipe_Alternate_HeatSink_1_C": [
+		{
+			"name": "Heat Exchanger",
+			"unlockedBy": "[[Tier 8]] - Advanced Aluminum Production",
+			"duration": 6,
+			"ingredients": [
+				{
+					"item": "Desc_AluminumCasing_C",
+					"amount": 3
+				},
+				{
+					"item": "Desc_Rubber_C",
+					"amount": 3
+				}
+			],
+			"products": [
+				{
+					"item": "Desc_AluminumPlateReinforced_C",
+					"amount": 1
+				}
+			],
+			"powerUsage": 15,
+			"somersloopSlots": 2
+		}
+	],
+	"Recipe_Alternate_Gunpowder_1_C": [
+		{
+			"name": "Fine Black Powder",
+			"unlockedBy": "[[Sulfur Research|MAM Sulfur Research]] - Compacted Coal",
+			"duration": 8,
+			"ingredients": [
+				{
+					"item": "Desc_Sulfur_C",
+					"amount": 1
+				},
+				{
+					"item": "Desc_CompactedCoal_C",
+					"amount": 2
+				}
+			],
+			"products": [
+				{
+					"item": "Desc_Gunpowder_C",
+					"amount": 6
+				}
+			],
+			"powerUsage": 15,
+			"somersloopSlots": 2
+		}
+	],
+	"Recipe_Alternate_ElectromagneticControlRod_1_C": [
+		{
+			"name": "Electromagnetic Connection Rod",
+			"unlockedBy": "[[Tier 8]] - Nuclear Power AND\u003Cbr\u003E[[Caterium Research|MAM Caterium Research]] - AI Limiter",
+			"duration": 15,
+			"ingredients": [
+				{
+					"item": "Desc_Stator_C",
+					"amount": 2
+				},
+				{
+					"item": "Desc_HighSpeedConnector_C",
+					"amount": 1
+				}
+			],
+			"products": [
+				{
+					"item": "Desc_ElectromagneticControlRod_C",
+					"amount": 2
+				}
+			],
+			"powerUsage": 15,
+			"somersloopSlots": 2
+		}
+	],
+	"Recipe_Alternate_CrystalOscillator_C": [
+		{
+			"name": "Insulated Crystal Oscillator",
+			"unlockedBy": "[[Tier 5]] - Oil Processing AND\u003Cbr\u003E[[Quartz Research|MAM Quartz Research]] - Crystal Oscillator OR\u003Cbr\u003E[[Caterium Research|MAM Caterium Research]] - Caterium Electronics",
+			"duration": 32,
+			"ingredients": [
+				{
+					"item": "Desc_QuartzCrystal_C",
+					"amount": 10
+				},
+				{
+					"item": "Desc_Rubber_C",
+					"amount": 7
+				},
+				{
+					"item": "Desc_CircuitBoardHighSpeed_C",
+					"amount": 1
+				}
+			],
+			"products": [
+				{
+					"item": "Desc_CrystalOscillator_C",
+					"amount": 1
+				}
+			],
+			"powerUsage": 55,
+			"somersloopSlots": 4
+		}
+	],
+	"Recipe_Alternate_Concrete_C": [
+		{
+			"name": "Fine Concrete",
+			"unlockedBy": "[[Quartz Research|MAM Quartz Research]] - Quartz",
+			"duration": 12,
+			"ingredients": [
+				{
+					"item": "Desc_Silica_C",
+					"amount": 3
+				},
+				{
+					"item": "Desc_Stone_C",
+					"amount": 12
+				}
+			],
+			"products": [
+				{
+					"item": "Desc_Cement_C",
+					"amount": 10
+				}
+			],
+			"powerUsage": 15,
+			"somersloopSlots": 2
+		}
+	],
+	"Recipe_Alternate_Computer_2_C": [
+		{
+			"name": "Crystal Computer",
+			"unlockedBy": "[[Tier 6]] - Industrial Manufacturing AND\u003Cbr\u003E[[Quartz Research|MAM Quartz Research]] - Quartz Crystals",
+			"duration": 36,
+			"ingredients": [
+				{
+					"item": "Desc_CircuitBoard_C",
+					"amount": 3
+				},
+				{
+					"item": "Desc_CrystalOscillator_C",
+					"amount": 1
+				}
+			],
+			"products": [
+				{
+					"item": "Desc_Computer_C",
+					"amount": 2
+				}
+			],
+			"powerUsage": 15,
+			"somersloopSlots": 2
+		}
+	],
+	"Recipe_Alternate_Computer_1_C": [
+		{
+			"name": "Caterium Computer",
+			"unlockedBy": "[[Tier 6]] - Industrial Manufacturing AND\u003Cbr\u003E[[Caterium Research|MAM Caterium Research]] - Caterium Ingots",
+			"duration": 16,
+			"ingredients": [
+				{
+					"item": "Desc_CircuitBoard_C",
+					"amount": 4
+				},
+				{
+					"item": "Desc_HighSpeedWire_C",
+					"amount": 14
+				},
+				{
+					"item": "Desc_Rubber_C",
+					"amount": 6
+				}
+			],
+			"products": [
+				{
+					"item": "Desc_Computer_C",
+					"amount": 1
+				}
+			],
+			"powerUsage": 55,
+			"somersloopSlots": 4
+		}
+	],
+	"Recipe_Alternate_CircuitBoard_2_C": [
+		{
+			"name": "Caterium Circuit Board",
+			"unlockedBy": "[[Tier 5]] - Oil Processing AND\u003Cbr\u003E[[Caterium Research|MAM Caterium Research]] - Caterium Ingots",
+			"duration": 48,
+			"ingredients": [
+				{
+					"item": "Desc_Plastic_C",
+					"amount": 10
+				},
+				{
+					"item": "Desc_HighSpeedWire_C",
+					"amount": 30
+				}
+			],
+			"products": [
+				{
+					"item": "Desc_CircuitBoard_C",
+					"amount": 7
+				}
+			],
+			"powerUsage": 15,
+			"somersloopSlots": 2
+		}
+	],
+	"Recipe_Alternate_CircuitBoard_1_C": [
+		{
+			"name": "Silicon Circuit Board",
+			"unlockedBy": "[[Tier 5]] - Oil Processing AND\u003Cbr\u003E[[Quartz Research|MAM Quartz Research]] - Quartz",
+			"duration": 24,
+			"ingredients": [
+				{
+					"item": "Desc_CopperSheet_C",
+					"amount": 11
+				},
+				{
+					"item": "Desc_Silica_C",
+					"amount": 11
+				}
+			],
+			"products": [
+				{
+					"item": "Desc_CircuitBoard_C",
+					"amount": 5
+				}
+			],
+			"powerUsage": 15,
+			"somersloopSlots": 2
+		}
+	],
+	"Recipe_Alternate_Cable_2_C": [
+		{
+			"name": "Quickwire Cable",
+			"unlockedBy": "[[Tier 5]] - Oil Processing AND\u003Cbr\u003E[[Caterium Research|MAM Caterium Research]] - Caterium Ingots",
+			"duration": 24,
+			"ingredients": [
+				{
+					"item": "Desc_HighSpeedWire_C",
+					"amount": 3
+				},
+				{
+					"item": "Desc_Rubber_C",
+					"amount": 2
+				}
+			],
+			"products": [
+				{
+					"item": "Desc_Cable_C",
+					"amount": 11
+				}
+			],
+			"powerUsage": 15,
+			"somersloopSlots": 2
+		}
+	],
+	"Recipe_Alternate_Cable_1_C": [
+		{
+			"name": "Insulated Cable",
+			"unlockedBy": "[[Tier 5]] - Oil Processing",
+			"duration": 12,
+			"ingredients": [
+				{
+					"item": "Desc_Wire_C",
+					"amount": 9
+				},
+				{
+					"item": "Desc_Rubber_C",
+					"amount": 6
+				}
+			],
+			"products": [
+				{
+					"item": "Desc_Cable_C",
+					"amount": 20
+				}
+			],
+			"powerUsage": 15,
+			"somersloopSlots": 2
+		}
+	],
+	"Recipe_Ficsonium_C": [
+		{
+			"name": "Ficsonium",
+			"unlockedBy": "[[Tier 9]] - Peak Efficiency",
+			"duration": 6,
+			"ingredients": [
+				{
+					"item": "Desc_PlutoniumWaste_C",
+					"amount": 1
+				},
+				{
+					"item": "Desc_SingularityCell_C",
+					"amount": 1
+				},
+				{
+					"item": "Desc_DarkEnergy_C",
+					"amount": 20
+				}
+			],
+			"products": [
+				{
+					"item": "Desc_Ficsonium_C",
+					"amount": 1
+				}
+			],
+			"powerUsage": 1000,
+			"somersloopSlots": 4
+		}
+	],
+	"Recipe_FicsoniumFuelRod_C": [
+		{
+			"name": "Ficsonium Fuel Rod",
+			"unlockedBy": "[[Tier 9]] - Peak Efficiency",
+			"duration": 24,
+			"ingredients": [
+				{
+					"item": "Desc_Ficsonium_C",
+					"amount": 2
+				},
+				{
+					"item": "Desc_ElectromagneticControlRod_C",
+					"amount": 2
+				},
+				{
+					"item": "Desc_FicsiteMesh_C",
+					"amount": 40
+				},
+				{
+					"item": "Desc_QuantumEnergy_C",
+					"amount": 20
+				}
+			],
+			"products": [
+				{
+					"item": "Desc_FicsoniumFuelRod_C",
+					"amount": 1
+				},
+				{
+					"item": "Desc_DarkEnergy_C",
+					"amount": 20
+				}
+			],
+			"powerUsage": 1000,
+			"somersloopSlots": 4
+		}
+	],
+	"Recipe_SingularityCell_C": [
+		{
+			"name": "Singularity Cell",
+			"unlockedBy": "[[Tier 9]] - Spatial Energy Regulation",
+			"duration": 60,
+			"ingredients": [
+				{
+					"item": "Desc_SpaceElevatorPart_9_C",
+					"amount": 1
+				},
+				{
+					"item": "Desc_DarkMatter_C",
+					"amount": 20
+				},
+				{
+					"item": "Desc_IronPlate_C",
+					"amount": 100
+				},
+				{
+					"item": "Desc_Cement_C",
+					"amount": 200
+				}
+			],
+			"products": [
+				{
+					"item": "Desc_SingularityCell_C",
+					"amount": 10
+				}
+			],
+			"powerUsage": 55,
+			"somersloopSlots": 4
+		}
+	],
+	"Recipe_SpaceElevatorPart_11_C": [
+		{
+			"name": "Ballistic Warp Drive",
+			"unlockedBy": "[[Tier 9]] - Spatial Energy Regulation",
+			"duration": 60,
+			"ingredients": [
+				{
+					"item": "Desc_SpaceElevatorPart_8_C",
+					"amount": 1
+				},
+				{
+					"item": "Desc_SingularityCell_C",
+					"amount": 5
+				},
+				{
+					"item": "Desc_QuantumOscillator_C",
+					"amount": 2
+				},
+				{
+					"item": "Desc_DarkMatter_C",
+					"amount": 40
+				}
+			],
+			"products": [
+				{
+					"item": "Desc_SpaceElevatorPart_11_C",
+					"amount": 1
+				}
+			],
+			"powerUsage": 55,
+			"somersloopSlots": 4
+		}
+	],
+	"Recipe_FilterHazmat_C": [
+		{
+			"name": "Iodine-Infused Filter",
+			"unlockedBy": "[[Tier 7]] - Hazmat Suit",
+			"duration": 16,
+			"ingredients": [
+				{
+					"item": "Desc_Filter_C",
+					"amount": 1
+				},
+				{
+					"item": "Desc_HighSpeedWire_C",
+					"amount": 8
+				},
+				{
+					"item": "Desc_AluminumCasing_C",
+					"amount": 1
+				}
+			],
+			"products": [
+				{
+					"item": "Desc_HazmatFilter_C",
+					"amount": 1
+				}
+			],
+			"powerUsage": 55,
+			"somersloopSlots": 4
+		}
+	],
+	"Recipe_Quickwire_C": [
+		{
+			"name": "Quickwire",
+			"unlockedBy": "[[Caterium Research|MAM Caterium Research]] - Quickwire OR\u003Cbr\u003E[[Tier 5]] - Petroleum Power",
+			"duration": 5,
+			"ingredients": [
+				{
+					"item": "Desc_GoldIngot_C",
+					"amount": 1
+				}
+			],
+			"products": [
+				{
+					"item": "Desc_HighSpeedWire_C",
+					"amount": 5
+				}
+			],
+			"powerUsage": 4,
+			"somersloopSlots": 1
+		}
+	],
+	"Recipe_Gunpowder_C": [
+		{
+			"name": "Black Powder",
+			"unlockedBy": "[[Sulfur Research|MAM Sulfur Research]] - Black Powder",
+			"duration": 4,
+			"ingredients": [
+				{
+					"item": "Desc_Coal_C",
+					"amount": 1
+				},
+				{
+					"item": "Desc_Sulfur_C",
+					"amount": 1
+				}
+			],
+			"products": [
+				{
+					"item": "Desc_Gunpowder_C",
+					"amount": 2
+				}
+			],
+			"powerUsage": 15,
+			"somersloopSlots": 2
+		}
+	],
+	"Recipe_SpikedRebar_C": [
+		{
+			"name": "Iron Rebar",
+			"unlockedBy": "[[Alien Megafauna Research|MAM Alien Megafauna Research]] - The Rebar Gun",
+			"duration": 4,
+			"ingredients": [
+				{
+					"item": "Desc_IronRod_C",
+					"amount": 1
+				}
+			],
+			"products": [
+				{
+					"item": "Desc_SpikedRebar_C",
+					"amount": 1
+				}
+			],
+			"powerUsage": 4,
+			"somersloopSlots": 1
+		}
+	],
+	"Recipe_AlienPowerFuel_C": [
+		{
+			"name": "Alien Power Matrix",
+			"unlockedBy": "[[Alien Technology Research|MAM Alien Technology Research]] - Alien Power Matrix",
+			"duration": 24,
+			"ingredients": [
+				{
+					"item": "Desc_SAMFluctuator_C",
+					"amount": 5
+				},
+				{
+					"item": "Desc_CrystalShard_C",
+					"amount": 3
+				},
+				{
+					"item": "Desc_QuantumOscillator_C",
+					"amount": 3
+				},
+				{
+					"item": "Desc_QuantumEnergy_C",
+					"amount": 24
+				}
+			],
+			"products": [
+				{
+					"item": "Desc_AlienPowerFuel_C",
+					"amount": 1
+				},
+				{
+					"item": "Desc_DarkEnergy_C",
+					"amount": 24
+				}
+			],
+			"powerUsage": 1000,
+			"somersloopSlots": 4
+		}
+	],
+	"Recipe_CartridgeSmart_C": [
+		{
+			"name": "Homing Rifle Ammo",
+			"unlockedBy": "[[Caterium Research|MAM Caterium Research]] - Bullet Guidance System",
+			"duration": 24,
+			"ingredients": [
+				{
+					"item": "Desc_CartridgeStandard_C",
+					"amount": 20
+				},
+				{
+					"item": "Desc_HighSpeedConnector_C",
+					"amount": 1
+				}
+			],
+			"products": [
+				{
+					"item": "Desc_CartridgeSmartProjectile_C",
+					"amount": 10
+				}
+			],
+			"powerUsage": 15,
+			"somersloopSlots": 2
+		}
+	],
+	"Recipe_Rebar_Stunshot_C": [
+		{
+			"name": "Stun Rebar",
+			"unlockedBy": "[[Caterium Research|MAM Caterium Research]] - Stun Rebar",
+			"duration": 6,
+			"ingredients": [
+				{
+					"item": "Desc_SpikedRebar_C",
+					"amount": 1
+				},
+				{
+					"item": "Desc_HighSpeedWire_C",
+					"amount": 5
+				}
+			],
+			"products": [
+				{
+					"item": "Desc_Rebar_Stunshot_C",
+					"amount": 1
+				}
+			],
+			"powerUsage": 15,
+			"somersloopSlots": 2
+		}
+	],
+	"Recipe_FilterGasMask_C": [
+		{
+			"name": "Gas Filter",
+			"unlockedBy": "[[Mycelia Research|MAM Mycelia Research]] - Gas Mask",
+			"duration": 8,
+			"ingredients": [
+				{
+					"item": "Desc_Fabric_C",
+					"amount": 2
+				},
+				{
+					"item": "Desc_Coal_C",
+					"amount": 4
+				},
+				{
+					"item": "Desc_IronPlate_C",
+					"amount": 2
+				}
+			],
+			"products": [
+				{
+					"item": "Desc_Filter_C",
+					"amount": 1
+				}
+			],
+			"powerUsage": 55,
+			"somersloopSlots": 4
+		}
+	],
+	"Recipe_Alternate_PolyesterFabric_C": [
+		{
+			"name": "Polyester Fabric",
+			"unlockedBy": "[[Mycelia Research|MAM Mycelia Research]] - Synthetic Polyester Fabric",
+			"duration": 2,
+			"ingredients": [
+				{
+					"item": "Desc_PolymerResin_C",
+					"amount": 1
+				},
+				{
+					"item": "Desc_Water_C",
+					"amount": 1
+				}
+			],
+			"products": [
+				{
+					"item": "Desc_Fabric_C",
+					"amount": 1
+				}
+			],
+			"powerUsage": 30,
+			"somersloopSlots": 2
+		}
+	],
+	"Recipe_SyntheticPowerShard_C": [
+		{
+			"name": "Synthetic Power Shard",
+			"unlockedBy": "[[Power Slugs Research|MAM Power Slugs Research]] - Synthetic Power Shards",
+			"duration": 12,
+			"ingredients": [
+				{
+					"item": "Desc_TimeCrystal_C",
+					"amount": 2
+				},
+				{
+					"item": "Desc_DarkMatter_C",
+					"amount": 2
+				},
+				{
+					"item": "Desc_QuartzCrystal_C",
+					"amount": 12
+				},
+				{
+					"item": "Desc_QuantumEnergy_C",
+					"amount": 12
+				}
+			],
+			"products": [
+				{
+					"item": "Desc_CrystalShard_C",
+					"amount": 1
+				},
+				{
+					"item": "Desc_DarkEnergy_C",
+					"amount": 12
+				}
+			],
+			"powerUsage": 1000,
+			"somersloopSlots": 4
+		}
+	],
+	"Recipe_NobeliskShockwave_C": [
+		{
+			"name": "Pulse Nobelisk",
+			"unlockedBy": "[[Quartz Research|MAM Quartz Research]] - Explosive Resonance Application",
+			"duration": 60,
+			"ingredients": [
+				{
+					"item": "Desc_NobeliskExplosive_C",
+					"amount": 5
+				},
+				{
+					"item": "Desc_CrystalOscillator_C",
+					"amount": 1
+				}
+			],
+			"products": [
+				{
+					"item": "Desc_NobeliskShockwave_C",
+					"amount": 5
+				}
+			],
+			"powerUsage": 15,
+			"somersloopSlots": 2
+		}
+	],
+	"Recipe_Rebar_Spreadshot_C": [
+		{
+			"name": "Shatter Rebar",
+			"unlockedBy": "[[Quartz Research|MAM Quartz Research]] - Shatter Rebar",
+			"duration": 12,
+			"ingredients": [
+				{
+					"item": "Desc_SpikedRebar_C",
+					"amount": 2
+				},
+				{
+					"item": "Desc_QuartzCrystal_C",
+					"amount": 3
+				}
+			],
+			"products": [
+				{
+					"item": "Desc_Rebar_Spreadshot_C",
+					"amount": 1
+				}
+			],
+			"powerUsage": 15,
+			"somersloopSlots": 2
+		}
+	],
+	"Recipe_CartridgeChaos_Packaged_C": [
+		{
+			"name": "Turbo Rifle Ammo",
+			"unlockedBy": "[[Sulfur Research|MAM Sulfur Research]] - Turbo Rifle Ammo",
+			"duration": 12,
+			"ingredients": [
+				{
+					"item": "Desc_CartridgeStandard_C",
+					"amount": 25
+				},
+				{
+					"item": "Desc_AluminumCasing_C",
+					"amount": 3
+				},
+				{
+					"item": "Desc_TurboFuel_C",
+					"amount": 3
+				}
+			],
+			"products": [
+				{
+					"item": "Desc_CartridgeChaos_C",
+					"amount": 50
+				}
+			],
+			"powerUsage": 55,
+			"somersloopSlots": 4
+		}
+	],
+	"Recipe_CartridgeChaos_C": [
+		{
+			"name": "Turbo Rifle Ammo",
+			"unlockedBy": "[[Sulfur Research|MAM Sulfur Research]] - Turbo Rifle Ammo",
+			"duration": 12,
+			"ingredients": [
+				{
+					"item": "Desc_CartridgeStandard_C",
+					"amount": 25
+				},
+				{
+					"item": "Desc_AluminumCasing_C",
+					"amount": 3
+				},
+				{
+					"item": "Desc_LiquidTurboFuel_C",
+					"amount": 3
+				}
+			],
+			"products": [
+				{
+					"item": "Desc_CartridgeChaos_C",
+					"amount": 50
+				}
+			],
+			"powerUsage": 75,
+			"somersloopSlots": 4
+		}
+	],
+	"Recipe_NobeliskNuke_C": [
+		{
+			"name": "Nuke Nobelisk",
+			"unlockedBy": "[[Sulfur Research|MAM Sulfur Research]] - Nuclear Deterrent Development",
+			"duration": 120,
+			"ingredients": [
+				{
+					"item": "Desc_NobeliskExplosive_C",
+					"amount": 5
+				},
+				{
+					"item": "Desc_UraniumCell_C",
+					"amount": 20
+				},
+				{
+					"item": "Desc_GunpowderMK2_C",
+					"amount": 10
+				},
+				{
+					"item": "Desc_CircuitBoardHighSpeed_C",
+					"amount": 6
+				}
+			],
+			"products": [
+				{
+					"item": "Desc_NobeliskNuke_C",
+					"amount": 1
+				}
+			],
+			"powerUsage": 55,
+			"somersloopSlots": 4
+		}
+	],
+	"Recipe_Cartridge_C": [
+		{
+			"name": "Rifle Ammo",
+			"unlockedBy": "[[Sulfur Research|MAM Sulfur Research]] - The Rifle",
+			"duration": 12,
+			"ingredients": [
+				{
+					"item": "Desc_CopperSheet_C",
+					"amount": 3
+				},
+				{
+					"item": "Desc_GunpowderMK2_C",
+					"amount": 2
+				}
+			],
+			"products": [
+				{
+					"item": "Desc_CartridgeStandard_C",
+					"amount": 15
+				}
+			],
+			"powerUsage": 15,
+			"somersloopSlots": 2
+		}
+	],
+	"Recipe_Rebar_Explosive_C": [
+		{
+			"name": "Explosive Rebar",
+			"unlockedBy": "[[Sulfur Research|MAM Sulfur Research]] - Explosive Rebar",
+			"duration": 12,
+			"ingredients": [
+				{
+					"item": "Desc_SpikedRebar_C",
+					"amount": 2
+				},
+				{
+					"item": "Desc_GunpowderMK2_C",
+					"amount": 2
+				},
+				{
+					"item": "Desc_SteelPipe_C",
+					"amount": 2
+				}
+			],
+			"products": [
+				{
+					"item": "Desc_Rebar_Explosive_C",
+					"amount": 1
+				}
+			],
+			"powerUsage": 55,
+			"somersloopSlots": 4
+		}
+	],
+	"Recipe_NobeliskCluster_C": [
+		{
+			"name": "Cluster Nobelisk",
+			"unlockedBy": "[[Sulfur Research|MAM Sulfur Research]] - Cluster Nobelisk",
+			"duration": 24,
+			"ingredients": [
+				{
+					"item": "Desc_NobeliskExplosive_C",
+					"amount": 3
+				},
+				{
+					"item": "Desc_GunpowderMK2_C",
+					"amount": 4
+				}
+			],
+			"products": [
+				{
+					"item": "Desc_NobeliskCluster_C",
+					"amount": 1
+				}
+			],
+			"powerUsage": 15,
+			"somersloopSlots": 2
+		}
+	],
+	"Recipe_Nobelisk_C": [
+		{
+			"name": "Nobelisk",
+			"unlockedBy": "[[Sulfur Research|MAM Sulfur Research]] - The Nobelisk Detonator",
+			"duration": 6,
+			"ingredients": [
+				{
+					"item": "Desc_Gunpowder_C",
+					"amount": 2
+				},
+				{
+					"item": "Desc_SteelPipe_C",
+					"amount": 2
+				}
+			],
+			"products": [
+				{
+					"item": "Desc_NobeliskExplosive_C",
+					"amount": 1
+				}
+			],
+			"powerUsage": 15,
+			"somersloopSlots": 2
+		}
+	],
+	"Recipe_GunpowderMK2_C": [
+		{
+			"name": "Smokeless Powder",
+			"unlockedBy": "[[Sulfur Research|MAM Sulfur Research]] - Smokeless Powder",
+			"duration": 6,
+			"ingredients": [
+				{
+					"item": "Desc_Gunpowder_C",
+					"amount": 2
+				},
+				{
+					"item": "Desc_HeavyOilResidue_C",
+					"amount": 1
+				}
+			],
+			"products": [
+				{
+					"item": "Desc_GunpowderMK2_C",
+					"amount": 2
+				}
+			],
+			"powerUsage": 30,
+			"somersloopSlots": 2
+		}
+	],
+	"Recipe_IronPlateReinforced_C": [
+		{
+			"name": "Reinforced Iron Plate",
+			"unlockedBy": "[[Tier 0]] - HUB Upgrade 3",
+			"duration": 12,
+			"ingredients": [
+				{
+					"item": "Desc_IronPlate_C",
+					"amount": 6
+				},
+				{
+					"item": "Desc_IronScrew_C",
+					"amount": 12
+				}
+			],
+			"products": [
+				{
+					"item": "Desc_IronPlateReinforced_C",
+					"amount": 1
+				}
+			],
+			"powerUsage": 15,
+			"somersloopSlots": 2
+		}
+	],
+	"Recipe_Concrete_C": [
+		{
+			"name": "Concrete",
+			"unlockedBy": "[[Tier 0]] - HUB Upgrade 3",
+			"duration": 4,
+			"ingredients": [
+				{
+					"item": "Desc_Stone_C",
+					"amount": 3
+				}
+			],
+			"products": [
+				{
+					"item": "Desc_Cement_C",
+					"amount": 1
+				}
+			],
+			"powerUsage": 4,
+			"somersloopSlots": 1
+		}
+	],
+	"Recipe_Screw_C": [
+		{
+			"name": "Screws",
+			"unlockedBy": "[[Tier 0]] - HUB Upgrade 3",
+			"duration": 6,
+			"ingredients": [
+				{
+					"item": "Desc_IronRod_C",
+					"amount": 1
+				}
+			],
+			"products": [
+				{
+					"item": "Desc_IronScrew_C",
+					"amount": 4
+				}
+			],
+			"powerUsage": 4,
+			"somersloopSlots": 1
+		}
+	],
+	"Recipe_Cable_C": [
+		{
+			"name": "Cable",
+			"unlockedBy": "[[Tier 0]] - HUB Upgrade 2",
+			"duration": 2,
+			"ingredients": [
+				{
+					"item": "Desc_Wire_C",
+					"amount": 2
+				}
+			],
+			"products": [
+				{
+					"item": "Desc_Cable_C",
+					"amount": 1
+				}
+			],
+			"powerUsage": 4,
+			"somersloopSlots": 1
+		}
+	],
+	"Recipe_Wire_C": [
+		{
+			"name": "Wire",
+			"unlockedBy": "[[Tier 0]] - HUB Upgrade 2",
+			"duration": 4,
+			"ingredients": [
+				{
+					"item": "Desc_CopperIngot_C",
+					"amount": 1
+				}
+			],
+			"products": [
+				{
+					"item": "Desc_Wire_C",
+					"amount": 2
+				}
+			],
+			"powerUsage": 4,
+			"somersloopSlots": 1
+		}
+	],
+	"Recipe_IngotCopper_C": [
+		{
+			"name": "Copper Ingot",
+			"unlockedBy": "[[Tier 0]] - HUB Upgrade 2",
+			"duration": 2,
+			"ingredients": [
+				{
+					"item": "Desc_OreCopper_C",
+					"amount": 1
+				}
+			],
+			"products": [
+				{
+					"item": "Desc_CopperIngot_C",
+					"amount": 1
+				}
+			],
+			"powerUsage": 4,
+			"somersloopSlots": 1
+		}
+	],
+	"TempRecipe_FicsoniumBurn_C": [
+		{
+			"name": "Ficsonium Fuel Rod (burning)",
+			"unlockedBy": "[[Tier 9]] - Peak Efficiency",
+			"duration": 60,
+			"ingredients": [
+				{
+					"item": "Desc_FicsoniumFuelRod_C",
+					"amount": 1
+				},
+				{
+					"item": "Desc_Water_C",
+					"amount": 240
+				}
+			],
+			"products": [],
+			"powerUsage": -2500,
+			"somersloopSlots": 0
+		}
+	],
+	"TempRecipe_FuelBurn_C": [
+		{
+			"name": "Fuel (burning)",
+			"unlockedBy": "[[Tier 5]] - Petroleum Power",
+			"duration": 3,
+			"ingredients": [
+				{
+					"item": "Desc_Fuel_C",
+					"amount": 1
+				}
+			],
+			"products": [],
+			"powerUsage": -250,
+			"somersloopSlots": 0
+		}
+	],
+	"TempRecipe_TurbofuelBurn_C": [
+		{
+			"name": "Turbofuel (burning)",
+			"unlockedBy": "[[Sulfur Research|MAM Sulfur Research]] - Turbofuel",
+			"duration": 8,
+			"ingredients": [
+				{
+					"item": "Desc_TurboFuel_C",
+					"amount": 1
+				}
+			],
+			"products": [],
+			"powerUsage": -250,
+			"somersloopSlots": 0
+		}
+	],
+	"TempRecipe_RocketfuelBurn_C": [
+		{
+			"name": "Rocket Fuel (burning)",
+			"unlockedBy": "[[Sulfur Research|MAM Sulfur Research]] - Rocket Fuel",
+			"duration": 14.4,
+			"ingredients": [
+				{
+					"item": "Desc_RocketFuel_C",
+					"amount": 1
+				}
+			],
+			"products": [],
+			"powerUsage": -250,
+			"somersloopSlots": 0
+		}
+	],
+	"TempRecipe_IonizedfuelBurn_C": [
+		{
+			"name": "Ionized Fuel (burning)",
+			"unlockedBy": "[[Sulfur Research|MAM Sulfur Research]] - Ionized Fuel",
+			"duration": 20,
+			"ingredients": [
+				{
+					"item": "Desc_IonizedFuel_C",
+					"amount": 1
+				}
+			],
+			"products": [],
+			"powerUsage": -250,
+			"somersloopSlots": 0
+		}
+	],
+	"TempRecipe_CoalBurn_C": [
+		{
+			"name": "Coal (burning)",
+			"unlockedBy": "[[Tier 3]] - Coal Power",
+			"duration": 4,
+			"ingredients": [
+				{
+					"item": "Desc_Coal_C",
+					"amount": 1
+				},
+				{
+					"item": "Desc_Water_C",
+					"amount": 3
+				}
+			],
+			"products": [],
+			"powerUsage": -75,
+			"somersloopSlots": 0
+		}
+	],
+	"TempRecipe_CokeBurn_C": [
+		{
+			"name": "Petrolium Coke (burning)",
+			"unlockedBy": "[[Tier 5]] - Oil Processing",
+			"duration": 2.4,
+			"ingredients": [
+				{
+					"item": "Desc_PetroleumCoke_C",
+					"amount": 1
+				},
+				{
+					"item": "Desc_Water_C",
+					"amount": 1.8
+				}
+			],
+			"products": [],
+			"powerUsage": -75,
+			"somersloopSlots": 0
+		}
+	],
+	"TempRecipe_CompactedCoalBurn_C": [
+		{
+			"name": "Compacted Coal (burning)",
+			"unlockedBy": "[[Sulfur Research|MAM Sulfur Research]] - Compacted Coal",
+			"duration": 8.4,
+			"ingredients": [
+				{
+					"item": "Desc_CompactedCoal_C",
+					"amount": 1
+				},
+				{
+					"item": "Desc_Water_C",
+					"amount": 6.3
+				}
+			],
+			"products": [],
+			"powerUsage": -75,
+			"somersloopSlots": 0
+		}
+	]
+
+}

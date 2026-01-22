@@ -1,0 +1,1550 @@
+{
+	"Desc_AluminumIngot_C": [
+		{
+			"name": "Aluminum Ingot",
+			"unlockedBy": "[[Tier 7]] - Bauxite Refinement",
+			"sinkPoints": 131,
+			"form": "solid",
+			"world": 0
+		}
+	],
+	"Desc_HazmatFilter_C": [
+		{
+			"name": "Iodine-Infused Filter",
+			"unlockedBy": "[[Tier 7]] - Hazmat Suit",
+			"sinkPoints": 2274,
+			"form": "solid",
+			"world": 0
+		}
+	],
+	"Desc_IronPlate_C": [
+		{
+			"name": "Iron Plate",
+			"unlockedBy": "Onboarding",
+			"sinkPoints": 6,
+			"form": "solid",
+			"world": 0
+		}
+	],
+	"Desc_IronRod_C": [
+		{
+			"name": "Iron Rod",
+			"unlockedBy": "Onboarding",
+			"sinkPoints": 4,
+			"form": "solid",
+			"world": 0
+		}
+	],
+	"Desc_IronIngot_C": [
+		{
+			"name": "Iron Ingot",
+			"unlockedBy": "Onboarding",
+			"sinkPoints": 2,
+			"form": "solid",
+			"world": 0
+		}
+	],
+	"Desc_Cable_C": [
+		{
+			"name": "Cable",
+			"unlockedBy": "[[Tier 0]] - HUB Upgrade 2",
+			"sinkPoints": 24,
+			"form": "solid",
+			"world": 0
+		}
+	],
+	"Desc_IronPlateReinforced_C": [
+		{
+			"name": "Reinforced Iron Plate",
+			"unlockedBy": "[[Tier 0]] - HUB Upgrade 3",
+			"sinkPoints": 120,
+			"form": "solid",
+			"world": 0
+		}
+	],
+	"Desc_Wire_C": [
+		{
+			"name": "Wire",
+			"unlockedBy": "[[Tier 0]] - HUB Upgrade 2",
+			"sinkPoints": 6,
+			"form": "solid",
+			"world": 0
+		}
+	],
+	"Desc_Cement_C": [
+		{
+			"name": "Concrete",
+			"unlockedBy": "[[Tier 0]] - HUB Upgrade 3",
+			"sinkPoints": 12,
+			"form": "solid",
+			"world": 0
+		}
+	],
+	"Desc_Rotor_C": [
+		{
+			"name": "Rotor",
+			"unlockedBy": "[[Tier 2]] - Part Assembly",
+			"sinkPoints": 140,
+			"form": "solid",
+			"world": 0
+		}
+	],
+	"Desc_CompactedCoal_C": [
+		{
+			"name": "Compacted Coal",
+			"unlockedBy": "[[Sulfur Research|MAM Sulfur Research]] - Compacted Coal",
+			"sinkPoints": 28,
+			"form": "solid",
+			"world": 0
+		}
+	],
+	"Desc_LiquidFuel_C": [
+		{
+			"name": "Fuel",
+			"unlockedBy": "[[Tier 5]] - Oil Processing",
+			"sinkPoints": 0,
+			"form": "liquid",
+			"world": 0
+		}
+	],
+	"Desc_RocketFuel_C": [
+		{
+			"name": "Rocket Fuel",
+			"unlockedBy": "[[Sulfur Research|MAM Sulfur Research]] - Rocket Fuel",
+			"sinkPoints": 0,
+			"form": "gas",
+			"world": 0
+		}
+	],
+	"Desc_CopperSheet_C": [
+		{
+			"name": "Copper Sheet",
+			"unlockedBy": "[[Tier 2]] - Part Assembly",
+			"sinkPoints": 24,
+			"form": "solid",
+			"world": 0
+		}
+	],
+	"Desc_ModularFrame_C": [
+		{
+			"name": "Modular Frame",
+			"unlockedBy": "[[Tier 2]] - Part Assembly",
+			"sinkPoints": 408,
+			"form": "solid",
+			"world": 0
+		}
+	],
+	"Desc_IronScrew_C": [
+		{
+			"name": "Screws",
+			"unlockedBy": "[[Tier 0]] - HUB Upgrade 3",
+			"sinkPoints": 2,
+			"form": "solid",
+			"world": 0
+		}
+	],
+	"Desc_NitricAcid_C": [
+		{
+			"name": "Nitric Acid",
+			"unlockedBy": "[[Tier 8]] - Particle Enrichment",
+			"sinkPoints": 0,
+			"form": "liquid",
+			"world": 0
+		}
+	],
+	"Desc_LiquidTurboFuel_C": [
+		{
+			"name": "Turbofuel",
+			"unlockedBy": "[[Sulfur Research|MAM Sulfur Research]] - Turbofuel",
+			"sinkPoints": 0,
+			"form": "liquid",
+			"world": 0
+		}
+	],
+	"Desc_GasTank_C": [
+		{
+			"name": "Empty Fluid Tank",
+			"unlockedBy": "[[Tier 8]] - Advanced Aluminum Production",
+			"sinkPoints": 170,
+			"form": "solid",
+			"world": 0
+		}
+	],
+	"Desc_PackagedRocketFuel_C": [
+		{
+			"name": "Packaged Rocket Fuel",
+			"unlockedBy": "[[Sulfur Research|MAM Sulfur Research]] - Rocket Fuel",
+			"sinkPoints": 1028,
+			"form": "solid",
+			"world": 0
+		}
+	],
+	"Desc_CrystalOscillator_C": [
+		{
+			"name": "Crystal Oscillator",
+			"unlockedBy": "[[Quartz Research|MAM Quartz Research]] - Crystal Oscillator",
+			"sinkPoints": 3072,
+			"form": "solid",
+			"world": 0
+		}
+	],
+	"Desc_Motor_C": [
+		{
+			"name": "Motor",
+			"unlockedBy": "[[Tier 4]] - Advanced Steel Production",
+			"sinkPoints": 1520,
+			"form": "solid",
+			"world": 0
+		}
+	],
+	"Desc_TurboFuel_C": [
+		{
+			"name": "Packaged Turbofuel",
+			"unlockedBy": "[[Sulfur Research|MAM Sulfur Research]] - Turbofuel",
+			"sinkPoints": 570,
+			"form": "solid",
+			"world": 0
+		}
+	],
+	"Desc_DarkMatter_C": [
+		{
+			"name": "Dark Matter Crystal",
+			"unlockedBy": "[[Tier 9]] - Quantum Encoding",
+			"sinkPoints": 1780,
+			"form": "solid",
+			"world": 0
+		}
+	],
+	"Desc_IonizedFuel_C": [
+		{
+			"name": "Ionized Fuel",
+			"unlockedBy": "[[Sulfur Research|MAM Sulfur Research]] - Ionized Fuel",
+			"sinkPoints": 0,
+			"form": "gas",
+			"world": 0
+		}
+	],
+	"Desc_ComputerSuper_C": [
+		{
+			"name": "Supercomputer",
+			"unlockedBy": "[[Tier 7]] - Control System Development",
+			"sinkPoints": 97352,
+			"form": "solid",
+			"world": 0
+		}
+	],
+	"Desc_CoolingSystem_C": [
+		{
+			"name": "Cooling System",
+			"unlockedBy": "[[Tier 8]] - Advanced Aluminum Production",
+			"sinkPoints": 12006,
+			"form": "solid",
+			"world": 0
+		}
+	],
+	"Desc_FicsiteMesh_C": [
+		{
+			"name": "Ficsite Trigon",
+			"unlockedBy": "[[Tier 9]] - Matter Conversion",
+			"sinkPoints": 1291,
+			"form": "solid",
+			"world": 0
+		}
+	],
+	"Desc_MotorLightweight_C": [
+		{
+			"name": "Turbo Motor",
+			"unlockedBy": "[[Tier 8]] - Leading-Edge Production",
+			"sinkPoints": 240496,
+			"form": "solid",
+			"world": 0
+		}
+	],
+	"Desc_TimeCrystal_C": [
+		{
+			"name": "Time Crystal",
+			"unlockedBy": "[[Tier 9]] - Matter Conversion",
+			"sinkPoints": 960,
+			"form": "solid",
+			"world": 0
+		}
+	],
+	"Desc_DarkEnergy_C": [
+		{
+			"name": "Dark Matter Residue",
+			"unlockedBy": "[[Tier 9]] - Peak Efficiency",
+			"sinkPoints": 0,
+			"form": "gas",
+			"world": 0
+		}
+	],
+	"Desc_SAMIngot_C": [
+		{
+			"name": "Reanimated SAM",
+			"unlockedBy": "[[Alien Technology Research|MAM Alien Technology Research]] - SAM Reanimation",
+			"sinkPoints": 160,
+			"form": "solid",
+			"world": 0
+		}
+	],
+	"Desc_QuantumEnergy_C": [
+		{
+			"name": "Excited Photonic Matter",
+			"unlockedBy": "[[Tier 9]] - Quantum Encoding",
+			"sinkPoints": 0,
+			"form": "gas",
+			"world": 0
+		}
+	],
+	"Desc_Diamond_C": [
+		{
+			"name": "Diamonds",
+			"unlockedBy": "[[Tier 9]] - Matter Conversion",
+			"sinkPoints": 240,
+			"form": "solid",
+			"world": 0
+		}
+	],
+	"Desc_AluminumPlate_C": [
+		{
+			"name": "Alclad Aluminum Sheet",
+			"unlockedBy": "[[Tier 7]] - Bauxite Refinement",
+			"sinkPoints": 266,
+			"form": "solid",
+			"world": 0
+		}
+	],
+	"Desc_QuantumOscillator_C": [
+		{
+			"name": "Superposition Oscillator",
+			"unlockedBy": "[[Tier 9]] - Quantum Encoding",
+			"sinkPoints": 37292,
+			"form": "solid",
+			"world": 0
+		}
+	],
+	"Desc_TemporalProcessor_C": [
+		{
+			"name": "Neural-Quantum Processor",
+			"unlockedBy": "[[Tier 9]] - Quantum Encoding",
+			"sinkPoints": 248034,
+			"form": "solid",
+			"world": 0
+		}
+	],
+	"Desc_SpaceElevatorPart_12_C": [
+		{
+			"name": "AI Expansion Server",
+			"unlockedBy": "[[Tier 9]] - Quantum Encoding",
+			"sinkPoints": 597652,
+			"form": "solid",
+			"world": 0
+		}
+	],
+	"Desc_SpaceElevatorPart_6_C": [
+		{
+			"name": "Magnetic Field Generator",
+			"unlockedBy": "[[Tier 8]] - Nuclear Power",
+			"sinkPoints": 11000,
+			"form": "solid",
+			"world": 0
+		}
+	],
+	"Desc_PackagedIonizedFuel_C": [
+		{
+			"name": "Packaged Ionized Fuel",
+			"unlockedBy": "[[Sulfur Research|MAM Sulfur Research]] - Ionized Fuel",
+			"sinkPoints": 5246,
+			"form": "solid",
+			"world": 0
+		}
+	],
+	"Desc_SAMFluctuator_C": [
+		{
+			"name": "SAM Fluctuator",
+			"unlockedBy": "[[Alien Technology Research|MAM Alien Technology Research]] - SAM Fluctuator",
+			"sinkPoints": 1968,
+			"form": "solid",
+			"world": 0
+		}
+	],
+	"Desc_SteelPipe_C": [
+		{
+			"name": "Steel Pipe",
+			"unlockedBy": "[[Tier 3]] - Basic Steel Production",
+			"sinkPoints": 24,
+			"form": "solid",
+			"world": 0
+		}
+	],
+	"Desc_ModularFrameFused_C": [
+		{
+			"name": "Fused Modular Frame",
+			"unlockedBy": "[[Tier 8]] - Advanced Aluminum Production",
+			"sinkPoints": 62840,
+			"form": "solid",
+			"world": 0
+		}
+	],
+	"Desc_ModularFrameLightweight_C": [
+		{
+			"name": "Radio Control Unit",
+			"unlockedBy": "[[Tier 7]] - Control System Development",
+			"sinkPoints": 32352,
+			"form": "solid",
+			"world": 0
+		}
+	],
+	"Desc_FicsiteIngot_C": [
+		{
+			"name": "Ficsite Ingot",
+			"unlockedBy": "[[Tier 9]] - Matter Conversion",
+			"sinkPoints": 1936,
+			"form": "solid",
+			"world": 0
+		}
+	],
+	"Desc_SpaceElevatorPart_10_C": [
+		{
+			"name": "Biochemical Sculptor",
+			"unlockedBy": "[[Tier 9]] - Matter Conversion",
+			"sinkPoints": 301778,
+			"form": "solid",
+			"world": 0
+		}
+	],
+	"Desc_SpaceElevatorPart_7_C": [
+		{
+			"name": "Assembly Director System",
+			"unlockedBy": "[[Tier 7]] - Control System Development",
+			"sinkPoints": 500176,
+			"form": "solid",
+			"world": 0
+		}
+	],
+	"Desc_GoldIngot_C": [
+		{
+			"name": "Caterium Ingot",
+			"unlockedBy": "[[Caterium Research|MAM Caterium Research]] - Caterium Ingots",
+			"sinkPoints": 42,
+			"form": "solid",
+			"world": 0
+		}
+	],
+	"Desc_FluidCanister_C": [
+		{
+			"name": "Empty Canister",
+			"unlockedBy": "[[Tier 5]] - Fluid Packaging",
+			"sinkPoints": 60,
+			"form": "solid",
+			"world": 0
+		}
+	],
+	"Desc_Fuel_C": [
+		{
+			"name": "Packaged Fuel",
+			"unlockedBy": "[[Tier 5]] - Fluid Packaging",
+			"sinkPoints": 270,
+			"form": "solid",
+			"world": 0
+		}
+	],
+	"Desc_CircuitBoard_C": [
+		{
+			"name": "Circuit Board",
+			"unlockedBy": "[[Tier 5]] - Oil Processing",
+			"sinkPoints": 696,
+			"form": "solid",
+			"world": 0
+		}
+	],
+	"Desc_Plastic_C": [
+		{
+			"name": "Plastic",
+			"unlockedBy": "[[Tier 5]] - Oil Processing",
+			"sinkPoints": 75,
+			"form": "solid",
+			"world": 0
+		}
+	],
+	"Desc_SteelPlateReinforced_C": [
+		{
+			"name": "Encased Industrial Beam",
+			"unlockedBy": "[[Tier 4]] - Advanced Steel Production",
+			"sinkPoints": 528,
+			"form": "solid",
+			"world": 0
+		}
+	],
+	"Desc_Rubber_C": [
+		{
+			"name": "Rubber",
+			"unlockedBy": "[[Tier 5]] - Oil Processing",
+			"sinkPoints": 60,
+			"form": "solid",
+			"world": 0
+		}
+	],
+	"Desc_SteelPlate_C": [
+		{
+			"name": "Steel Beam",
+			"unlockedBy": "[[Tier 3]] - Basic Steel Production",
+			"sinkPoints": 64,
+			"form": "solid",
+			"world": 0
+		}
+	],
+	"Desc_PolymerResin_C": [
+		{
+			"name": "Polymer Resin",
+			"unlockedBy": "[[Tier 5]] - Oil Processing",
+			"sinkPoints": 12,
+			"form": "solid",
+			"world": 0
+		}
+	],
+	"Desc_HeavyOilResidue_C": [
+		{
+			"name": "Heavy Oil Residue",
+			"unlockedBy": "[[Tier 5]] - Oil Processing",
+			"sinkPoints": 0,
+			"form": "liquid",
+			"world": 0
+		}
+	],
+	"Desc_PetroleumCoke_C": [
+		{
+			"name": "Petroleum Coke",
+			"unlockedBy": "[[Tier 5]] - Oil Processing",
+			"sinkPoints": 20,
+			"form": "solid",
+			"world": 0
+		}
+	],
+	"Desc_QuartzCrystal_C": [
+		{
+			"name": "Quartz Crystal",
+			"unlockedBy": "[[Quartz Research|MAM Quartz Research]] - Quartz Crystals",
+			"sinkPoints": 50,
+			"form": "solid",
+			"world": 0
+		}
+	],
+	"Desc_SteelIngot_C": [
+		{
+			"name": "Steel Ingot",
+			"unlockedBy": "[[Tier 3]] - Basic Steel Production",
+			"sinkPoints": 8,
+			"form": "solid",
+			"world": 0
+		}
+	],
+	"Desc_SpaceElevatorPart_2_C": [
+		{
+			"name": "Versatile Framework",
+			"unlockedBy": "[[Tier 3]] - Basic Steel Production",
+			"sinkPoints": 1176,
+			"form": "solid",
+			"world": 0
+		}
+	],
+	"Desc_PackagedOil_C": [
+		{
+			"name": "Packaged Oil",
+			"unlockedBy": "[[Tier 5]] - Fluid Packaging",
+			"sinkPoints": 180,
+			"form": "solid",
+			"world": 0
+		}
+	],
+	"Desc_PackagedOilResidue_C": [
+		{
+			"name": "Packaged Heavy Oil Residue",
+			"unlockedBy": "[[Tier 5]] - Fluid Packaging",
+			"sinkPoints": 180,
+			"form": "solid",
+			"world": 0
+		}
+	],
+	"Desc_PackagedWater_C": [
+		{
+			"name": "Packaged Water",
+			"unlockedBy": "[[Tier 5]] - Fluid Packaging",
+			"sinkPoints": 130,
+			"form": "solid",
+			"world": 0
+		}
+	],
+	"Desc_CopperIngot_C": [
+		{
+			"name": "Copper Ingot",
+			"unlockedBy": "[[Tier 0]] - HUB Upgrade 2",
+			"sinkPoints": 6,
+			"form": "solid",
+			"world": 0
+		}
+	],
+	"Desc_AluminumScrap_C": [
+		{
+			"name": "Aluminum Scrap",
+			"unlockedBy": "[[Tier 7]] - Bauxite Refinement",
+			"sinkPoints": 27,
+			"form": "solid",
+			"world": 0
+		}
+	],
+	"Desc_AluminumCasing_C": [
+		{
+			"name": "Aluminum Casing",
+			"unlockedBy": "[[Tier 7]] - Bauxite Refinement",
+			"sinkPoints": 393,
+			"form": "solid",
+			"world": 0
+		}
+	],
+	"Desc_AluminaSolution_C": [
+		{
+			"name": "Alumina Solution",
+			"unlockedBy": "[[Tier 7]] - Bauxite Refinement",
+			"sinkPoints": 0,
+			"form": "liquid",
+			"world": 0
+		}
+	],
+	"Desc_Silica_C": [
+		{
+			"name": "Silica",
+			"unlockedBy": "[[Quartz Research|MAM Quartz Research]] - Silica",
+			"sinkPoints": 20,
+			"form": "solid",
+			"world": 0
+		}
+	],
+	"Desc_Computer_C": [
+		{
+			"name": "Computer",
+			"unlockedBy": "[[Tier 6]] - Industrial Manufacturing",
+			"sinkPoints": 8352,
+			"form": "solid",
+			"world": 0
+		}
+	],
+	"Desc_ModularFrameHeavy_C": [
+		{
+			"name": "Heavy Modular Frame",
+			"unlockedBy": "[[Tier 6]] - Industrial Manufacturing",
+			"sinkPoints": 10800,
+			"form": "solid",
+			"world": 0
+		}
+	],
+	"Desc_SpaceElevatorPart_1_C": [
+		{
+			"name": "Smart Plating",
+			"unlockedBy": "[[Tier 2]] - Part Assembly",
+			"sinkPoints": 520,
+			"form": "solid",
+			"world": 0
+		}
+	],
+	"Desc_HighSpeedConnector_C": [
+		{
+			"name": "High-Speed Connector",
+			"unlockedBy": "[[Caterium Research|MAM Caterium Research]] - High-Speed Connector",
+			"sinkPoints": 3776,
+			"form": "solid",
+			"world": 0
+		}
+	],
+	"Desc_SpaceElevatorPart_3_C": [
+		{
+			"name": "Automated Wiring",
+			"unlockedBy": "[[Tier 4]] - Advanced Steel Production",
+			"sinkPoints": 1440,
+			"form": "solid",
+			"world": 0
+		}
+	],
+	"Desc_Stator_C": [
+		{
+			"name": "Stator",
+			"unlockedBy": "[[Tier 4]] - Advanced Steel Production",
+			"sinkPoints": 240,
+			"form": "solid",
+			"world": 0
+		}
+	],
+	"Desc_CircuitBoardHighSpeed_C": [
+		{
+			"name": "AI Limiter",
+			"unlockedBy": "[[Caterium Research|MAM Caterium Research]] - AI Limiter",
+			"sinkPoints": 920,
+			"form": "solid",
+			"world": 0
+		}
+	],
+	"Desc_HighSpeedWire_C": [
+		{
+			"name": "Quickwire",
+			"unlockedBy": "[[Caterium Research|MAM Caterium Research]] - Quickwire",
+			"sinkPoints": 17,
+			"form": "solid",
+			"world": 0
+		}
+	],
+	"Desc_SpaceElevatorPart_4_C": [
+		{
+			"name": "Modular Engine",
+			"unlockedBy": "[[Tier 6]] - Industrial Manufacturing",
+			"sinkPoints": 9960,
+			"form": "solid",
+			"world": 0
+		}
+	],
+	"Desc_SpaceElevatorPart_5_C": [
+		{
+			"name": "Adaptive Control Unit",
+			"unlockedBy": "[[Tier 6]] - Industrial Manufacturing",
+			"sinkPoints": 76368,
+			"form": "solid",
+			"world": 0
+		}
+	],
+	"Desc_PressureConversionCube_C": [
+		{
+			"name": "Pressure Conversion Cube",
+			"unlockedBy": "[[Tier 8]] - Particle Enrichment",
+			"sinkPoints": 255088,
+			"form": "solid",
+			"world": 0
+		}
+	],
+	"Desc_PlutoniumCell_C": [
+		{
+			"name": "Encased Plutonium Cell",
+			"unlockedBy": "[[Tier 8]] - Particle Enrichment",
+			"sinkPoints": 0,
+			"form": "solid",
+			"world": 0
+		}
+	],
+	"Desc_PlutoniumPellet_C": [
+		{
+			"name": "Plutonium Pellet",
+			"unlockedBy": "[[Tier 8]] - Particle Enrichment",
+			"sinkPoints": 0,
+			"form": "solid",
+			"world": 0
+		}
+	],
+	"Desc_NonFissibleUranium_C": [
+		{
+			"name": "Non-Fissile Uranium",
+			"unlockedBy": "[[Tier 8]] - Particle Enrichment",
+			"sinkPoints": 0,
+			"form": "solid",
+			"world": 0
+		}
+	],
+	"Desc_NuclearWaste_C": [
+		{
+			"name": "Uranium Waste",
+			"unlockedBy": "",
+			"sinkPoints": 0,
+			"form": "solid",
+			"world": 0
+		}
+	],
+	"Desc_SulfuricAcid_C": [
+		{
+			"name": "Sulfuric Acid",
+			"unlockedBy": "[[Tier 7]] - Control System Development",
+			"sinkPoints": 0,
+			"form": "liquid",
+			"world": 0
+		}
+	],
+	"Desc_CopperDust_C": [
+		{
+			"name": "Copper Powder",
+			"unlockedBy": "[[Tier 8]] - Particle Enrichment",
+			"sinkPoints": 72,
+			"form": "solid",
+			"world": 0
+		}
+	],
+	"Desc_AluminumPlateReinforced_C": [
+		{
+			"name": "Heat Sink",
+			"unlockedBy": "[[Tier 8]] - Advanced Aluminum Production",
+			"sinkPoints": 2804,
+			"form": "solid",
+			"world": 0
+		}
+	],
+	"Desc_ElectromagneticControlRod_C": [
+		{
+			"name": "Electromagnetic Control Rod",
+			"unlockedBy": "[[Tier 8]] - Nuclear Power",
+			"sinkPoints": 2560,
+			"form": "solid",
+			"world": 0
+		}
+	],
+	"Desc_PlutoniumWaste_C": [
+		{
+			"name": "Plutonium Waste",
+			"unlockedBy": "",
+			"sinkPoints": 0,
+			"form": "solid",
+			"world": 0
+		}
+	],
+	"Desc_SpaceElevatorPart_9_C": [
+		{
+			"name": "Nuclear Pasta",
+			"unlockedBy": "[[Tier 8]] - Particle Enrichment",
+			"sinkPoints": 538976,
+			"form": "solid",
+			"world": 0
+		}
+	],
+	"Desc_UraniumCell_C": [
+		{
+			"name": "Encased Uranium Cell",
+			"unlockedBy": "[[Tier 8]] - Nuclear Power",
+			"sinkPoints": 147,
+			"form": "solid",
+			"world": 0
+		}
+	],
+	"Desc_Battery_C": [
+		{
+			"name": "Battery",
+			"unlockedBy": "[[Tier 7]] - Control System Development",
+			"sinkPoints": 465,
+			"form": "solid",
+			"world": 0
+		}
+	],
+	"Desc_DissolvedSilica_C": [
+		{
+			"name": "Dissolved Silica",
+			"unlockedBy": "",
+			"sinkPoints": 0,
+			"form": "liquid",
+			"world": 0
+		}
+	],
+	"Desc_SpaceElevatorPart_8_C": [
+		{
+			"name": "Thermal Propulsion Rocket",
+			"unlockedBy": "[[Tier 8]] - Leading-Edge Production",
+			"sinkPoints": 728508,
+			"form": "solid",
+			"world": 0
+		}
+	],
+	"Desc_Gunpowder_C": [
+		{
+			"name": "Black Powder",
+			"unlockedBy": "[[Sulfur Research|MAM Sulfur Research]] - Black Powder",
+			"sinkPoints": 14,
+			"form": "solid",
+			"world": 0
+		}
+	],
+	"Desc_Ficsonium_C": [
+		{
+			"name": "Ficsonium",
+			"unlockedBy": "[[Tier 9]] - Peak Efficiency",
+			"sinkPoints": 0,
+			"form": "solid",
+			"world": 0
+		}
+	],
+	"Desc_SingularityCell_C": [
+		{
+			"name": "Singularity Cell",
+			"unlockedBy": "[[Tier 9]] - Spatial Energy Regulation",
+			"sinkPoints": 114675,
+			"form": "solid",
+			"world": 0
+		}
+	],
+	"Desc_SpaceElevatorPart_11_C": [
+		{
+			"name": "Ballistic Warp Drive",
+			"unlockedBy": "[[Tier 9]] - Spatial Energy Regulation",
+			"sinkPoints": 2895334,
+			"form": "solid",
+			"world": 0
+		}
+	],
+	"Desc_Filter_C": [
+		{
+			"name": "Gas Filter",
+			"unlockedBy": "[[Mycelia Research|MAM Mycelia Research]] - Gas Mask",
+			"sinkPoints": 608,
+			"form": "solid",
+			"world": 0
+		}
+	],
+	"Desc_GunpowderMK2_C": [
+		{
+			"name": "Smokeless Powder",
+			"unlockedBy": "[[Sulfur Research|MAM Sulfur Research]] - Smokeless Powder",
+			"sinkPoints": 58,
+			"form": "solid",
+			"world": 0
+		}
+	],
+	"Desc_Rebar_Explosive_C": [
+		{
+			"name": "Explosive Rebar",
+			"unlockedBy": "[[Sulfur Research|MAM Sulfur Research]] - Explosive Rebar",
+			"sinkPoints": 360,
+			"form": "solid",
+			"world": 0
+		}
+	],
+	"Desc_Rebar_Stunshot_C": [
+		{
+			"name": "Stun Rebar",
+			"unlockedBy": "[[Caterium Research|MAM Caterium Research]] - Stun Rebar",
+			"sinkPoints": 186,
+			"form": "solid",
+			"world": 0
+		}
+	],
+	"Desc_SpikedRebar_C": [
+		{
+			"name": "Iron Rebar",
+			"unlockedBy": "[[Alien Megafauna Research|MAM Alien Megafauna Research]] - The Rebar Gun",
+			"sinkPoints": 8,
+			"form": "solid",
+			"world": 0
+		}
+	],
+	"Desc_CartridgeSmartProjectile_C": [
+		{
+			"name": "Homing Rifle Ammo",
+			"unlockedBy": "[[Caterium Research|MAM Caterium Research]] - Bullet Guidance System",
+			"sinkPoints": 855,
+			"form": "solid",
+			"world": 0
+		}
+	],
+	"Desc_NobeliskCluster_C": [
+		{
+			"name": "Cluster Nobelisk",
+			"unlockedBy": "[[Sulfur Research|MAM Sulfur Research]] - Cluster Nobelisk",
+			"sinkPoints": 1376,
+			"form": "solid",
+			"world": 0
+		}
+	],
+	"Desc_NobeliskExplosive_C": [
+		{
+			"name": "Nobelisk",
+			"unlockedBy": "[[Sulfur Research|MAM Sulfur Research]] - The Nobelisk Detonator",
+			"sinkPoints": 152,
+			"form": "solid",
+			"world": 0
+		}
+	],
+	"Desc_NobeliskNuke_C": [
+		{
+			"name": "Nuke Nobelisk",
+			"unlockedBy": "[[Sulfur Research|MAM Sulfur Research]] - Nuclear Deterrent Development",
+			"sinkPoints": 19600,
+			"form": "solid",
+			"world": 0
+		}
+	],
+	"Desc_NobeliskShockwave_C": [
+		{
+			"name": "Pulse Nobelisk",
+			"unlockedBy": "[[Quartz Research|MAM Quartz Research]] - Explosive Resonance Application",
+			"sinkPoints": 1533,
+			"form": "solid",
+			"world": 0
+		}
+	],
+	"Desc_RebarGunProjectile_C": [
+		{
+			"name": "Rebar Gun",
+			"unlockedBy": "[[Alien Megafauna Research|MAM Alien Megafauna Research]] - The Rebar Gun",
+			"sinkPoints": 1968,
+			"form": "solid",
+			"world": 0
+		}
+	],
+	"BP_ItemDescriptorPortableMiner_C": [
+		{
+			"name": "Portable Miner",
+			"unlockedBy": "[[Tier 0]] - HUB Upgrade 1",
+			"sinkPoints": 56,
+			"form": "solid",
+			"world": 0
+		}
+	],
+	"Desc_Rebar_Spreadshot_C": [
+		{
+			"name": "Shatter Rebar",
+			"unlockedBy": "[[Quartz Research|MAM Quartz Research]] - Shatter Rebar",
+			"sinkPoints": 332,
+			"form": "solid",
+			"world": 0
+		}
+	],
+	"Desc_CartridgeChaos_C": [
+		{
+			"name": "Turbo Rifle Ammo",
+			"unlockedBy": "[[Sulfur Research|MAM Sulfur Research]] - Turbo Rifle Ammo",
+			"sinkPoints": 120,
+			"form": "solid",
+			"world": 0
+		}
+	],
+	"Desc_CartridgeStandard_C": [
+		{
+			"name": "Rifle Ammo",
+			"unlockedBy": "[[Sulfur Research|MAM Sulfur Research]] - The Rifle",
+			"sinkPoints": 25,
+			"form": "solid",
+			"world": 0
+		}
+	],
+	"Desc_OreIron_C": [
+		{
+			"name": "Iron Ore",
+			"unlockedBy": "[[Tier 9]] - Matter Conversion",
+			"sinkPoints": 1,
+			"form": "solid",
+			"world": 0
+		}
+	],
+	"Desc_Coal_C": [
+		{
+			"name": "Coal",
+			"unlockedBy": "[[Sulfur Research|MAM Sulfur Research]] - Compacted Coal",
+			"sinkPoints": 3,
+			"form": "solid",
+			"world": 0
+		}
+	],
+	"Desc_NitrogenGas_C": [
+		{
+			"name": "Nitrogen Gas",
+			"unlockedBy": "[[Tier 8]] - Advanced Aluminum Production",
+			"sinkPoints": 0,
+			"form": "gas",
+			"world": 0
+		}
+	],
+	"Desc_Sulfur_C": [
+		{
+			"name": "Sulfur",
+			"unlockedBy": "[[Tier 9]] - Matter Conversion",
+			"sinkPoints": 11,
+			"form": "solid",
+			"world": 0
+		}
+	],
+	"Desc_Water_C": [
+		{
+			"name": "Water",
+			"unlockedBy": "[[Tier 5]] - Fluid Packaging",
+			"sinkPoints": 0,
+			"form": "liquid",
+			"world": 0
+		}
+	],
+	"Desc_SAM_C": [
+		{
+			"name": "SAM",
+			"unlockedBy": "",
+			"sinkPoints": 20,
+			"form": "solid",
+			"world": 0
+		}
+	],
+	"Desc_OreBauxite_C": [
+		{
+			"name": "Bauxite",
+			"unlockedBy": "[[Tier 9]] - Matter Conversion",
+			"sinkPoints": 8,
+			"form": "solid",
+			"world": 0
+		}
+	],
+	"Desc_OreGold_C": [
+		{
+			"name": "Caterium Ore",
+			"unlockedBy": "[[Tier 9]] - Matter Conversion",
+			"sinkPoints": 7,
+			"form": "solid",
+			"world": 0
+		}
+	],
+	"Desc_OreCopper_C": [
+		{
+			"name": "Copper Ore",
+			"unlockedBy": "[[Tier 9]] - Matter Conversion",
+			"sinkPoints": 3,
+			"form": "solid",
+			"world": 0
+		}
+	],
+	"Desc_RawQuartz_C": [
+		{
+			"name": "Raw Quartz",
+			"unlockedBy": "[[Tier 9]] - Matter Conversion",
+			"sinkPoints": 15,
+			"form": "solid",
+			"world": 0
+		}
+	],
+	"Desc_Stone_C": [
+		{
+			"name": "Limestone",
+			"unlockedBy": "[[Tier 9]] - Matter Conversion",
+			"sinkPoints": 2,
+			"form": "solid",
+			"world": 0
+		}
+	],
+	"Desc_OreUranium_C": [
+		{
+			"name": "Uranium",
+			"unlockedBy": "[[Tier 9]] - Matter Conversion",
+			"sinkPoints": 35,
+			"form": "solid",
+			"world": 0
+		}
+	],
+	"Desc_LiquidOil_C": [
+		{
+			"name": "Crude Oil",
+			"unlockedBy": "[[Tier 5]] - Fluid Packaging",
+			"sinkPoints": 0,
+			"form": "liquid",
+			"world": 0
+		}
+	],
+	"Desc_PackagedAlumina_C": [
+		{
+			"name": "Packaged Alumina Solution",
+			"unlockedBy": "[[Tier 7]] - Bauxite Refinement",
+			"sinkPoints": 160,
+			"form": "solid",
+			"world": 0
+		}
+	],
+	"Desc_PackagedNitrogenGas_C": [
+		{
+			"name": "Packaged Nitrogen Gas",
+			"unlockedBy": "[[Tier 8]] - Advanced Aluminum Production",
+			"sinkPoints": 312,
+			"form": "solid",
+			"world": 0
+		}
+	],
+	"Desc_PackagedNitricAcid_C": [
+		{
+			"name": "Packaged Nitric Acid",
+			"unlockedBy": "[[Tier 8]] - Particle Enrichment",
+			"sinkPoints": 412,
+			"form": "solid",
+			"world": 0
+		}
+	],
+	"Desc_PackagedSulfuricAcid_C": [
+		{
+			"name": "Packaged Sulfuric Acid",
+			"unlockedBy": "[[Tier 7]] - Control System Development",
+			"sinkPoints": 152,
+			"form": "solid",
+			"world": 0
+		}
+	],
+	"Desc_Fabric_C": [
+		{
+			"name": "Fabric",
+			"unlockedBy": "[[Mycelia Research|MAM Mycelia Research]] - Synthetic Polyester Fabric",
+			"sinkPoints": 140,
+			"form": "solid",
+			"world": 0
+		}
+	],
+	"Desc_CrystalShard_C": [
+		{
+			"name": "Power Shard",
+			"unlockedBy": "[[Power Slugs Research|MAM Power Slugs Research]] - Synthetic Power Shards",
+			"sinkPoints": 0,
+			"form": "solid",
+			"world": 0
+		}
+	],
+	"Desc_PlutoniumFuelRod_C": [
+		{
+			"name": "Plutonium Fuel Rod",
+			"unlockedBy": "[[Tier 8]] - Particle Enrichment",
+			"sinkPoints": 153184,
+			"form": "solid",
+			"world": 0
+		}
+	],
+	"Desc_NuclearFuelRod_C": [
+		{
+			"name": "Uranium Fuel Rod",
+			"unlockedBy": "[[Tier 8]] - Nuclear Power",
+			"sinkPoints": 43468,
+			"form": "solid",
+			"world": 0
+		}
+	],
+	"Desc_FicsoniumFuelRod_C": [
+		{
+			"name": "Ficsonium Fuel Rod",
+			"unlockedBy": "[[Tier 9]] - Peak Efficiency",
+			"sinkPoints": 0,
+			"form": "solid",
+			"world": 0
+		}
+	],
+	"Desc_AlienPowerFuel_C": [
+		{
+			"name": "Alien Power Matrix",
+			"unlockedBy": "[[Alien Technology Research|MAM Alien Technology Research]] - Alien Power Matrix",
+			"sinkPoints": 210,
+			"form": "solid",
+			"world": 0
+		}
+	],
+	"Desc_ResourceSinkCoupon_C": [
+		{
+			"name": "FICSIT Coupon",
+			"unlockedBy": "",
+			"sinkPoints": 0,
+			"form": "solid",
+			"world": 0
+		}
+	],
+	"NitrogenWell": [
+		{
+			"name": "Nitrogen Well",
+			"unlockedBy": "",
+			"sinkPoints": 0,
+			"form": "node",
+			"world": 6
+		}
+	],
+	"OilWell": [
+		{
+			"name": "Oil Well",
+			"unlockedBy": "",
+			"sinkPoints": 0,
+			"form": "node",
+			"world": 3
+		}
+	],
+	"OilImpure": [
+		{
+			"name": "Oil (Impure)",
+			"unlockedBy": "",
+			"sinkPoints": 0,
+			"form": "node",
+			"world": 10
+		}
+	],
+	"OilNormal": [
+		{
+			"name": "Oil (Normal)",
+			"unlockedBy": "",
+			"sinkPoints": 0,
+			"form": "node",
+			"world": 12
+		}
+	],
+	"OilPure": [
+		{
+			"name": "Oil (Pure)",
+			"unlockedBy": "",
+			"sinkPoints": 0,
+			"form": "node",
+			"world": 8
+		}
+	],
+	"IronImpure": [
+		{
+			"name": "Iron (Impure)",
+			"unlockedBy": "",
+			"sinkPoints": 0,
+			"form": "node",
+			"world": 39
+		}
+	],
+	"IronNormal": [
+		{
+			"name": "Iron (Normal)",
+			"unlockedBy": "",
+			"sinkPoints": 0,
+			"form": "node",
+			"world": 42
+		}
+	],
+	"IronPure": [
+		{
+			"name": "Iron (Pure)",
+			"unlockedBy": "",
+			"sinkPoints": 0,
+			"form": "node",
+			"world": 46
+		}
+	],
+	"GoldImpure": [
+		{
+			"name": "Gold (Impure)",
+			"unlockedBy": "",
+			"sinkPoints": 0,
+			"form": "node",
+			"world": 0
+		}
+	],
+	"GoldNormal": [
+		{
+			"name": "Gold (Normal)",
+			"unlockedBy": "",
+			"sinkPoints": 0,
+			"form": "node",
+			"world": 9
+		}
+	],
+	"GoldPure": [
+		{
+			"name": "Gold (Pure)",
+			"unlockedBy": "",
+			"sinkPoints": 0,
+			"form": "node",
+			"world": 8
+		}
+	],
+	"CopperImpure": [
+		{
+			"name": "Copper (Impure)",
+			"unlockedBy": "",
+			"sinkPoints": 0,
+			"form": "node",
+			"world": 13
+		}
+	],
+	"CopperNormal": [
+		{
+			"name": "Copper (Normal)",
+			"unlockedBy": "",
+			"sinkPoints": 0,
+			"form": "node",
+			"world": 29
+		}
+	],
+	"CopperPure": [
+		{
+			"name": "Copper (Pure)",
+			"unlockedBy": "",
+			"sinkPoints": 0,
+			"form": "node",
+			"world": 13
+		}
+	],
+	"StoneImpure": [
+		{
+			"name": "Limestone (Impure)",
+			"unlockedBy": "",
+			"sinkPoints": 0,
+			"form": "node",
+			"world": 15
+		}
+	],
+	"StoneNormal": [
+		{
+			"name": "Limestone (Normal)",
+			"unlockedBy": "",
+			"sinkPoints": 0,
+			"form": "node",
+			"world": 50
+		}
+	],
+	"StonePure": [
+		{
+			"name": "Limestone (Pure)",
+			"unlockedBy": "",
+			"sinkPoints": 0,
+			"form": "node",
+			"world": 29
+		}
+	],
+	"CoalImpure": [
+		{
+			"name": "Coal (Impure)",
+			"unlockedBy": "",
+			"sinkPoints": 0,
+			"form": "node",
+			"world": 15
+		}
+	],
+	"CoalNormal": [
+		{
+			"name": "Coal (Normal)",
+			"unlockedBy": "",
+			"sinkPoints": 0,
+			"form": "node",
+			"world": 31
+		}
+	],
+	"CoalPure": [
+		{
+			"name": "Coal (Pure)",
+			"unlockedBy": "",
+			"sinkPoints": 0,
+			"form": "node",
+			"world": 16
+		}
+	],
+	"RawQuartzImpure": [
+		{
+			"name": "Raw Quartz (Impure)",
+			"unlockedBy": "",
+			"sinkPoints": 0,
+			"form": "node",
+			"world": 3
+		}
+	],
+	"RawQuartzNormal": [
+		{
+			"name": "Raw Quartz (Normal)",
+			"unlockedBy": "",
+			"sinkPoints": 0,
+			"form": "node",
+			"world": 7
+		}
+	],
+	"RawQuartzPure": [
+		{
+			"name": "Raw Quartz (Pure)",
+			"unlockedBy": "",
+			"sinkPoints": 0,
+			"form": "node",
+			"world": 7
+		}
+	],
+	"SulfurImpure": [
+		{
+			"name": "Sulfur (Impure)",
+			"unlockedBy": "",
+			"sinkPoints": 0,
+			"form": "node",
+			"world": 6
+		}
+	],
+	"SulfurNormal": [
+		{
+			"name": "Sulfur (Normal)",
+			"unlockedBy": "",
+			"sinkPoints": 0,
+			"form": "node",
+			"world": 5
+		}
+	],
+	"SulfurPure": [
+		{
+			"name": "Sulfur (Pure)",
+			"unlockedBy": "",
+			"sinkPoints": 0,
+			"form": "node",
+			"world": 5
+		}
+	],
+	"UraniumImpure": [
+		{
+			"name": "Uranium (Impure)",
+			"unlockedBy": "",
+			"sinkPoints": 0,
+			"form": "node",
+			"world": 3
+		}
+	],
+	"UraniumNormal": [
+		{
+			"name": "Uranium (Normal)",
+			"unlockedBy": "",
+			"sinkPoints": 0,
+			"form": "node",
+			"world": 2
+		}
+	],
+	"UraniumPure": [
+		{
+			"name": "Uranium (Pure)",
+			"unlockedBy": "",
+			"sinkPoints": 0,
+			"form": "node",
+			"world": 0
+		}
+	],
+	"BauxiteImpure": [
+		{
+			"name": "Bauxite (Impure)",
+			"unlockedBy": "",
+			"sinkPoints": 0,
+			"form": "node",
+			"world": 6
+		}
+	],
+	"BauxiteNormal": [
+		{
+			"name": "Bauxite (Normal)",
+			"unlockedBy": "",
+			"sinkPoints": 0,
+			"form": "node",
+			"world": 5
+		}
+	],
+	"BauxitePure": [
+		{
+			"name": "Bauxite (Pure)",
+			"unlockedBy": "",
+			"sinkPoints": 0,
+			"form": "node",
+			"world": 5
+		}
+	],
+	"SAMImpure": [
+		{
+			"name": "SAM (Impure)",
+			"unlockedBy": "",
+			"sinkPoints": 0,
+			"form": "node",
+			"world": 10
+		}
+	],
+	"SAMNormal": [
+		{
+			"name": "SAM (Normal)",
+			"unlockedBy": "",
+			"sinkPoints": 0,
+			"form": "node",
+			"world": 6
+		}
+	],
+	"SAMPure": [
+		{
+			"name": "SAM (Pure)",
+			"unlockedBy": "",
+			"sinkPoints": 0,
+			"form": "node",
+			"world": 3
+		}
+	]
+}

@@ -1,0 +1,162 @@
+{
+	"Desc_GeneratorCoal_C": [
+		{
+			"name": "Coal-Powered Generator",
+			"unlockedBy": "[[Tier 3]] - Coal Power",
+			"powerUsage": -75,
+			"somersloopSlots": 0,
+		}
+	],
+	"Desc_WaterPump_C": [
+		{
+			"name": "Water Extractor",
+			"unlockedBy": "[[Tier 3]] - Coal Power",
+			"powerUsage": 20,
+			"somersloopSlots": 0,
+		}
+	],
+	"Desc_QuantumEncoder_C": [
+		{
+			"name": "Quantum Encoder",
+			"unlockedBy": "[[Tier 9]] - Quantum Encoding",
+			"powerUsage": 1000,
+			"somersloopSlots": 4,
+		}
+	],
+	"Desc_Converter_C": [
+		{
+			"name": "Converter",
+			"unlockedBy": "[[Tier 9]] - Matter Conversion",
+			"powerUsage": 250 ,
+			"somersloopSlots": 2,
+		}
+	],
+	"Desc_OilPump_C": [
+		{
+			"name": "Oil Extractor",
+			"unlockedBy": "[[Tier 5]] - Oil Processing",
+			"powerUsage": 40,
+			"somersloopSlots": 0,
+		}
+	],
+	"Desc_OilRefinery_C": [
+		{
+			"name": "Refinery",
+			"unlockedBy": "[[Tier 5]] - Oil Processing",
+			"powerUsage": 30,
+			"somersloopSlots": 2,
+		}
+	],
+	"Desc_FoundryMk1_C": [
+		{
+			"name": "Foundry",
+			"unlockedBy": "[[Tier 3]] - Basic Steel Production",
+			"powerUsage": 16,
+			"somersloopSlots": 2,
+		}
+	],
+	"Desc_Packager_C": [
+		{
+			"name": "Packager",
+			"unlockedBy": "[[Tier 5]] - Fluid Packaging",
+			"powerUsage": 10,
+			"somersloopSlots": 0,
+		}
+	],
+	"Desc_MinerMk2_C": [
+		{
+			"name": "Miner Mk.2",
+			"unlockedBy": "[[Tier 4]] - Advanced Steel Production",
+			"powerUsage": 15,
+			"somersloopSlots": 0,
+		}
+	],
+	"Desc_ManufacturerMk1_C": [
+		{
+			"name": "Manufacturer",
+			"unlockedBy": "[[Tier 6]] - Industrial Manufacturing",
+			"powerUsage": 55,
+			"somersloopSlots": 4,
+		}
+	],
+	"Desc_AssemblerMk1_C": [
+		{
+			"name": "Assembler",
+			"unlockedBy": "[[Tier 2]] - Part Assembly",
+			"powerUsage": 15,
+			"somersloopSlots": 2,
+		}
+	],
+	"Desc_HadronCollider_C": [
+		{
+			"name": "Particle Accelerator",
+			"unlockedBy": "[[Tier 8]] - Particle Enrichment",
+			"powerUsage": 0,
+			"somersloopSlots": 4,
+		}
+	],
+	"Desc_Blender_C": [
+		{
+			"name": "Blender",
+			"unlockedBy": "[[Tier 7]] - Control System Development",
+			"powerUsage": 75,
+			"somersloopSlots": 4,
+		}
+	],
+	"Desc_GeneratorNuclear_C": [
+		{
+			"name": "Nuclear Power Plant",
+			"unlockedBy": "[[Tier 8]] - Nuclear Power",
+			"powerUsage": -2500,
+			"somersloopSlots": 0,
+		}
+	],
+	"Desc_FrackingSmasher_C": [
+		{
+			"name": "Resource Well Pressurizer",
+			"unlockedBy": "[[Tier 8]] - Advanced Aluminum Production",
+			"powerUsage": 150,
+			"somersloopSlots": 0,
+		}
+	],
+	"Desc_MinerMk3_C": [
+		{
+			"name": "Miner Mk.3",
+			"unlockedBy": "[[Tier 8]] - Leading-Edge Production",
+			"powerUsage": 45,
+			"somersloopSlots": 0,
+		}
+	],
+	"Desc_GeneratorFuel_C": [
+		{
+			"name": "Fuel-Powered Generator",
+			"unlockedBy": "[[Tier 5]] - Petroleum Power",
+			"powerUsage": -250,
+			"somersloopSlots": 0,
+		}
+	],
+	"Desc_MinerMk1_C": [
+		{
+			"name": "Miner Mk.1",
+			"unlockedBy": "[[Tier 0]] - HUB Upgrade 5",
+			"powerUsage": 5,
+			"somersloopSlots": 0,
+		}
+	],
+	"Desc_ConstructorMk1_C": [
+		{
+			"name": "Constructor",
+			"unlockedBy": "[[Tier 0]] - HUB Upgrade 3",
+			"powerUsage": 4,
+			"somersloopSlots": 1,
+		}
+	],
+	"Desc_SmelterMk1_C": [
+		{
+			"name": "Smelter",
+			"unlockedBy": "[[Tier 0]] - HUB Upgrade 2",
+			"powerUsage": 4,
+			"somersloopSlots": 1,
+		}
+	]
+}
