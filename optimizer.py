@@ -73,6 +73,7 @@ class OptimizationResult:
     item_net_rates: Dict[str, float] = field(default_factory=dict)  # item_id -> net/min
     power_net: float = 0.0  # MW
     node_usage: Dict[str, float] = field(default_factory=dict)  # node_id -> usage
+    overclock: float = 100.0  # Overclock percentage used
 
 
 class SatisfactoryOptimizer:
@@ -185,19 +186,43 @@ class SatisfactoryOptimizer:
         total_somersloops: int,
         excluded_recipes: Optional[Set[str]] = None,
         excluded_items: Optional[Set[str]] = None,
-        max_recipe_instances: Optional[Dict[str, float]] = None
+        max_recipe_instances: Optional[Dict[str, float]] = None,
+        min_production: Optional[Dict[str, float]] = None,
+        max_production: Optional[Dict[str, float]] = None,
+        overclock: float = 100.0,
+        zero_sink_zero_production: bool = True
     ) -> Tuple['pulp.LpProblem', Dict, Dict]:
         """Build the PuLP LP model."""
+        import math
         
         excluded_recipes = excluded_recipes or set()
         excluded_items = excluded_items or set()
         max_recipe_instances = max_recipe_instances or {}
+        min_production = min_production or {}
+        max_production = max_production or {}
+        
+        # Validate overclock
+        if overclock < 1 or overclock > 250:
+            raise ValueError(f"overclock must be between 1 and 250, got {overclock}")
+        
+        # Calculate overclock power multiplier: (overclock/100)^(log(2.5)/log(2))
+        overclock_ratio = overclock / 100.0
+        overclock_power_exponent = math.log(2.5) / math.log(2)  # ~1.3219
+        overclock_power_mult = overclock_ratio ** overclock_power_exponent
         
         # Filter recipes
         active_recipes = {
             r_id: r for r_id, r in self.recipes.items()
             if r_id not in excluded_recipes
         }
+        
+        # Identify node extraction recipes (recipes that consume nodes)
+        node_extraction_recipes = set()
+        for r_id, recipe in active_recipes.items():
+            for item_id, _ in recipe.ingredients:
+                if item_id in self.nodes:
+                    node_extraction_recipes.add(r_id)
+                    break
         
         # Create problem
         prob = pulp.LpProblem("Satisfactory_Sink_Maximization", pulp.LpMaximize)
@@ -238,9 +263,30 @@ class SatisfactoryOptimizer:
                 item_coeffs_base[item_id][r_id] = item_coeffs_base[item_id].get(r_id, 0) - amount * rate_mult
         
         # Power coefficients (positive = production, negative = consumption)
-        power_coeffs = {}
+        # For node extraction recipes, apply overclock power multiplier
+        # For somersloops, add 3x additional power per somersloop (total 4x for slooped portion)
+        power_coeffs_base = {}  # recipe_id -> power coefficient for x[r]
+        power_coeffs_sloop = {}  # recipe_id -> power coefficient for s[r]
+        
         for r_id, recipe in active_recipes.items():
-            power_coeffs[r_id] = -recipe.power_usage  # negate because powerUsage is consumption
+            base_power = recipe.power_usage
+            
+            # Apply overclock power multiplier for node extraction recipes
+            if r_id in node_extraction_recipes:
+                effective_power = base_power * overclock_power_mult
+            else:
+                effective_power = base_power
+            
+            # Base power coefficient (negative of usage = positive for production)
+            power_coeffs_base[r_id] = -effective_power
+            
+            # Somersloop power coefficient: 3x extra power per somersloop
+            # (since slooped production uses 4x power, the extra is 3x per sloop)
+            if recipe.somersloop_slots > 0:
+                # Extra power per somersloop = 3 * base_power / slots
+                # This makes fully slooped machine use 4x power
+                extra_power_per_sloop = 3.0 * effective_power / recipe.somersloop_slots
+                power_coeffs_sloop[r_id] = -extra_power_per_sloop
         
         # Objective: maximize sink points
         # Only count non-node items
@@ -287,17 +333,62 @@ class SatisfactoryOptimizer:
                     terms.append(rate * s[r_id])
             
             if terms:
-                prob += pulp.lpSum(terms) >= 0, f"Balance_{item_id}"
+                # Check if this item has 0 sink points
+                item = self.items.get(item_id)
+                if zero_sink_zero_production and item and item.sink_points == 0:
+                    # Force exactly zero net production for unsinkable items
+                    prob += pulp.lpSum(terms) == 0, f"ZeroSink_{item_id}"
+                else:
+                    prob += pulp.lpSum(terms) >= 0, f"Balance_{item_id}"
+        
+        # 1b. Minimum production constraints (user-specified)
+        for item_id, min_rate in min_production.items():
+            if item_id in self.nodes:
+                continue
+            
+            terms = []
+            for r_id, rate in item_coeffs_base.get(item_id, {}).items():
+                terms.append(rate * x[r_id])
+            for r_id, rate in item_coeffs_sloop.get(item_id, {}).items():
+                if r_id in s:
+                    terms.append(rate * s[r_id])
+            
+            if terms:
+                prob += pulp.lpSum(terms) >= min_rate, f"MinProd_{item_id}"
+            elif min_rate > 0:
+                # No recipes produce this item but minimum is required
+                raise ValueError(f"Cannot satisfy min_production for {item_id}: no recipes produce it")
+        
+        # 1c. Maximum production constraints (user-specified)
+        for item_id, max_rate in max_production.items():
+            if item_id in self.nodes:
+                continue
+            
+            terms = []
+            for r_id, rate in item_coeffs_base.get(item_id, {}).items():
+                terms.append(rate * x[r_id])
+            for r_id, rate in item_coeffs_sloop.get(item_id, {}).items():
+                if r_id in s:
+                    terms.append(rate * s[r_id])
+            
+            if terms:
+                prob += pulp.lpSum(terms) <= max_rate, f"MaxProd_{item_id}"
         
         # 2. Power balance: net power >= 0
         power_terms = []
-        for r_id, coeff in power_coeffs.items():
+        for r_id, coeff in power_coeffs_base.items():
             power_terms.append(coeff * x[r_id])
+        for r_id, coeff in power_coeffs_sloop.items():
+            if r_id in s:
+                power_terms.append(coeff * s[r_id])
         if power_terms:
             prob += pulp.lpSum(power_terms) >= 0, "Power_Balance"
         
-        # 3. Node constraints: usage <= availability
-        for node_id, availability in self.nodes.items():
+        # 3. Node constraints: usage <= availability * overclock_ratio
+        for node_id, base_availability in self.nodes.items():
+            # Scale availability by overclock (250% overclock = 2.5x availability)
+            scaled_availability = base_availability * overclock_ratio
+            
             terms = []
             for r_id, recipe in active_recipes.items():
                 usage = self.get_node_usage_per_instance(recipe, node_id)
@@ -306,7 +397,7 @@ class SatisfactoryOptimizer:
             
             if terms:
                 # If availability is 0, the constraint enforces 0 usage
-                prob += pulp.lpSum(terms) <= availability, f"Node_{node_id}"
+                prob += pulp.lpSum(terms) <= scaled_availability, f"Node_{node_id}"
         
         # 4. Somersloop linking: s[r] <= slots * x[r]
         for r_id, recipe in active_recipes.items():
@@ -325,6 +416,10 @@ class SatisfactoryOptimizer:
         excluded_recipes: Optional[Set[str]] = None,
         excluded_items: Optional[Set[str]] = None,
         max_recipe_instances: Optional[Dict[str, float]] = None,
+        min_production: Optional[Dict[str, float]] = None,
+        max_production: Optional[Dict[str, float]] = None,
+        overclock: float = 100.0,
+        zero_sink_zero_production: bool = True,
         solver: str = 'default',
         verbose: bool = False
     ) -> OptimizationResult:
@@ -336,6 +431,10 @@ class SatisfactoryOptimizer:
             excluded_recipes: Recipe IDs to exclude from optimization
             excluded_items: Item IDs to exclude from balance constraints (treated as infinite)
             max_recipe_instances: Maximum instances for specific recipes
+            min_production: Dict of {item_id: min_rate_per_minute} for minimum production constraints
+            max_production: Dict of {item_id: max_rate_per_minute} for maximum production constraints
+            overclock: Overclock percentage for node extractors (1-250, default 100)
+            zero_sink_zero_production: If True, items with 0 sink points must have 0 net production
             solver: Solver to use ('default', 'highs', 'glpk', 'cbc')
             verbose: Print solver output
         
@@ -352,24 +451,27 @@ class SatisfactoryOptimizer:
             total_somersloops=total_somersloops,
             excluded_recipes=excluded_recipes,
             excluded_items=excluded_items,
-            max_recipe_instances=max_recipe_instances
+            max_recipe_instances=max_recipe_instances,
+            min_production=min_production,
+            max_production=max_production,
+            overclock=overclock,
+            zero_sink_zero_production=zero_sink_zero_production
         )
         
-        # Select solver
+        # Select solver - use msg=0 for quiet, msg=1 for verbose
+        msg_flag = 1 if verbose else 0
         if solver == 'highs':
-            slv = pulp.HiGHS_CMD(msg=verbose)
+            slv = pulp.HiGHS_CMD(msg=msg_flag)
         elif solver == 'glpk':
-            slv = pulp.GLPK_CMD(msg=verbose)
+            slv = pulp.GLPK_CMD(msg=msg_flag)
         elif solver == 'cbc':
-            slv = pulp.COIN_CMD(msg=verbose)
+            slv = pulp.COIN_CMD(msg=msg_flag)
         else:
-            slv = None  # Use default
+            # Default to CBC with message control
+            slv = pulp.PULP_CBC_CMD(msg=msg_flag)
         
         # Solve
-        if slv:
-            prob.solve(slv)
-        else:
-            prob.solve()
+        prob.solve(slv)
         
         # Check result
         if prob.status != pulp.LpStatusOptimal:
@@ -434,12 +536,42 @@ class SatisfactoryOptimizer:
             if abs(net_rate) > 1e-6:
                 result.item_net_rates[item_id] = net_rate
         
-        # Power
+        # Power - account for overclock on node extractors and somersloop power penalty
+        import math
+        overclock_ratio = overclock / 100.0
+        overclock_power_exponent = math.log(2.5) / math.log(2)
+        overclock_power_mult = overclock_ratio ** overclock_power_exponent
+        
+        # Identify node extraction recipes
+        node_extraction_recipes = set()
+        for r_id, recipe in self.recipes.items():
+            for item_id, _ in recipe.ingredients:
+                if item_id in self.nodes:
+                    node_extraction_recipes.add(r_id)
+                    break
+        
         net_power = 0.0
         for r_id, instances in result.recipe_usage.items():
             recipe = self.recipes[r_id]
-            net_power -= recipe.power_usage * instances
+            base_power = recipe.power_usage
+            
+            # Apply overclock power multiplier for node extraction recipes
+            if r_id in node_extraction_recipes:
+                effective_power = base_power * overclock_power_mult
+            else:
+                effective_power = base_power
+            
+            # Base power consumption
+            net_power -= effective_power * instances
+            
+            # Somersloop power penalty (3x extra per somersloop)
+            if r_id in result.somersloop_usage and recipe.somersloop_slots > 0:
+                sloops = result.somersloop_usage[r_id]
+                extra_power_per_sloop = 3.0 * effective_power / recipe.somersloop_slots
+                net_power -= extra_power_per_sloop * sloops
+        
         result.power_net = net_power
+        result.overclock = overclock
         
         # Node usage
         for node_id in self.nodes:
@@ -451,6 +583,169 @@ class SatisfactoryOptimizer:
                 result.node_usage[node_id] = usage
         
         return result
+    
+    def optimize(
+        self,
+        somersloops: int = 100,
+        min_production: Optional[Dict[str, float]] = None,
+        max_production: Optional[Dict[str, float]] = None,
+        exclude_recipes: Optional[Set[str]] = None,
+        exclude_items: Optional[Set[str]] = None,
+        max_instances: Optional[Dict[str, float]] = None,
+        overclock: float = 100.0,
+        zero_sink_zero_production: bool = True,
+        quiet: bool = True
+    ) -> OptimizationResult:
+        """
+        Notebook-friendly optimization method with quiet output by default.
+        
+        Args:
+            somersloops: Total somersloops available
+            min_production: Dict of {item_id: min_rate_per_minute} for minimum production
+            max_production: Dict of {item_id: max_rate_per_minute} for maximum production  
+            exclude_recipes: Recipe IDs to exclude
+            exclude_items: Item IDs to exclude from balance constraints
+            max_instances: Maximum instances for specific recipes
+            overclock: Overclock percentage for node extractors (1-250, default 100)
+                       Scales node availability by overclock/100, and power by
+                       (overclock/100)^1.3219 for extraction recipes
+            zero_sink_zero_production: If True (default), items with 0 sink points
+                                       must have exactly 0 net production
+            quiet: Suppress solver output (default True for notebooks)
+        
+        Returns:
+            OptimizationResult
+        
+        Example:
+            >>> opt = SatisfactoryOptimizer('recipes.json', 'items.json')
+            >>> result = opt.optimize(
+            ...     somersloops=106,
+            ...     overclock=250,  # Max overclock on all miners
+            ...     min_production={'Desc_Computer_C': 10}
+            ... )
+            >>> print(f"Sink points: {result.total_sink_points_per_minute:,.0f}")
+        """
+        return self.optimize_pulp(
+            total_somersloops=somersloops,
+            excluded_recipes=exclude_recipes,
+            excluded_items=exclude_items,
+            max_recipe_instances=max_instances,
+            min_production=min_production,
+            max_production=max_production,
+            overclock=overclock,
+            zero_sink_zero_production=zero_sink_zero_production,
+            verbose=not quiet
+        )
+    
+    def find_item(self, search: str) -> List[Tuple[str, str]]:
+        """
+        Search for items by name (case-insensitive partial match).
+        
+        Returns:
+            List of (item_id, item_name) tuples
+        
+        Example:
+            >>> opt.find_item('computer')
+            [('Desc_Computer_C', 'Computer'), ('Desc_ComputerSuper_C', 'Supercomputer')]
+        """
+        search_lower = search.lower()
+        matches = []
+        for item_id, item in self.items.items():
+            if search_lower in item.name.lower() or search_lower in item_id.lower():
+                matches.append((item_id, item.name))
+        return sorted(matches, key=lambda x: x[1])
+    
+    def find_recipe(self, search: str) -> List[Tuple[str, str]]:
+        """
+        Search for recipes by name (case-insensitive partial match).
+        
+        Returns:
+            List of (recipe_id, recipe_name) tuples
+        """
+        search_lower = search.lower()
+        matches = []
+        for recipe_id, recipe in self.recipes.items():
+            if search_lower in recipe.name.lower() or search_lower in recipe_id.lower():
+                matches.append((recipe_id, recipe.name))
+        return sorted(matches, key=lambda x: x[1])
+    
+    def get_item_info(self, item_id: str) -> Optional[Dict]:
+        """Get detailed info about an item."""
+        item = self.items.get(item_id)
+        if not item:
+            return None
+        
+        # Find recipes that produce/consume this item
+        produced_by = []
+        consumed_by = []
+        
+        for r_id, recipe in self.recipes.items():
+            rate_mult = 60.0 / recipe.duration
+            
+            for prod_id, amount in recipe.products:
+                if prod_id == item_id:
+                    produced_by.append({
+                        'recipe_id': r_id,
+                        'recipe_name': recipe.name,
+                        'rate_per_min': amount * rate_mult,
+                        'sloopable': recipe.somersloop_slots > 0
+                    })
+            
+            for ing_id, amount in recipe.ingredients:
+                if ing_id == item_id:
+                    consumed_by.append({
+                        'recipe_id': r_id,
+                        'recipe_name': recipe.name,
+                        'rate_per_min': amount * rate_mult
+                    })
+        
+        return {
+            'id': item.id,
+            'name': item.name,
+            'sink_points': item.sink_points,
+            'form': item.form,
+            'world_count': item.world_count,
+            'produced_by': produced_by,
+            'consumed_by': consumed_by
+        }
+    
+    def get_recipe_info(self, recipe_id: str) -> Optional[Dict]:
+        """Get detailed info about a recipe."""
+        recipe = self.recipes.get(recipe_id)
+        if not recipe:
+            return None
+        
+        rate_mult = 60.0 / recipe.duration
+        
+        ingredients = []
+        for item_id, amount in recipe.ingredients:
+            item = self.items.get(item_id)
+            ingredients.append({
+                'item_id': item_id,
+                'item_name': item.name if item else item_id,
+                'amount_per_cycle': amount,
+                'rate_per_min': amount * rate_mult
+            })
+        
+        products = []
+        for item_id, amount in recipe.products:
+            item = self.items.get(item_id)
+            products.append({
+                'item_id': item_id,
+                'item_name': item.name if item else item_id,
+                'amount_per_cycle': amount,
+                'rate_per_min': amount * rate_mult
+            })
+        
+        return {
+            'id': recipe.id,
+            'name': recipe.name,
+            'duration': recipe.duration,
+            'power_usage': recipe.power_usage,
+            'somersloop_slots': recipe.somersloop_slots,
+            'ingredients': ingredients,
+            'products': products
+        }
     
     def format_result(self, result: OptimizationResult, top_n: int = 20) -> str:
         """Format optimization result for display."""
@@ -465,6 +760,8 @@ class SatisfactoryOptimizer:
         lines.append("=" * 60)
         lines.append(f"\nTotal Sink Points per Minute: {result.total_sink_points_per_minute:,.2f}")
         lines.append(f"Net Power: {result.power_net:,.2f} MW")
+        if result.overclock != 100.0:
+            lines.append(f"Node Overclock: {result.overclock:.0f}%")
         
         # Top sink point items
         lines.append(f"\n--- TOP {top_n} ITEMS BY SINK CONTRIBUTION ---")
@@ -497,13 +794,18 @@ class SatisfactoryOptimizer:
             name = recipe.name if recipe else r_id
             lines.append(f"  {name}: {instances:,.2f} instances")
         
-        # Node usage
-        lines.append("\n--- NODE USAGE ---")
+        # Node usage - show scaled availability when overclocked
+        overclock_ratio = result.overclock / 100.0
+        lines.append(f"\n--- NODE USAGE ---")
         for node_id, usage in sorted(result.node_usage.items()):
-            avail = self.nodes.get(node_id, 0)
+            base_avail = self.nodes.get(node_id, 0)
+            scaled_avail = base_avail * overclock_ratio
             name = self.items[node_id].name if node_id in self.items else node_id
-            pct = (usage / avail * 100) if avail > 0 else 0
-            lines.append(f"  {name}: {usage:,.2f} / {avail} ({pct:.1f}%)")
+            pct = (usage / scaled_avail * 100) if scaled_avail > 0 else 0
+            if overclock_ratio != 1.0:
+                lines.append(f"  {name}: {usage:,.2f} / {scaled_avail:.1f} ({pct:.1f}%) [base: {base_avail}]")
+            else:
+                lines.append(f"  {name}: {usage:,.2f} / {base_avail} ({pct:.1f}%)")
         
         return "\n".join(lines)
     
@@ -542,6 +844,85 @@ class SatisfactoryOptimizer:
                 name = self.items[node_id].name if node_id in self.items else node_id
                 pct = (usage / avail * 100) if avail > 0 else 0
                 writer.writerow([node_id, name, usage, avail, pct])
+    
+    def result_to_dataframes(self, result: OptimizationResult) -> Dict[str, 'pd.DataFrame']:
+        """
+        Convert optimization result to pandas DataFrames.
+        
+        Returns:
+            Dict with keys 'recipes', 'items', 'nodes' containing DataFrames
+        
+        Example:
+            >>> result = opt.optimize(somersloops=106)
+            >>> dfs = opt.result_to_dataframes(result)
+            >>> dfs['recipes'].head()
+            >>> dfs['items'].sort_values('contribution', ascending=False).head(10)
+        """
+        try:
+            import pandas as pd
+        except ImportError:
+            raise ImportError("pandas is required for result_to_dataframes(). Install with: pip install pandas")
+        
+        # Recipes DataFrame
+        recipe_data = []
+        for r_id, instances in result.recipe_usage.items():
+            recipe = self.recipes.get(r_id)
+            recipe_data.append({
+                'recipe_id': r_id,
+                'recipe_name': recipe.name if recipe else r_id,
+                'instances': instances,
+                'somersloops': result.somersloop_usage.get(r_id, 0),
+                'power_per_instance': recipe.power_usage if recipe else 0,
+                'total_power': recipe.power_usage * instances if recipe else 0
+            })
+        recipes_df = pd.DataFrame(recipe_data)
+        if not recipes_df.empty:
+            recipes_df = recipes_df.sort_values('instances', ascending=False)
+        
+        # Items DataFrame
+        item_data = []
+        for item_id, rate in result.item_net_rates.items():
+            item = self.items.get(item_id)
+            sink_pts = item.sink_points if item else 0
+            item_data.append({
+                'item_id': item_id,
+                'item_name': item.name if item else item_id,
+                'net_rate_per_min': rate,
+                'sink_points': sink_pts,
+                'contribution_per_min': rate * sink_pts
+            })
+        items_df = pd.DataFrame(item_data)
+        if not items_df.empty:
+            items_df = items_df.sort_values('contribution_per_min', ascending=False)
+        
+        # Nodes DataFrame
+        node_data = []
+        for node_id in self.nodes:
+            usage = result.node_usage.get(node_id, 0)
+            avail = self.nodes[node_id]
+            node = self.items.get(node_id)
+            node_data.append({
+                'node_id': node_id,
+                'node_name': node.name if node else node_id,
+                'usage': usage,
+                'available': avail,
+                'utilization_pct': (usage / avail * 100) if avail > 0 else 0
+            })
+        nodes_df = pd.DataFrame(node_data)
+        if not nodes_df.empty:
+            nodes_df = nodes_df.sort_values('utilization_pct', ascending=False)
+        
+        return {
+            'recipes': recipes_df,
+            'items': items_df,
+            'nodes': nodes_df,
+            'summary': pd.DataFrame([{
+                'total_sink_points_per_min': result.total_sink_points_per_minute,
+                'net_power_mw': result.power_net,
+                'total_somersloops_used': sum(result.somersloop_usage.values()),
+                'recipes_used': len(result.recipe_usage)
+            }])
+        }
     
     def export_model_equations(self, filepath: str, excluded_recipes: Optional[Set[str]] = None):
         """
